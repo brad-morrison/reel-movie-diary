@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:31:22.684Z",
+  "generatedAt": "2026-11-29T18:29:12.164Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,42 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-V3LTEyMzUyMjk3Mjkv",
+      "title": "For Comedian Demi Adejuyigbe, Making Silly Videos Has Made Way for Getting Serious About Movies",
+      "description": "IndieWire Honors: The comedian known for his special \"Demi Adejuyigbe Is Going to Do One (1) Backflip\" talks his upcoming hosting gig, his \"Kung Fu Hustle\" Criterion essay, and one day becoming a filmmaker.",
+      "url": "https://www.indiewire.com/features/interviews/indiewire-honors-host-demi-adejuyigbe-interview-1235229729/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/DEMI-ADEJUYIGBE-1.jpg?w=650",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XMtMTIzNTIzMTM3Mi8",
+      "title": "Box Office: ‘Hexed’ Bombs with $32 Million, Continuing Disney’s Original Animation Struggles",
+      "description": "The Mouse House has suffered a string of flops like \"Wish\" and \"Elio\" as it has searched for a new franchise.",
+      "url": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDHEXE_WD016.jpg?w=650",
+      "publishedAt": "2026-11-29T16:18:36.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cC0xMjM1MjMxMzY4Lw",
+      "title": "‘Cliff Booth’ Opens with $4.16 Million in IMAX Limited Release. Why Did Netflix Leave Money on the Table?",
+      "description": "The streamer is reporting box office and giving movies longer theatrical windows. That's a good thing. But why not go all in?",
+      "url": "https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX009.jpg?w=650",
+      "publishedAt": "2026-11-29T16:01:53.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Actor and comedian PJ Gallagher dies aged 51",
@@ -292,18 +328,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-I2LTEyMzUyMzEyMjcv",
-      "title": "What Are Local Movie Theaters Showing for Thanksgiving 2026?",
-      "description": "From a Black Friday horror double-feature to a film festival for grieving families, independent exhibitors are making room for all kind of company this weekend.",
-      "url": "https://www.indiewire.com/news/general-news/what-are-movie-theaters-showing-thanksgiving-2026-1235231227/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/thanksgiving-screenings.png?w=650",
-      "publishedAt": "2026-11-25T23:36:46.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-2luZXJ5LWxhd3N1aXQ",
       "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
       "description": "Pitt filed the lawsuit against Jolie in 2022 after she sold her stake in Château Miraval, saying she broke their agreement not to sell their interests Brad Pitt and Angelina Jolie have settled a years-long legal battle over their French winery, according to a joint statement from the former Hollywood couple. “We have settled out of court in the best interests of our family and will not be commenting further,” representatives for Jolie and Pitt said in a statement. “Any comments in media stories attributed to ‘sources’ are in fact not coming from either of us, or anyone close to us.” Continue reading...",
@@ -313,30 +337,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XgtMTIzNTIzMTI1Ni8",
-      "title": "Will Ferrell Golf Comedy ‘The Hawk’ Canceled at Netflix After Just One Season",
-      "description": "The series that was co-created by Ferrell was considered to be one of the most expensive comedy shows on the streamer.",
-      "url": "https://www.indiewire.com/news/breaking-news/will-ferrell-golf-comedy-the-hawk-canceled-netflix-1235231256/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/06/The-Hawk-Will-Ferrell-Netflix-series-release-date.jpg?w=650",
-      "publishedAt": "2026-11-25T22:22:32.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-ZC0xMjM1MjMxMTM5Lw",
-      "title": "‘All of a Sudden’: Why Does an 11-Minute Scene Centered on a Whiteboard Lecture Work So Well Onscreen?",
-      "description": "Writer/director Ryūsuke Hamaguchi breaks down why the capitalism-vs.-nature whiteboard seminar was so important to his film.",
-      "url": "https://www.indiewire.com/features/podcast/all-of-a-sudden-whiteboard-scene-explained-1235231139/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/All-of-a-Sudden-Tree.jpeg?w=650",
-      "publishedAt": "2026-11-25T21:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
