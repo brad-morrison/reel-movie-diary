@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:48:33.119Z",
+  "generatedAt": "2026-11-30T06:48:21.293Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-ZWx2aXMtYmVhdGxlcw",
+      "title": "All shook up: Hollywood’s ‘queen of movement’ on how to channel Elvis, Freddie Mercury and the Beatles",
+      "description": "With hits including Bohemian Rhapsody and Saltburn, Polly Bennett has become the film industry’s go-to movement director. She explains how her role is often overlooked and misunderstood There’s no way Rami Malek would have won an Oscar without Polly Bennett. Nor could Austin Butler have turned into a hip-swinging Elvis, or Timothée Chalamet become Bob Dylan. We wouldn’t have had Barry Keoghan’s iconic final dance in Saltburn, either. Bennett is Hollywood’s go-to movement director for magical transformations, but most viewers wouldn’t know her name, or what a movement director even does – which goes for many people in the industry too. It’s why Bennett, along with fellow movement director Ellen Kane , set up the Choreographers and Movement Directors Network with Equity, to push for better recognition in the industry. “Even the line producers that hire you don’t always understand what movement directors are doing,” says Bennett. “They assume it’s the actor or director’s job. It’s not.” Continue reading...",
+      "url": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
+      "image": "https://i.guim.co.uk/img/media/ab82f83fd597b4fd3d071c7ac66d18789417634e/644_365_4407_3526/master/4407.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3c93af366689c088fd30586c9b68d543",
+      "publishedAt": "2026-11-30T05:00:29.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
     {
       "id": "indiewire-V3LTEyMzUyMjk3Mjkv",
       "title": "For Comedian Demi Adejuyigbe, Making Silly Videos Has Made Way for Getting Serious About Movies",
@@ -114,7 +126,7 @@
     {
       "id": "indiewire-ZC0xMjM1MjMwNzQyLw",
       "title": "Forget Photorealism: How ‘Wildwood’ Made Its Handmade Digital Artistry Visible",
-      "description": "WETA VFX Supervisors Dan Macarin and Sabine Laimer tell IndieWire how they matched the tones and textures of Laika's stop-motion film.",
+      "description": "Wētā FX Supervisors Dan Macarin and Sabine Laimer tell IndieWire how they matched the tones and textures of Laika's stop-motion film.",
       "url": "https://www.indiewire.com/features/animation/weta-fx-visual-effects-supervisors-stop-motion-wildwood-1235230742/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDWILD_EC241.jpg?w=650",
       "publishedAt": "2026-11-27T16:00:00.000Z",
@@ -322,18 +334,6 @@
       "url": "https://www.theguardian.com/film/2026/nov/25/brad-pitt-angelina-jolie-settle-french-winery-lawsuit",
       "image": "https://i.guim.co.uk/img/media/557ec712bb67d529e9eeb9449bd3462b337c8cd6/56_0_2887_2309/master/2887.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=47e11aef8ee99d6e3a147bdc43e8f1f6",
       "publishedAt": "2026-11-25T22:44:39.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-5kZXItaW50ZXJ2aWV3",
-      "title": "‘I said no thanks to the casting couch. But other actresses had problems’: Jane Alexander on 50 years of stardom",
-      "description": "The Great White Hope, All the President’s Men, Kramer vs Kramer … Alexander has a CV most actors can only dream of. She talks us through the highs and lows – including a ‘beautiful’ encounter with Muhammad Ali Jane Alexander will never forget the play that won her a Tony award, a husband and her first film role. The Great White Hope, which ran on Broadway from 1968 to 1970, was based on the life of Black boxer Jack Johnson, who in 1908 became world heavyweight champion in segregated America. Alexander played Eleanor, a white woman married to an African American boxer also called Jack, at a time when interracial marriages were still illegal in many states. Decades later, when the play opened, the US supreme court had only recently struck down all remaining bans – and Alexander received hate mail and death threats for the role. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/25/jane-alexander-interview",
-      "image": "https://i.guim.co.uk/img/media/b4088816a603819790802872b75796c85e02e935/2940_1550_2202_1761/master/2202.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d092b432b9b4d670fc4fb21969cc1895",
-      "publishedAt": "2026-11-25T12:00:56.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
