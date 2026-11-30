@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:29:12.164Z",
+  "generatedAt": "2026-11-30T00:48:33.119Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 2
+      "articles": 1
     },
     "indiewire": {
       "ok": true,
@@ -266,18 +266,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-      "description": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a8a/live/bc4d6fb0-ea2f-11f1-b33b-b39c81e690e4.jpg",
-      "publishedAt": "2026-11-26T14:44:26.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
     },
     {
       "id": "indiewire-5nLTEyMzUyMzA1Njgv",
