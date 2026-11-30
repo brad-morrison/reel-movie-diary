@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:33:32.290Z",
+  "generatedAt": "2026-11-30T18:31:58.583Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 2
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,138 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-RvLTEyMzUyMzEzOTkv",
+      "title": "For Peter Farrelly, There’s No Other Actor Quite Like His ‘I Play Rocky’ Discovery Anthony Ippolito",
+      "description": "IndieWire Honors: Director Farrelly shares how his \"I Play Rocky\" star, a Breakthrough Award recipient, \"created his own reality. He'd read there was going to be a movie about the making of ‘Rocky’ and he decided to be in it.\"",
+      "url": "https://www.indiewire.com/features/interviews/peter-farrelly-actor-i-play-rocky-anthony-ippolito-1235231399/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2300961274.jpg?w=650",
+      "publishedAt": "2026-11-30T18:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzMTI1Mi8",
+      "title": "How ‘I Play Rocky’ Star Anthony Ippolito Landed the Role That Changed His Life",
+      "description": "IndieWire Honors: For his Breakthrough Award-winning role in \"I Play Rocky,\" the 26-year-old actor chased the role of Sylvester Stallone. And against all odds, he got it.",
+      "url": "https://www.indiewire.com/features/interviews/i-play-rocky-anthony-ippolito-indiewire-honors-1235231252/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/ANTHONY-IPPOLITO.png?w=650",
+      "publishedAt": "2026-11-30T18:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-W4tMTIzNTIzMTU4NS8",
+      "title": "Michael De Luca and Pamela Abdy Land at Netflix After Rocky Warner Bros. Run",
+      "description": "The former film chiefs have creative chops, having made \"Sinners\" and \"One Battle After Another,\" but were also responsible for flops like \"Digger.'",
+      "url": "https://www.indiewire.com/news/breaking-news/michael-de-luca-pamela-abdy-land-at-netflix-rocky-warner-bros-run-1235231585/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2025/03/GettyImages-2174562281.jpg?w=650",
+      "publishedAt": "2026-11-30T17:49:45.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-Zy0xMjM1MTg4Nzk2Lw",
+      "title": "‘Star Wars: Starfighter’ First Trailer Features Ryan Gosling as a Wisecracking Rebel on the Run: ‘I’m a Hot Commodity’",
+      "description": "There's aliens aplenty and a cute kid in Disney's latest effort to revive \"Star Wars.”",
+      "url": "https://www.indiewire.com/news/trailers/star-wars-starfighter-first-trailer-ryan-gosling-1235188796/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-12.06.38-PM.png?w=650",
+      "publishedAt": "2026-11-30T17:20:47.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-bGwtamFtZXMtYm9uZA",
+      "title": "David Mitchell would be perfect as Q – if Roger Moore were still James Bond",
+      "description": "The internet seems convinced the Peep Show star should play 007’s gadget master. And he’d be brilliant. Unfortunately, the world – and James Bond – has moved on. Plus I’m not sure he’d totally mesh with Denis Villeneuve … You really thought you could rest easy, didn’t you? You really thought that, once they had named the new James Bond – after a period of speculation that, by this point, has literally lasted for at least 15 years – you might actually get a moment of peace? Well, more fool you. Because look where we are. We now find ourselves in a secondary vortex of speculation, where people gamely try to predict every single supporting actor who might appear in the next James Bond film. There are the Bond girls, of course, with everyone from Margaret Qualley to Sydney Sweeney, Florence Pugh and Zendaya named as potential stars. For villains, Danny Boyle wants Jack O’Connell, while Kristen Stewart, Barry Keoghan and Florence Pugh have also been mooted. M might still be Ralph Fiennes, but people are suggesting Olivia Colman, and, for the sake of completeness, we should probably throw Florence Pugh in the running, too. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/david-mitchell-would-be-perfect-as-q-if-roger-moore-were-still-james-bond",
+      "image": "https://i.guim.co.uk/img/media/4415e6b518d4fb6c7a01b70646d87aa840322c89/297_0_3818_3055/master/3818.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2d3224744e04aad4185c26e8489e5ce2",
+      "publishedAt": "2026-11-30T16:35:43.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-V5LTEyMzUyMzE0ODMv",
+      "title": "‘Being Heumann’ Filmmaker Siân Heder ‘Knew She Had a Movie the Moment’ She Met Breakout Star Ruth Madeley",
+      "description": "IndieWire Honors: Casting the role of a real-life icon is daunting enough, but one of this year's Breakthrough Award winners more than stepped up to the challenge.",
+      "url": "https://www.indiewire.com/features/interviews/being-heumann-filmmaker-sian-heder-on-ruth-madeley-1235231483/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2294589307-e1796044623941.jpg?w=650",
+      "publishedAt": "2026-11-30T16:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzMDU5NC8",
+      "title": "‘Being Heumann’ Star Ruth Madeley Has Always Been Working Toward This Moment",
+      "description": "IndieWire Honors: Our Breakthrough Award winner has been \"unashamedly ambitious\" since she was just a kid. Leading a Hollywood film? That was always part of the plan, but as she tells IndieWire, she's also really enjoying the ride.",
+      "url": "https://www.indiewire.com/features/interviews/being-heumann-star-ruth-madeley-indiewire-honors-interview-1235230594/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/RUTH-MADELEY.png?w=650",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-dG9ieS1zdGVwaGVucw",
+      "title": "Post your questions for Toby Stephens",
+      "description": "From trying to kill James Bond to playing Tony Blair, Toby Stephens has had quite a career. As he returns in Māori gothic horror Mārama – ask him anything It’s hard to imagine what it must be like having Dame Maggie Smith as your mum, and Sir Robert Stephens as your dad. Whether this explains why Toby Stephens grew up to try to kill James Bond with a giant space laser in 2002’s Die Another Day, create a killer robot in 2013’s The Machine or – perhaps the most evil of all – play Tony Blair in 2016’s The Journey, perhaps only his therapist knows. Stephens made his name in theatre, playing Coriolanus and Hamlet for the Royal Shakespeare Company, while building a screen career that included The Camomile Lawn, The Tenant of Wildfell Hall and The Great Gatsby. His films include Orlando, Twelfth Night and Severance, while television roles range from Mr Rochester in Jane Eyre to Capt Flint in Black Sails, John Robinson in Lost in Space and Poseidon in Percy Jackson and the Olympians. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/post-your-questions-for-toby-stephens",
+      "image": "https://i.guim.co.uk/img/media/46f7bd44cecb98ca21bfb4acf30845335c288fdc/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a2beed145ab458126105e5dfea22c421",
+      "publishedAt": "2026-11-30T15:16:26.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-3ItMTIzNTIzMTA4NC8",
+      "title": "Arnold Schwarzenegger and Adam Shankman on Santa, How ‘Terminator’ Predicted Today, and the Kind of Acting School Only Bob Rafelson Would Send the Iconic Star to",
+      "description": "\"The Man with the Bag\" marks the duo's first project together, but as they tell IndieWire, connecting over a Christmas movie was just the beginning for two guys who love to hype each other up.",
+      "url": "https://www.indiewire.com/features/interviews/arnold-schwarzenegger-adam-shankman-santa-terminator-1235231084/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MWTB_UT_250212_ENOCLA_00126R_Crop2_3000.jpg?w=650",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+      "description": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
+      "publishedAt": "2026-11-30T14:36:25.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-y1yb2JvdC1zYXRpcmU",
+      "title": "DreamQuil review – Elizabeth Banks and John C Reilly lead line is Stepford Wives-ish domestic-robot satire",
+      "description": "Alex Prager’s near-future horror posits a polluted future where a family are under strain from a mother’s frequent recourse to hi-tech meet-ups, but lacks satiric edge Scads of near-future-set films and TV shows have taken to using doppelgangers, clones, robots and multiple-universe residents to explore fractured identity, conformity, existential choice and all that jazz, and you can a little sick of it. This debut feature for artist-turned-filmmaker Alex Prager is yet another take on those themes, and while it has a strong cast and striking production design, the air leaches out of it so quickly that all that’s left is a sticky goo that achieves little satirical impact. In a future America where the air is so noxious that residents in an unnamed city live inside their apartments nearly all the time, people have to use pods that look like tanning beds or mini holodecks to get face time with others. Estate agent Carol (Elizabeth Banks, who always seems game for this sort of stylised lark) shares a physical space with her teacher spouse Gary (John C Reilly, once again playing a schlubby husband) and their pre-adolescent son Quentin (Toby Larsen). But the fact that avid pod-user Carol is so seldom “there” with her family has put a strain on her marriage and relationship with her kid. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/dreamquil-review-elizabeth-banks-and-john-c-reilly-lead-line-is-stepford-wives-ish-domestic-robot-satire",
+      "image": "https://i.guim.co.uk/img/media/ad9486c32d006a6517d88d47efd30146db7904bd/469_0_2042_1634/master/2042.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=d6c9c6d2f77c0ebf66378efa5bec4e5e",
+      "publishedAt": "2026-11-30T13:00:54.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
     {
       "id": "guardian-eXotZHJhbWEtMTk4MA",
       "title": "Early Cranes review – 1980s wartime fable set in a Kyrgyz village is a wonderfully sunlit rural fantasy",
@@ -50,18 +182,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-bmQtZGl2ZXJzaW9ucw",
-      "title": "Mirage review – young woman’s quest to hunt illusions is beguiling web of distortions and diversions",
-      "description": "A young woman’s research into reports of mirages seen in San Sebastián draws her and us into a meditation on the meaning of the gaze Mostly trailing a Portuguese woman who is herself trailing her sibling through the city of San Sebastián, this enigmatic and sleek arthouse cut by American director Bingham Bryant is like Rear Window on a gap year. It is introduced in a frame story by French tourist Anne (Constance Rousseau), who comes to the Basque coast in search of mirages reported there, and meets elderly Portuguese wayfarer Margarida (Rita Azevedo Gomes). It’s a film full of evasions, distortions and dislocations that lure us into a mazy dissertation on the meaning of the gaze. The older woman is clutching a stylised portrait, and hands Anne a pair of trompe l’oeil binoculars that make its details come alive: another grey-haired lady waiting on a chiselled, doe-eyed, bowl-cutted young man out of an Egon Schiele painting. It’s her sister Maria, Margarida explains, who, back when they were students in San Sebastián, purchased the binoculars at a flea market. The new power of vision sundered the sisters, who were previously inseparable; after spying the beauteous fella later immortalised in the photograph, Maria (Maria Novo) suddenly vanished from Margarida’s life. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/mirage-review-young-womans-quest-to-hunt-illusions-is-beguiling-web-of-distortions-and-diversions",
-      "image": "https://i.guim.co.uk/img/media/e5430f7a995a09d59fe42c88d0a19295d1ca90c5/416_0_1089_871/master/1089.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=f54a75eef7b367ff26baa0b9d90ce710",
-      "publishedAt": "2026-11-30T07:00:31.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -160,30 +280,6 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-luZW1hLXJlbGVhc2Vz",
-      "title": "Hot or not? The Guardian’s film critics run the rule over the week’s UK cinema releases",
-      "description": "Brad Pitt’s grinning stuntman returns, Ariana Grande gets the lie-detector treatment, a Disney disappointment and a killer unicorn … here are all the latest film releases at a glance *** Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/nov/28/hot-or-not-the-guardians-film-critics-run-the-rule-over-the-weeks-uk-cinema-releases",
-      "image": "https://i.guim.co.uk/img/media/1f3b079b41463ba2b3d9963544c436f0678459c0/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cc15121ac71a6e1a39511c7c8e09a7f5",
-      "publishedAt": "2026-11-28T06:00:33.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-WRyZWFkZnVsLWxpZmU",
-      "title": "Watching Wild Horse Nine in Santiago brings Pinochet’s tyranny back to dreadful life",
-      "description": "Having lived through the real life horror it was chilling to see Martin McDonagh’s film so close to its historical site. Would its audience hear the urgent message? It was chilling for me, as a survivor of the 1973 coup that installed a bloody 17-year dictatorship in Chile, to watch Wild Horse Nine at a theatre in Santiago, a viewing haunted by those who had been killed and disappeared during the reign of General Augusto Pinochet. Though Martin McDonagh’s film is set shortly before the military takeover, it disturbingly foretells the atrocities that are to come, a terrifying future that is known to the protagonists, Chris and Lee, because, as CIA agents, they have been instrumental in the conspiracy to destroy the peaceful revolution of democratically elected president Salvador Allende. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/28/watching-wild-horse-nine-in-santiago-brings-pinochets-tyranny-back-to-dreadful-life",
-      "image": "https://i.guim.co.uk/img/media/fc2d9cd7fcd92005ca30aa4399ab52190acebbda/250_0_2500_2001/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=75ac4f453814ce1fdf0275ac56e88f3a",
-      "publishedAt": "2026-11-28T06:00:32.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-1hLTEyMzUyMzA3NDMv",
       "title": "‘Odyssey’ Cinematographer Hoyte van Hoytema Was More Interested in the Intimate Than the Epic",
       "description": "In spite of the film's IMAX cameras and massive scale, the director of photography says that what always interested him and Christopher Nolan was the humanity at the core of their spectacular adventure.",
@@ -206,18 +302,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Movies"
-    },
-    {
-      "id": "indiewire-5vLTEyMzUyMzA5NjAv",
-      "title": "‘Cliff Booth’ Brings Back a Fan-Favorite ‘Once Upon a Time in Hollywood’ Face",
-      "description": "Veteran actor Nicholas Hammond, who played Sam Wanamaker in \"Once Upon a Time in Hollywood,\" talks about reprising his role in one of the sequel's Easter eggs and looks back on a career that includes \"The Sound of Music\" and a stint as television's first Spider-Man.",
-      "url": "https://www.indiewire.com/features/interviews/cliff-booth-star-nicholas-hammond-returning-tarantino-1235230960/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/QT9_R_00036.jpg?w=650",
-      "publishedAt": "2026-11-27T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
     },
     {
       "id": "guardian-FydmVsLWhvbWV3b3Jr",
@@ -244,42 +328,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-llLTEyMzUyMzA3NDEv",
-      "title": "How Disney’s ‘Hexed’ Reinvents the Witch Through Animation",
-      "description": "Writers Jared Bush and Dana Ledoux Miller, plus directors Fawn Veerasunthorn and Josie Trinidad, tell IndieWire about the magic powering Disney's latest film.",
-      "url": "https://www.indiewire.com/features/animation/hexed-writers-directors-disney-animated-movie-1235230741/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDHEXE_WD016.jpg?w=650",
-      "publishedAt": "2026-11-26T19:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-RzLTEyMzUyMzA5NjEv",
-      "title": "‘The Hunting Wives’ Review: Season 2 Reloads Without Slowing Down in Netflix’s Delirious Soap",
-      "description": "Rebecca Cutter's high-key camp comedy and low-key conservative satire (or vice versa) follows frenemies-turned-lovers Sophie (Brittany Snow) and Margo (Malin Åkerman) as they weigh their lavish lives in suburban Texas against the forbidden love that would tear it all down.",
-      "url": "https://www.indiewire.com/criticism/shows/hunting-wives-season-2-review-netflix-reloads-1235230961/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/The-Hunting-Wives-Season-2-Malin-Ackerman-Netflix-series.jpg?w=650",
-      "publishedAt": "2026-11-26T18:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-GgtMTIzNTIzMDk0My8",
-      "title": "How Much of Quentin Tarantino’s Scrapped Film ‘The Movie Critic’ Made It Into ‘The Further Mis-Adventures of Cliff Booth’?",
-      "description": "Parallels between the two projects are obvious, so allow us to speculate on where one script ended and another began.",
-      "url": "https://www.indiewire.com/features/commentary/quentin-tarantino-the-movie-critic-cliff-booth-1235230943/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-      "publishedAt": "2026-11-26T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-bG90dGUtYXJub3VsZA",
       "title": "⁠Gérard Depardieu to face trial on charges ‌of raping ​actor Charlotte ⁠Arnould",
       "description": "Arnould first accused Depardieu ⁠in 2018, saying assaults occurred at his Paris home on two separate occasions when ⁠she was in her early 20s Gérard Depardieu has been ordered to stand trial on a charge of raping a female actor at his Paris home in 2018, after an appeals ⁠court rejected his attempt to avoid having the case tried. The film star, 77, had appealed last year against an investigating magistrate’s ruling that he should stand criminal trial on charges of raping and sexually assaulting Charlotte Arnould on two occasions, but judges said on Thursday proceedings should go ahead. Information and support for anyone affected by rape or sexual abuse issues is available from the following organisations. In the UK, Rape Crisis offers support on 0808 500 2222 in England and Wales, 0808 801 0302 in Scotland , or 0800 0246 991 in Northern Ireland . In the US, Rainn offers support on 800-656-4673. In Australia, support is available at 1800Respect (1800 737 732). Other international helplines can be found at ibiblio.org/rcip/internl.html Continue reading...",
@@ -289,18 +337,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VzLTEyMzUxOTAzODcv",
-      "title": "Robert Aramayo’s Star-Making Turn in ‘I Swear’ Is Already Award-Winning, Now He Just Wants People to See It",
-      "description": "The \"I Swear\" star nabbed two BAFTAs at this year's fraught ceremony, but as he tells IndieWire, the next step isn't more glory — it's just more audience members, more knowledge, and hopefully more understanding.",
-      "url": "https://www.indiewire.com/features/interviews/robert-aramayo-i-swear-baftas-john-davidson-tourettes-1235190387/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/04/GettyImages-2263059255.jpg?w=650",
-      "publishedAt": "2026-11-26T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -316,18 +352,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-5nLTEyMzUyMzA1Njgv",
-      "title": "‘The Lowdown’ Season 2 Finale Hinges on Two Monologues — Let Ethan Hawke and Sterlin Harjo Break Them Down",
-      "description": "The creator explains how he wrote a monologue worthy of Tommy Lee Jones (that doubles as an \"homage\" to his speech in \"No Country For Old Men\"), while the star wants to nominate Peter Dinklage's ferocious eulogy for an Oscar: \"It was like, 'Let me show you kids how to do a poem! '\"",
-      "url": "https://www.indiewire.com/features/interviews/the-lowdown-season-2-episode-8-explained-ethan-hawke-ending-1235230568/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/The-Lowdown-Season-2-Episode-8-Ethan-Hawke-finale-interview.jpg?w=650",
-      "publishedAt": "2026-11-26T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "guardian-G9yeS1kaXJlY3RvcnM",
       "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
       "description": "Thirty years after the roles that made her famous, the star of Three Colours: White and the Before trilogy is busier than ever – as a screenwriter and director. But, she says, a lot of people have tried to keep her down To listen to Julie Delpy talk about her workload is to feel the need for a nap coming on. She is writing six screenplays at the moment that range from dark comedies to thrillers. “I don’t do monoculture,” she says. If her producer hadn’t reined her in, she would be working on five horror film scripts too. The actor, writer and director says she doesn’t sleep well – she can sit at her desk for up to 18 hours, writing “until I run out of steam. I know you could think I’m exaggerating. I’m not. If you look at my computer, you will see how bad it is.” We’re on a video call, Delpy from her home in Los Angeles. She is charming – intense and funny in big black-framed glasses. “I look so weird with this angle on my hair,” she says, of the ceiling light behind her. “Like an angry bald man!” Continue reading...",
@@ -337,18 +361,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-NzLTEyMzUyMzEyNjMv",
-      "title": "Danielle Brooks Shares Insights from the Indie Success of ‘If I Go Will They Miss Me’",
-      "description": "The Oscar-nominated actress has been fighting hard to bolster success and recognition for her Sundance breakout: \"You’ve got to get really creative and strategic.\"",
-      "url": "https://www.indiewire.com/awards/consider-this/danielle-brooks-if-i-go-will-they-miss-me-indie-success-1235231263/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDIFIG_EC008.jpg?w=650",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
