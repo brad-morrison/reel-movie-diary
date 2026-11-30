@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:48:21.293Z",
+  "generatedAt": "2026-11-30T12:33:32.290Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 1
+      "articles": 2
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,78 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-eXotZHJhbWEtMTk4MA",
+      "title": "Early Cranes review – 1980s wartime fable set in a Kyrgyz village is a wonderfully sunlit rural fantasy",
+      "description": "In this gentle, rereleased drama, a boy whose father is away fighting in the 1940s is tasked with a risky mission – obtaining vital fodder for a farm’s horses There’s a terrific energy and exuberance to this 1980 movie from Kyrgyz film-maker Bolotbek Shamshiyev, along with a delicate sweetness and some bold formal daring in the final, ambiguous sequence. It is based on the 1975 novella by the Soviet Kyrgyz author and Gorbachev adviser Chinghiz Aitmatov; the “early cranes” of the title are a good omen, the sign of a good harvest, and may have been intended to recall Mikhail Kalatozov’s hugely influential Soviet war film The Cranes Are Flying. The setting is a remote Kyrgyz village in the early 1940s during the second world war, where all the menfolk have been called up to serve on the eastern front. Sultanmurat (Emil Boronchiyev) is a boisterous teen, shyly in love with Myyzagul (Nurgul Kendirbayeva), a girl in his class. Poor Sultanmurat also daydreams about his dad, who is away at the war, and there is a vivid, sunlit fantasy sequence in which this smiling, good-humoured man has returned to the family’s cottage to be with Sultanmurat’s mother and his brother and sister. His demeanour is sunnier than when he finally appears again, in a moment that is perhaps also fantasy, showing him returning from the war in uniform. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/early-cranes-review-kyrgyz-drama-1980",
+      "image": "https://i.guim.co.uk/img/media/2e6b13dffad226483d1030b4444428503d555c7e/153_0_2061_1648/master/2061.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=0ec91170f5ab44c703936b86036c609c",
+      "publishedAt": "2026-11-30T10:00:56.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-mVlbGdvb2QtbW92aWU",
+      "title": "‘I find immense comfort’: why Uncut Gems is my feelgood movie",
+      "description": "The latest in our series of writers detailing their go-to comfort watches is an unlikely pick for the Safdies’ anxiety-inducing New York spiral Here’s a tip: if you’ve ever wanted to watch someone’s eyes go blank from sheer anxiety in a manner of seconds, just suggest a Safdies film for a casual viewing experience. Across their respective careers, New York-hailing brothers Josh and Benny Safdie have cultivated a cinematic style that capably reproduces the feeling of, let’s say, losing track of a pre-holiday shopping list at the very exact moment you drop your car keys in a gutter and your phone runs out of battery. High-pressure situations are on the menu at all times, and even as they continued their everything-all-at-once filmic swarm last year – the former with the full-throttle coming-of-age jeremiad Marty Supreme, and the latter with the devastating drug spiral of The Smashing Machine – their end-of-an-era 2019 masterwork Uncut Gems still stands as their nerviest and most vertigo-inducing work to date. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie",
+      "image": "https://i.guim.co.uk/img/media/4031b61b51ef874443dc1305e1b2a02996063495/435_0_2144_1716/master/2144.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f968a6ac3d02fabc8a6e6e7350c82161",
+      "publishedAt": "2026-11-30T10:00:56.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-cmVudHMtZm9ja2Vycw",
+      "title": "How real-life misfortune imitated fiction for the man behind the original Meet the Parents",
+      "description": "Greg Glienna wrote and directed the first film version that Universal bought and remade – but a legal error meant he signed away his rights to his own original film Greg Glienna made the funniest film you didn’t know existed. In the case of his original 1992 version of Meet the Parents, it is less you can see everything and more you can’t see anything since Universal refuse to let him release the movie in any form and screenings are strictly prohibited outside of film festivals. The same cannot be said for the franchise it spawned, a series that has so far grossed over $1.15bn at the box office. The fourth instalment, Focker-in-Law , was released worldwide this week and sees Ariana Grande join regulars Robert De Niro, Ben Stiller and Owen Wilson. The story begins with an 18-year-old Glienna, then an aspiring comedian and film-maker, taking an acting class at the Second City in Chicago and improvising a scene in which his character meets his girlfriend’s father for the first time. While Glienna, speaking on the phone from his California home, would not go as far as to say he “lived with” the idea for the next decade, he did return to the premise when he made short film The Vase. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/greg-glienna-original-meet-the-parents-fockers",
+      "image": "https://i.guim.co.uk/img/media/bd77ac2a7052590a43a21cd4e0ee915b167a858b/15_0_1695_1356/master/1695.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c3c6cc79190332dbb4a15da2aa9f5600",
+      "publishedAt": "2026-11-30T07:08:23.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-bmQtZGl2ZXJzaW9ucw",
+      "title": "Mirage review – young woman’s quest to hunt illusions is beguiling web of distortions and diversions",
+      "description": "A young woman’s research into reports of mirages seen in San Sebastián draws her and us into a meditation on the meaning of the gaze Mostly trailing a Portuguese woman who is herself trailing her sibling through the city of San Sebastián, this enigmatic and sleek arthouse cut by American director Bingham Bryant is like Rear Window on a gap year. It is introduced in a frame story by French tourist Anne (Constance Rousseau), who comes to the Basque coast in search of mirages reported there, and meets elderly Portuguese wayfarer Margarida (Rita Azevedo Gomes). It’s a film full of evasions, distortions and dislocations that lure us into a mazy dissertation on the meaning of the gaze. The older woman is clutching a stylised portrait, and hands Anne a pair of trompe l’oeil binoculars that make its details come alive: another grey-haired lady waiting on a chiselled, doe-eyed, bowl-cutted young man out of an Egon Schiele painting. It’s her sister Maria, Margarida explains, who, back when they were students in San Sebastián, purchased the binoculars at a flea market. The new power of vision sundered the sisters, who were previously inseparable; after spying the beauteous fella later immortalised in the photograph, Maria (Maria Novo) suddenly vanished from Margarida’s life. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/mirage-review-young-womans-quest-to-hunt-illusions-is-beguiling-web-of-distortions-and-diversions",
+      "image": "https://i.guim.co.uk/img/media/e5430f7a995a09d59fe42c88d0a19295d1ca90c5/416_0_1089_871/master/1089.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=f54a75eef7b367ff26baa0b9d90ce710",
+      "publishedAt": "2026-11-30T07:00:31.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "TV comics film Christmas special at Norfolk lakes",
+      "description": "The well-loved duo and keen anglers get stuck in during the secret filming in September.",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2n83rxjgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f03/live/7f7a2400-e8e2-11f1-a3b9-79c60ec9ab33.jpg",
+      "publishedAt": "2026-11-30T05:48:19.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-W1vdGhlci10cmF1bWE",
+      "title": "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
+      "description": "We’ve grown too used to watching stars eat hot wings, hug puppies and chat on their friends’ podcasts. But that’s not journalism; it’s entertainment Journalists don’t have to like the people they interview, but it sure helps to be curious about them. As someone who interviews a lot of famous people, I have found it helps to never care if they like you either; as an arts writer it is not like I am ever interrogating war criminals, but it’s never good to pretend that an interview is a natural conversation between mates. It is always a transaction – exposure for another kind of exposure – and a negotiation for how much control either of you are willing to give up. With social media, celebrities are able to control headlines by publishing whatever they like whenever they like. If they do allow an interview, they’re more likely to give it to their mates on their podcasts, with any remaining press time eked out to journalists in tiny slots that leave little space for genuine conversation. This is why watching famous people eat chicken or cuddle puppies or share their bad opinions on the subway is now rote; a conveyor belt of inanities that has replaced the interview in the public consciousness. But when we confuse entertainment with journalism, we lose something vital. It may be funny to see Tom Holland ralphing up hot sauce, but it’s not much more than that. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
+      "image": "https://i.guim.co.uk/img/media/da60657acc0cca151ee167cb5958e5209908b1ae/382_211_4307_3446/master/4307.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=cdffdd9958f85dc6bd1c4bb1543ffeb0",
+      "publishedAt": "2026-11-30T05:19:08.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "guardian-ZWx2aXMtYmVhdGxlcw",
       "title": "All shook up: Hollywood’s ‘queen of movement’ on how to channel Elvis, Freddie Mercury and the Beatles",
@@ -160,30 +232,6 @@
       "category": "Trailers"
     },
     {
-      "id": "guardian-G9saWRheS1tb3ZpZXM",
-      "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
-      "description": "The so-bad-it’s-good holiday film has become a new festive tradition. Stars Maddie Ziegler and Dennis Quaid explain why they’re so hard to resist “With the state of the world right now, people want an escape,” says Maddie Ziegler. The 24-year-old performer first shot to fame on the Lifetime reality show Dance Moms in 2011, before becoming the unlikely muse of the publicity-shy singer Sia , which led to a role in Steven Spielberg ’s West Side Story. Ziegler’s latest project is In a Holidaze , a fuzzy Christmas movie that comes to Netflix on 2 December. “I’ve actually never done a romcom before,” she says, speaking on a recent Zoom call from Los Angeles. “I grew up loving Christmas movies so much, so when this came into my lap, I was so excited.’” In the film, Ziegler plays Maelyn – a restless twentysomething who finds herself trapped in a holiday time-loop, where she’s forced to relive the same Christmas at her family’s picturesque cabin until she learns to trust her gut and take chances on what makes her happy. This sugary-sweet movie might be new territory for Ziegler, but it’s exactly the type of film we’ve come to expect from Netflix. The streamer’s Christmas originals usually revolve around romance and family, with an aesthetic quality and winking irony that feels similar to Hallmark – the American card-maker turned movie giant, whose very name is synonymous with cliches. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
-      "image": "https://i.guim.co.uk/img/media/e950713adce8a6d4dab1da011ae77f4d4b1547fe/600_0_6000_4802/master/6000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9099ba01e8920cdb5e9a1fb5a87e262c",
-      "publishedAt": "2026-11-27T10:00:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "guardian-WFlcm8tbW9jay11cHM",
-      "title": "Get me a 747 and deploy the oxygen masks! The British pilot behind Hollywood’s greatest inflight scenes",
-      "description": "An emergency landing for Bridesmaids, a humiliation for Ben Stiller in Focker-in-Law, a giant toilet for Britney Spears in the Toxic video … Richard Chan, No 1 provider of airplane cabin sets, recalls his finest work With Thanksgiving having just kicked off holiday season in the US, millions of people are boarding flights, many more concerned than ever about how chaotic that might be. Aside from the shock of the recent FAA shutdown , not a day seems to go by without a viral video of someone behaving badly or being removed from an airplane: Saturday Night Live even did a sketch about the introduction of a “new airline class” , with a whole section of a plane reserved for “crazy people”. In the big Thanksgiving movie Focker-In-Law , Ben Stiller has a lengthy and awkward encounter with a flight attendant who is summoned by a passenger called Olivia, played by Ariana Grande. On arrival, he learns that Olivia is his potential daughter-in-law and, of course, that means more trouble with his ex-CIA father-in-law Jack, played by Robert De Niro. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/27/british-pilot-plane-film-hollywood-focker-in-law-britney-spears-aero-mock-ups",
-      "image": "https://i.guim.co.uk/img/media/763c6a47ff8e3f9576b05f882e22513d10faf877/722_198_4052_3245/master/4052.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5e4202f4d3f4d2c455eb7bd68d2d7bb",
-      "publishedAt": "2026-11-27T09:00:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
       "id": "guardian-ci1sb3ZpbmctY2FyZQ",
       "title": "‘Everybody tells me how I can keep working. My answer begins with ‘F’ and ends with ‘off’: Mike Leigh on 55 years of films – and why he’s just made his last",
       "description": "The acclaimed director has announced his latest film Tender Loving Care will be his last. He talks about coming to terms with a life-changing condition and how he would have loved to have made a big budget modern-day movie Mike Leigh and his partner, the actor Marion Bailey, were knocking around at home last Christmas, looking for a good film to watch and constantly coming up short. Finally, Leigh had a brilliant idea. Why not put on Topsy-Turvy, his 1999 costume romp about the making of The Mikado? Problem solved, perfect choice. “It’s not like a habit,” he says hurriedly. “I don’t sit there watching my films every night like Gloria Swanson in Sunset Boulevard. It’s just that Topsy-Turvy happens to be a very enjoyable watch.” The way Leigh sees it, his films are like children. They’ve outgrown him, moved on, but it’s nice to check the family ties are still strong. Some are sunny (Life is Sweet; Happy-Go-Lucky) and some are dour (Naked; Hard Truths), but they all share the same DNA, the same real-world interests and tragicomic mindset. He can’t choose between them; he’ll defend each one to the death. Then he pauses and says, “But I’ve got a soft spot for Meantime.” Continue reading...",
@@ -229,18 +277,6 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-3RhbWktY2xvc2UtdXA",
-      "title": "You Can See Everything overtly riffs on Vertigo. But how big is its debt to Kiarostami’s Close-Up?",
-      "description": "The Iranian film-maker’s 1990 tale of impersonation and deception happens to be a favourite movie of the Elizabeth Holmes docufiction’s co-director Lance Oppenheim • NB: This article contains spoilers You’re probably sick of hearing how You Can See Everything , about the disgraced Theranos founder Elizabeth Holmes, is the buzziest, coolest, 100% freshest film of the year, but coming out of the screening last week, I couldn’t help but wonder whether Nathan Fielder and Lance Oppenheim had been watching a lot of 90s Iranian cinema. And one film in particular: Close-Up, by Abbas Kiarostami. If it feels as if You Can See Everything blends truth, lies, fiction and documentary in mind-bending new ways until you’re no longer sure what the hell you’re watching, then Kiarostami, who died in 2016, practically invented this mode 36 years ago. The context could not be more different – analogue 90s Tehran rather than tech-drunk 2020s California – but the themes are the same: Close-Up is a strange story of impersonation, deception and performance, made even stranger by the film-maker’s deliberate meddling. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/26/you-can-see-everything-vertigo-kiarostami-close-up",
-      "image": "https://i.guim.co.uk/img/media/68f2d5ca9e49212e099ce803fa7aee7b2dae606a/99_57_2201_1761/master/2201.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fa059ffb8ef7e5e0d6e8af9ed9ee9566",
-      "publishedAt": "2026-11-26T16:50:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -298,18 +334,6 @@
       "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
       "image": "https://i.guim.co.uk/img/media/207f4bfc289684e56747486d5449e43fc55dda6f/259_0_7713_6173/master/7713.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a4046d6bb5632e7be4cb7228acc14bd9",
       "publishedAt": "2026-11-26T10:00:52.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-FuYXotZXNoYWdoaWFu",
-      "title": "‘She was so not regretful about killing her husband’: the Iranian film that shines a light on blood money and retributive justice",
-      "description": "The co-director of An Eye for an Eye, Tanaz Eshaghian, reveals how she came to make a documentary about a woman facing the threat of execution from her husband’s family – as sanctioned by sharia law “Even though I was raised here,” says the Iranian-American film-maker Tanaz Eshaghian from her home in New York, “I was brought up with the understanding that there are things that you do and things that you don’t do.” Take her 2006 autobiographical feature, Love Iranian-American Style, about her experience of dating in her 20s, which was, she says, “about how I was supposed to marry a nice Iranian man and stay a virgin”. But by the time she’d graduated from Brown University in Rhode Island “that ship had sailed”, she laughs. Since Love Iranian-American Style, she has made equally taboo-breaking documentaries about a women’s prison in Afghanistan (Love Crimes of Kabul, 2011), trans people in Iran (Be Like Others, 2008) and disabled teenagers in Pakistan (As Far As They Can Run, 2022). And with each new project, the duality of her heritage (Eshaghian emigrated to the US not long after the Iranian revolution when she was six) has spurred her to focus eastwards, closer to where she was born. “When you’ve been raised in the west you can see how similar the thinking is,” Eshaghian says of the similarities she’s found there: “the conservative thinking, the place of women, what’s allowed, what’s important”. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/26/an-eye-for-an-eye-tanaz-eshaghian",
-      "image": "https://i.guim.co.uk/img/media/26c047ac63cde564ec942e9c0ffa3f98b48c247e/719_0_1804_1444/master/1804.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=69c0598923b2d526902a8ecbc75c7a8b",
-      "publishedAt": "2026-11-26T08:00:50.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
@@ -386,18 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-cm1hbi1za3lkYW5jZQ",
-      "title": "The DCU’s James Gunn and Peter Safran are out – this is the biggest disaster to hit superhero movies in years",
-      "description": "The adventurous weirdness of the Gunn/Safran era that fans responded to is now history. Can the DCU ever get back on track? What was Warner Bros’ plan in 2022 , when the studio decided to reboot its superhero output, jettison the increasingly muddled DC Extended Universe (DCEU) and replace it with a sparkling new DC Universe (DCU)? In part it was to wipe the slate clean after years of false starts, abandoned storylines and tonal lurches. There was a little bit of Marvel envy to proceedings, and quite possibly a desire to avoid having to ever again discuss Batman v Superman: Dawn of Justice’s numerous failings . But mostly it was to take advantage of hiring of a man whom nobody could accuse of being short of ideas on how to make comic book movies. To a greater or lesser extent, the plan was James Gunn. Fast forward four years, and that plan lies in tatters. Gunn and his fellow DC Studios CEO Peter Safran have this week been fired (though they will reportedly stay on as film-makers), and Jeremy Latcham, another former Marvel man, is the new boss. What is the plan now? Nobody seems to know, and there is not much point asking David Ellison, the man whose Skydance empire has now gobbled up two of the former big five Hollywood studios (Paramount last year and Warner last month). That would be like asking for directions from a man who has just set fire to the map. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/16/james-gunn-fired-dc-studios-peter-safran-superman-skydance",
-      "image": "https://i.guim.co.uk/img/media/7f5751f059b0ae4dacc7f62de06673f7226f6075/270_0_2650_2120/master/2650.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=e202db4816fe8e2468ee350d940d51e0",
-      "publishedAt": "2026-11-16T06:30:35.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-cm9vZ2UtZGlja2Vucw",
