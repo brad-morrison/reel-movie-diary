@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:42:22.691Z",
+  "generatedAt": "2026-12-01T18:37:47.382Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 2
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,174 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-RfY2FtcGFpZ249cnNz",
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "description": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d650/live/129612b0-edb3-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-12-01T18:32:36.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VtLTEyMzUyMzE2ODAv",
+      "title": "David Greaves Delights in the Surprises — Even with Footage from 1972",
+      "description": "IndieWire Honors: Editor Anne de Mare tells IndieWire about the rare pleasure of working with David Greaves, this season's Magnify Award winner, on his documentary, \"Once Upon a Time in Harlem.\"",
+      "url": "https://www.indiewire.com/features/interviews/anne-de-mare-david-greaves-once-upon-a-time-in-harlem-1235231680/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2258187866.jpg?w=650",
+      "publishedAt": "2026-12-01T18:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VtLTEyMzUyMzE2Nzkv",
+      "title": "How Documentarian David Greaves Helped the Harlem Renaissance Speak for Itself Again",
+      "description": "IndieWire Honors: Our Magnify Award winner tells IndieWire about working on a timeless story of creativity during a singular time in American history.",
+      "url": "https://www.indiewire.com/features/interviews/david-greaves-interview-once-upon-a-time-in-harlem-1235231679/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/DAVID-GREAVES.png?w=650",
+      "publishedAt": "2026-12-01T18:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-ZS1pbi1waWN0dXJlcw",
+      "title": "Michael Caine: a life in pictures",
+      "description": "From humble beginnings, actor Michael Caine, who has died aged 93, became a national treasure and cultural icon. Here we look back at his life and work • A sensationally charismatic actor who became a movie brand – Peter Bradshaw on Michael Caine • Michael Caine, icon of British cinema, dies aged 93 • Caine interviewed in 2023 Continue reading...",
+      "url": "https://www.theguardian.com/film/gallery/2026/dec/01/michael-caine-a-life-in-pictures",
+      "image": "https://i.guim.co.uk/img/media/45bd484fad0006da0f0d9ba672d54e588f9d394b/82_96_5713_4571/master/5713.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=87dd2323a9b372374da5c84d0cb65408",
+      "publishedAt": "2026-12-01T17:56:27.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-ZS1tb3ZpZS1icmFuZA",
+      "title": "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
+      "description": "One of the shooting stars of Britain’s swinging 60s, the Alfie star, who has died aged 93, was an actor with unmatched charm and an utterly distinctive vocal delivery • Michael Caine, icon of British cinema, dies aged 93 • Latest updates Michael Caine was an icon of British and Hollywood cinema: his face, voice and style formed a Warhol print of pure celebrity, an unmistakable movie legend brand name. What Jean Gabin did for the French, what Humphrey Bogart did for America, Michael Caine did for England. Caine was a hardworking actor who had come up through repertory theatre, a working-class Londoner who throughout his life had to endure condescending and inaccurate newspaper profiles calling him a “cockney”. Caine never quite lost the suspicion that there were snobs in the UK movie and media world who would never accept him and often recalled that his big break, in the movie Zulu , came about because the American film-maker Cy Endfield asked him if he could do a posh officer-type and he said yes; a British director, Caine would say, would never have let him play against type. Amusingly, one of Caine’s last great cameos was in the thriller Tenet by Christopher Nolan, in which he played a drawling establishment type who meets John David Washington for lunch at the Reform club; Washington complains that the Brits think they have a monopoly on snobbery and Caine purrs: “No, more of a controlling interest.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
+      "image": "https://i.guim.co.uk/img/media/6286c6d14884130678f64687608ba16d4005caba/0_0_2461_1477/master/2461.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=39cf340a2cdcd0f34eeb0b053afb91b6",
+      "publishedAt": "2026-12-01T17:17:29.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-2gtY2luZW1hLWRpZXM",
+      "title": "Michael Caine, icon of British cinema, dies aged 93",
+      "description": "One of the most recognisable British actors, his long career included 60s classics Alfie and The Italian Job, and hits such as The Dark Knight • Michael Caine, one of the most recognisable British actors, dies aged 93 – latest updates • Peter Bradshaw: Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand • Caine interviewed in 2023 Michael Caine, British cultural icon and one of the most admired actors in cinema, has died aged 93. His family said in a statement: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+      "image": "https://i.guim.co.uk/img/media/0660b1b8ebfdb7436f499e891b44bb18b5136e4b/321_403_1755_1404/master/1755.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2769a6e601175addd2c18a4d5d6c06a8",
+      "publishedAt": "2026-12-01T17:08:35.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
+    {
+      "id": "indiewire-TMtMTIzNTIzMTk2NS8",
+      "title": "Michael Caine, Two-Time Oscar Winner of ‘Hannah and Her Sisters’ and ‘The Cider House Rules,’ Dead at 93",
+      "description": "The knighted British actor who broke out in \"Alfie\" and starred in numerous Christopher Nolan films died peacefully surrounded by his family.",
+      "url": "https://www.indiewire.com/news/obituary/michael-caine-two-time-oscar-winner-dead-93-1235231965/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2023/03/Michael-Caine.jpg?w=650",
+      "publishedAt": "2026-12-01T17:05:57.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-WQtbWljaGFlbC1iYXk",
+      "title": "Netflix just got fined for saying Michelangelo’s David has a tiny penis. Personally, I think it’s an absolute beast",
+      "description": "Netflix has been landed with a huge fine after a scene in a Michael Bay comedy made slighting reference to David’s manhood. There are important lessons to learn from this Before we begin, allow me to clarify something of vital importance: I would like to go on record as saying that Michaelanglo’s David has got a huge penis. Really, I can’t overstate that. It is a whopper of a hog, an absolute beast of a plonker. Indeed, the only reason why I have never visited the Galleria dell’Accademia in person is for fear that he’ll have my bloody eye out with that thing. I want to make it perfectly clear that when it comes to packing pork, Michelangelo’s David really is King Dick. These are both my views and the views of Guardian News and Media. You’ll have to excuse the above, by the way. It is basically a legal disclaimer that will presumably be necessary during all future conversations about Michelangelo’s David now that the Italian government has started issuing fines of hundreds of thousands of euros to anyone who isn’t in total agreement that he is adequately endowed. Just ask Netflix, which has received a bill for €420,000 because one of its films said he only had a little willy. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/netflix-penis-michelangelo-david-michael-bay",
+      "image": "https://i.guim.co.uk/img/media/81c70133efe1ad2d50a29076d1f1be0a4b4503c5/499_180_1249_999/master/1249.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=e6c6e0a6e94d41c20bf799e48a5226e6",
+      "publishedAt": "2026-12-01T16:18:18.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-HQtMTIzNTIzMTU1OC8",
+      "title": "Rooney Mara on Why Making ‘Wildwood’ Was an ‘Act of Rebellion’ for Laika’s Travis Knight",
+      "description": "IndieWire Honors: \"Stop-motion is attention in its purest form,\" writes Mara, who found something familiar in the witches she voiced for Knight in \"Kubo and the Two Strings\" and his latest LAIKA vision, \"Wildwood.\"",
+      "url": "https://www.indiewire.com/features/interviews/rooney-mara-on-wildwood-director-travis-knight-1235231558/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MixCollage-30-Nov-2026-03-33-PM-9518.jpg?w=650",
+      "publishedAt": "2026-12-01T16:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzMTU1Ni8",
+      "title": "Travis Knight Spent 16 Years Holding on to ‘Wildwood’ — Now, He Has to Let It Go",
+      "description": "IndieWire Honors: The Spark Award winner on what a fellow animator taught him about directing, how grief changed his stop-motion epic, and why a film needs someone on the other side of the screen.",
+      "url": "https://www.indiewire.com/features/interviews/travis-knight-wildwood-laika-interview-indiewire-honors-1235231556/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/travis_knight.png?w=650",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-NjLTEyMzUyMzE1NzAv",
+      "title": "2026 New York Film Critics Circle Award Winners — Updating Live",
+      "description": "Voting for the 92nd edition of the prestigious critics group's awards is underway. Keep up with the winners below, as they're announced.",
+      "url": "https://www.indiewire.com/awards/results/2026-new-york-film-critics-circle-award-winners-list-nyfcc-1235231570/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/08/T_16236-Edit-e1796147363201.jpg?w=650",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-xlLTEyMzUyMzE3NzIv",
+      "title": "‘The Studio’ Season 2 Trailer: Seth Rogen Hits a Madonna Biopic Red Carpet as Apple TV Reveals March Premiere Date",
+      "description": "Guest stars for Season 2 include Julia Garner, Michael Keaton, Donald Glover, Paul Rudd, Emma Stone, Danny McBride, A$AP Rocky, and Channing Tatum.",
+      "url": "https://www.indiewire.com/news/trailers/the-studio-season-2-trailer-seth-rogen-apple-1235231772/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/TheStudioSeason2Trailer.jpg?w=650",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-bGF2LXZha2FyY2h1aw",
+      "title": "Slava: Shooting With Music review – Ukraine’s philanthropist-physicist rock star gives it both barrels",
+      "description": "When he’s not fronting rock band Okean Elzy, Svyatoslav Vakarchuk hangs out with Chris Martin and tours the frontline of the Russia-Ukraine war cheering up the troops, according to this watchable tribute Part concert film, part band-backstory and part history lesson – and all those parts seasoned with a generous dollop of hagiography – this documentary pays tribute to Ukrainian rock band Okean Elzy and, above all, to the group’s lead singer, Svyatoslav “Slava” Vakarchuk. And there are lots of reasons to celebrate Slava and his bandmates’ heroism, given they’ve contributed profits from their concerts to various war-related charities. Slava also serves his country by touring the frontline and training camps with an acoustic guitar to cheer up the troops, who look genuinely chuffed to see him. But are Okean Elzy any good? Well, that’s probably a question better answered by our colleagues in the music press, but to these ears they sound pretty decent, in the mould of big 1990s/2000s stadium guitar bands. So it’s no surprise to see them hanging out and/or performing with Chris Martin of Coldplay and Robert Del Naja of Massive Attack, the latter interviewed extensively here. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/slava-shooting-with-music-review-okean-elzy-svyatoslav-vakarchuk",
+      "image": "https://i.guim.co.uk/img/media/435f8a716969522f470d7fe539a7a992bf6b5c0c/51_0_1125_900/master/1125.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=e491bdb77ef9bb7334e160aed1ea3e5d",
+      "publishedAt": "2026-12-01T13:00:02.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-9mLWNsaWZmLWJvb3Ro",
+      "title": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
+      "description": "Director insists that using artificial intelligence to adjust the appearance of Brad Pitt’s wig isn’t ‘hurting cinema’ and film-makers must embrace the new tech David Fincher has defended his use of generative AI in his new film, The Further Mis-Adventures of Cliff Booth, a follow-up to Quentin Tarantino’s Once Upon a Time in Hollywood, saying he “just [doesn’t] understand why people’s bowels are in an uproar”. In an interview with the Telegraph , Fincher said that he isn’t “hurting cinema” by using AI in his film-making: “I feel that cinema has to embrace technologies that support the audacity of the ideas that should be underpinning it. Technologies that enable you to do new things faster and easier allow you to take more risks in future.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+      "image": "https://i.guim.co.uk/img/media/04e55cbcf4216d20995545a1574b0944af293c9c/421_239_1153_922/master/1153.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f50b81545fa967e21d71dad5d0885ba",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
@@ -34,30 +202,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/01/chao-review-dazzling-animation-brightens-gag-stuffed-romance-of-a-merprincess-who-marries-a-human",
       "image": "https://i.guim.co.uk/img/media/22d21a0242be02ffb77b414f7126cab8a1ca2057/375_0_850_680/master/850.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=257104d8139ccaa5559f331e9f6a7dbd",
       "publishedAt": "2026-12-01T10:00:21.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-xsLWRlY2FkZXMtYWdv",
-      "title": "Is James Bond still cool? Or should he have handed in his licence to kill decades ago?",
-      "description": "As the world’s most famous spy prepares for his latest incarnation, Guardian writers reveal whether they are shaken or stirred by the role, the franchise and new boy Robert Pattinson There are two distinct aspects to James Bond. One is the film series, a loosely connected string of spy capers built around the charismatic personality of a superspy. Some of these films are good, others are dreadful. For every Skyfall there is a Spectre. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/01/is-james-bond-still-cool-or-should-he-have-handed-in-his-licence-to-kill-decades-ago",
-      "image": "https://i.guim.co.uk/img/media/7271dcb1dca470ebd9bf670b38729333277932ed/289_0_2918_2335/master/2918.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0661f9ff7e074a175b228b4e71a7a8e5",
-      "publishedAt": "2026-12-01T07:00:18.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "guardian-YXMtYS1tdXNpY2lhbg",
-      "title": "Finding My Voice review – heartfelt drama about teenager in care desperate to make it as a musician",
-      "description": "A gifted 15-year-old caught up in the British care system dreams of becoming a singer-songwriter – but this film is vague on the details Years of austerity hang over this low-budget British drama about growing up poor in 21st-century Britain; a sense of safety nets stretched beyond repair, leaving families with nothing to catch them if they fall. Director Arabella Burfitt-Dons works from a script by Donna Taylor, about a gifted teenager who dreams of becoming a singer-songwriter. It’s a story rooted in genuine concerns, and occasionally it packs a punch, but a lack of realism in the details makes the whole thing feel flimsy and unconvincing. Anais Garness is 15-year-old Melanie, who has an audition coming up for a scholarship at a performing arts college. But there’s a lot going on at home: her mum Lisa (ex-EastEnder Michelle Ryan) is drinking, leaving Melanie to care for her three younger siblings. Then one night, something unthinkable happens, and social services become involved. Melanie is taken into care, and placed separately from her siblings; first she goes to live with an aunt, then to a foster home where a single foster carer seems to be in charge of a football team’s worth of kids. One of them is Freya, who has been in the system for years, and has missing episodes, disappearing for days and returning with a large amount of cash. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/01/finding-my-voice-review-heartfelt-drama-about-teenager-in-care-desperate-to-make-it-as-a-musician",
-      "image": "https://i.guim.co.uk/img/media/0268ef63b9bd46904c0757749ac9e1586db7ef67/583_78_1263_1010/master/1263.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=cfd4846916e6c0193e52ee5318220160",
-      "publishedAt": "2026-12-01T07:00:16.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
@@ -124,18 +268,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-bi0xMjM1MjMxNjI3Lw",
-      "title": "Virginie Efira on the ‘All of a Sudden’ Whiteboard Scene, Long Takes with Hamaguchi, and Extreme Roles Like with Verhoeven",
-      "description": "The French star of Ryusuke Hamaguchi's Oscar contender \"All of a Sudden\" (and favorite out of Paul Verhoeven's \"Benedetta\") joins IndieWire's \"Screen Talk\" podcast.",
-      "url": "https://www.indiewire.com/features/podcast/virgine-efira-screen-talk-interview-all-of-a-sudden-1235231627/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2304824537.jpg?w=650",
-      "publishedAt": "2026-11-30T19:29:28.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-LXJ5YW4tZ29zbGluZw",
       "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
       "description": "Latest expansion in George Lucas’s franchise sees Gosling as a rogue pilot alongside Amy Adams and Matt Smith Moviegoers are headed back to a galaxy far, far away – Disney has released the first look at Star Wars: Starfighter, the latest feature film in the never-ending expansion of the Star Wars universe, starring Ryan Gosling as a rogue pilot. The first trailer for director Shawn Levy’s Starfighter, slated for release next summer, finds Gosling’s jaded Kade Auberon beaming across the galaxy in a variety of hyper-speed aircraft. Disney has touted the film as featuring “all-new characters and locations”, including a Force-sensitive young boy (Flynn Gray) who Kade is tasked with protecting from mysterious pursuers. The film, written by Jonathan Tropper, also stars Amy Adams as the boy’s mother, along with Mia Goth, Matt Smith and Aaron Pierre in as-yet undisclosed roles. Continue reading...",
@@ -145,54 +277,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Trailers"
-    },
-    {
-      "id": "indiewire-RvLTEyMzUyMzEzOTkv",
-      "title": "For Peter Farrelly, There’s No Other Actor Quite Like His ‘I Play Rocky’ Discovery Anthony Ippolito",
-      "description": "IndieWire Honors: Director Farrelly shares how his \"I Play Rocky\" star, a Breakthrough Award recipient, \"created his own reality. He'd read there was going to be a movie about the making of ‘Rocky’ and he decided to be in it.\"",
-      "url": "https://www.indiewire.com/features/interviews/peter-farrelly-actor-i-play-rocky-anthony-ippolito-1235231399/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2300961274.jpg?w=650",
-      "publishedAt": "2026-11-30T18:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzMTI1Mi8",
-      "title": "How ‘I Play Rocky’ Star Anthony Ippolito Landed the Role That Changed His Life",
-      "description": "IndieWire Honors: For his Breakthrough Award-winning role in \"I Play Rocky,\" the 26-year-old actor chased the role of Sylvester Stallone. And against all odds, he got it.",
-      "url": "https://www.indiewire.com/features/interviews/i-play-rocky-anthony-ippolito-indiewire-honors-1235231252/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/ANTHONY-IPPOLITO.png?w=650",
-      "publishedAt": "2026-11-30T18:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-W4tMTIzNTIzMTU4NS8",
-      "title": "Michael De Luca and Pamela Abdy Land at Netflix After Rocky Warner Bros. Run",
-      "description": "The former film chiefs have creative chops, having made \"Sinners\" and \"One Battle After Another,\" but were also responsible for flops like \"Digger.'",
-      "url": "https://www.indiewire.com/news/breaking-news/michael-de-luca-pamela-abdy-land-at-netflix-rocky-warner-bros-run-1235231585/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/03/GettyImages-2174562281.jpg?w=650",
-      "publishedAt": "2026-11-30T17:49:45.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-Zy0xMjM1MTg4Nzk2Lw",
-      "title": "‘Star Wars: Starfighter’ First Trailer Features Ryan Gosling as a Wisecracking Rebel on the Run: ‘I’m a Hot Commodity’",
-      "description": "There's aliens aplenty and a cute kid in Disney's latest effort to revive \"Star Wars.”",
-      "url": "https://www.indiewire.com/news/trailers/star-wars-starfighter-first-trailer-ryan-gosling-1235188796/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-12.06.38-PM.png?w=650",
-      "publishedAt": "2026-11-30T17:20:47.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Trailers"
     },
     {
@@ -208,42 +292,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-V5LTEyMzUyMzE0ODMv",
-      "title": "‘Being Heumann’ Filmmaker Siân Heder ‘Knew She Had a Movie the Moment’ She Met Breakout Star Ruth Madeley",
-      "description": "IndieWire Honors: Casting the role of a real-life icon is daunting enough, but one of this year's Breakthrough Award winners more than stepped up to the challenge.",
-      "url": "https://www.indiewire.com/features/interviews/being-heumann-filmmaker-sian-heder-on-ruth-madeley-1235231483/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2294589307-e1796044623941.jpg?w=650",
-      "publishedAt": "2026-11-30T16:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XctMTIzNTIzMDU5NC8",
-      "title": "‘Being Heumann’ Star Ruth Madeley Has Always Been Working Toward This Moment",
-      "description": "IndieWire Honors: Our Breakthrough Award winner has been \"unashamedly ambitious\" since she was just a kid. Leading a Hollywood film? That was always part of the plan, but as she tells IndieWire, she's also really enjoying the ride.",
-      "url": "https://www.indiewire.com/features/interviews/being-heumann-star-ruth-madeley-indiewire-honors-interview-1235230594/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/RUTH-MADELEY.png?w=650",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-dG9ieS1zdGVwaGVucw",
-      "title": "Post your questions for Toby Stephens",
-      "description": "From trying to kill James Bond to playing Tony Blair, Toby Stephens has had quite a career. As he returns in Māori gothic horror Mārama – ask him anything It’s hard to imagine what it must be like having Dame Maggie Smith as your mum, and Sir Robert Stephens as your dad. Whether this explains why Toby Stephens grew up to try to kill James Bond with a giant space laser in 2002’s Die Another Day, create a killer robot in 2013’s The Machine or – perhaps the most evil of all – play Tony Blair in 2016’s The Journey, perhaps only his therapist knows. Stephens made his name in theatre, playing Coriolanus and Hamlet for the Royal Shakespeare Company, while building a screen career that included The Camomile Lawn, The Tenant of Wildfell Hall and The Great Gatsby. His films include Orlando, Twelfth Night and Severance, while television roles range from Mr Rochester in Jane Eyre to Capt Flint in Black Sails, John Robinson in Lost in Space and Poseidon in Percy Jackson and the Olympians. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/post-your-questions-for-toby-stephens",
-      "image": "https://i.guim.co.uk/img/media/46f7bd44cecb98ca21bfb4acf30845335c288fdc/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a2beed145ab458126105e5dfea22c421",
-      "publishedAt": "2026-11-30T15:16:26.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
       "description": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
@@ -254,18 +302,6 @@
       "source": "BBC Culture",
       "sourceColour": "red",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-y1yb2JvdC1zYXRpcmU",
-      "title": "DreamQuil review – Elizabeth Banks and John C Reilly lead line in Stepford Wives-ish domestic-robot satire",
-      "description": "Alex Prager’s near-future horror posits a polluted future where a family are under strain from a mother’s frequent recourse to hi-tech meet-ups, but lacks satiric edge Scads of near-future-set films and TV shows have taken to using doppelgangers, clones, robots and multiple-universe residents to explore fractured identity, conformity, existential choice and all that jazz, and you can get a little sick of it. This debut feature for artist-turned-filmmaker Alex Prager is yet another take on those themes, and while it has a strong cast and striking production design, the air leaches out of it so quickly that all that’s left is a sticky goo that achieves little satirical impact. In a future America where the air is so noxious that residents in an unnamed city live inside their apartments nearly all the time, people have to use pods that look like tanning beds or mini holodecks to get face time with others. Estate agent Carol (Elizabeth Banks, who always seems game for this sort of stylised lark) shares a physical space with her teacher spouse Gary (John C Reilly, once again playing a schlubby husband) and their pre-adolescent son Quentin (Toby Larsen). But the fact that avid pod-user Carol is so seldom “there” with her family has put a strain on her marriage and relationship with her kid. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/dreamquil-review-elizabeth-banks-and-john-c-reilly-lead-line-is-stepford-wives-ish-domestic-robot-satire",
-      "image": "https://i.guim.co.uk/img/media/ad9486c32d006a6517d88d47efd30146db7904bd/469_0_2042_1634/master/2042.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=d6c9c6d2f77c0ebf66378efa5bec4e5e",
-      "publishedAt": "2026-11-30T13:00:54.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "guardian-W1vdGhlci10cmF1bWE",
@@ -376,18 +412,6 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-VhcnQtaW4td2ludGVy",
-      "title": "Steven Spielberg to make a western written by Paul Thomas Anderson",
-      "description": "Jessie Buckley, Cillian Murphy and Mark Rylance will reportedly star in adaptation of The Heart in Winter Steven Spielberg has announced his next project: a western scripted by Paul Thomas Anderson. According to Deadline , the two Oscar-winning film-makers will collaborate for an adaptation of Kevin Barry’s 2024 novel The Heart in Winter. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/23/spielberg-western-paul-thomas-anderson-heart-in-winter",
-      "image": "https://i.guim.co.uk/img/media/e1f49c81d555e4febe4fdd970d1f485ba0014e13/328_331_2849_2279/master/2849.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=00e751fcc1fc3ef2004960afbc45a4b3",
-      "publishedAt": "2026-11-23T18:10:31.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-5hdGhhbi1maWVsZGVy",
       "title": "You Can See Everything’s vibes-check approach is an insult to objective truth",
       "description": "For three hours, Nathan Fielder opts not to quiz convicted criminal Elizabeth Holmes on the details of her deception. Instead, he looks into her eyes and asks if she’s for real. Is that why his film has been so successful? • This article does not contain major spoilers Sometimes, people who have lied lie about whether or not they’ve lied. They even, on occasion, fail to tell the truth despite having sworn to do so – in court, for instance, or staring deeply into the eyes of someone who is sitting right there . Is that a shock? Probably not. We all engage in versions of such behaviour every day. We understand that the current climate of mutually clueless echo chambers helps claptrap gain traction. But we can still recognise the difference between little white lies and big red flags. We know that the moment anyone starts using the phrase “my truth” it’s time to cancel the wedding. Continue reading...",
@@ -398,18 +422,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-3ZpZS1kZWxheXMtZGM",
-      "title": "Delays mean Robert Pattinson doesn’t have to do a third Batman movie. DC Studios had better persuade him – and fast",
-      "description": "The actor’s new role as James Bond could be bad news for DC, as a new owner, new chief and new director already threaten to shake and stir Gotham’s distinctive hero Can one actor play both Batman and James Bond? This is the question many have been asking since Robert Pattinson was announced as the new 007 . The obvious answer is yes: the 40-year-old Englishman has the poise, charisma and steel to join His Majesty’s Secret Service, and saving Gotham could soon become something he fits in between assignments. Among all the furore over Pattinson’s appointment, it would have been easy to miss some rather less cheering news for the citizens of Gotham. According to the Wrap , delays to The Batman: Part II have freed the actor from his contractual obligation to make a third film. The sequel is now due in February 2028, almost six years after the first instalment. He could still sign a new deal, of course, but Warner Bros will have to persuade its caped crusader to stick around. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/20/robert-pattinson-batman-james-bond-third-movie-delays-dc",
-      "image": "https://i.guim.co.uk/img/media/c8c00617b792d1d53f2d2b318820d5758dc61551/592_0_2225_1782/master/2225.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=61f3b312ec6467b1632eb4f185e73958",
-      "publishedAt": "2026-11-20T15:35:15.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-cm9vZ2UtZGlja2Vucw",
