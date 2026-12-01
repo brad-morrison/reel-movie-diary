@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:48:55.256Z",
+  "generatedAt": "2026-12-01T12:42:22.691Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 2
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+      "description": "Channel 4 has defended the film, which follows the ex-BBC newsreader after his conviction, in the wake of criticism from victims' charities.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d39/live/0fc75000-ed6b-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-01T11:49:06.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-cnJpZXMtYS1odW1hbg",
+      "title": "ChaO review – dazzling animation brightens gag-stuffed romance of a merprincess who marries a human",
+      "description": "Yasuhiro Aoki’s film plunges us into a colourful world of zippy slapstick but its central pairing is hobbled by feeble characterisation Yasuhiro Aoki’s animated feature debut whisks you away on an aquatic adventure that moves at breakneck speed. The film is set within an imagined Shanghai where humans and merpeople coexist, but wastes little time with exposition. Instead, we are immediately plunged into a colourful world where creatures with gills and fins roam freely among humans, even commuting to work in special water tubes. Fascinatingly, the human characters also appear to possess similarly exaggerated features and, at first glance, there doesn’t seem to be that much of a difference between these two species. Yet discrimination still exists. Amid the rush of visual gags and slapstick is a whirlwind love story. Stephan, a human engineer, reluctantly agrees to marry the smitten ChaO, a bubbly merprincess, a union that purports to foster greater amity between the two cultures. Stephan’s motives are not entirely selfless; pushed by his boss towards the nuptials, he hopes to gain a better position at his shipping company. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/chao-review-dazzling-animation-brightens-gag-stuffed-romance-of-a-merprincess-who-marries-a-human",
+      "image": "https://i.guim.co.uk/img/media/22d21a0242be02ffb77b414f7126cab8a1ca2057/375_0_850_680/master/850.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=257104d8139ccaa5559f331e9f6a7dbd",
+      "publishedAt": "2026-12-01T10:00:21.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-xsLWRlY2FkZXMtYWdv",
+      "title": "Is James Bond still cool? Or should he have handed in his licence to kill decades ago?",
+      "description": "As the world’s most famous spy prepares for his latest incarnation, Guardian writers reveal whether they are shaken or stirred by the role, the franchise and new boy Robert Pattinson There are two distinct aspects to James Bond. One is the film series, a loosely connected string of spy capers built around the charismatic personality of a superspy. Some of these films are good, others are dreadful. For every Skyfall there is a Spectre. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/is-james-bond-still-cool-or-should-he-have-handed-in-his-licence-to-kill-decades-ago",
+      "image": "https://i.guim.co.uk/img/media/7271dcb1dca470ebd9bf670b38729333277932ed/289_0_2918_2335/master/2918.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0661f9ff7e074a175b228b4e71a7a8e5",
+      "publishedAt": "2026-12-01T07:00:18.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-YXMtYS1tdXNpY2lhbg",
+      "title": "Finding My Voice review – heartfelt drama about teenager in care desperate to make it as a musician",
+      "description": "A gifted 15-year-old caught up in the British care system dreams of becoming a singer-songwriter – but this film is vague on the details Years of austerity hang over this low-budget British drama about growing up poor in 21st-century Britain; a sense of safety nets stretched beyond repair, leaving families with nothing to catch them if they fall. Director Arabella Burfitt-Dons works from a script by Donna Taylor, about a gifted teenager who dreams of becoming a singer-songwriter. It’s a story rooted in genuine concerns, and occasionally it packs a punch, but a lack of realism in the details makes the whole thing feel flimsy and unconvincing. Anais Garness is 15-year-old Melanie, who has an audition coming up for a scholarship at a performing arts college. But there’s a lot going on at home: her mum Lisa (ex-EastEnder Michelle Ryan) is drinking, leaving Melanie to care for her three younger siblings. Then one night, something unthinkable happens, and social services become involved. Melanie is taken into care, and placed separately from her siblings; first she goes to live with an aunt, then to a foster home where a single foster carer seems to be in charge of a football team’s worth of kids. One of them is Freya, who has been in the system for years, and has missing episodes, disappearing for days and returning with a large amount of cash. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/finding-my-voice-review-heartfelt-drama-about-teenager-in-care-desperate-to-make-it-as-a-musician",
+      "image": "https://i.guim.co.uk/img/media/0268ef63b9bd46904c0757749ac9e1586db7ef67/583_78_1263_1010/master/1263.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=cfd4846916e6c0193e52ee5318220160",
+      "publishedAt": "2026-12-01T07:00:16.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
     {
       "id": "indiewire-3QtMTIzNTIzMTc0OC8",
       "title": "‘The Invite’ Wins Best Feature at 2026 Gotham Film Awards — Complete Winners List",
@@ -210,7 +258,7 @@
     {
       "id": "guardian-y1yb2JvdC1zYXRpcmU",
       "title": "DreamQuil review – Elizabeth Banks and John C Reilly lead line in Stepford Wives-ish domestic-robot satire",
-      "description": "Alex Prager’s near-future horror posits a polluted future where a family are under strain from a mother’s frequent recourse to hi-tech meet-ups, but lacks satiric edge Scads of near-future-set films and TV shows have taken to using doppelgangers, clones, robots and multiple-universe residents to explore fractured identity, conformity, existential choice and all that jazz, and you can a little sick of it. This debut feature for artist-turned-filmmaker Alex Prager is yet another take on those themes, and while it has a strong cast and striking production design, the air leaches out of it so quickly that all that’s left is a sticky goo that achieves little satirical impact. In a future America where the air is so noxious that residents in an unnamed city live inside their apartments nearly all the time, people have to use pods that look like tanning beds or mini holodecks to get face time with others. Estate agent Carol (Elizabeth Banks, who always seems game for this sort of stylised lark) shares a physical space with her teacher spouse Gary (John C Reilly, once again playing a schlubby husband) and their pre-adolescent son Quentin (Toby Larsen). But the fact that avid pod-user Carol is so seldom “there” with her family has put a strain on her marriage and relationship with her kid. Continue reading...",
+      "description": "Alex Prager’s near-future horror posits a polluted future where a family are under strain from a mother’s frequent recourse to hi-tech meet-ups, but lacks satiric edge Scads of near-future-set films and TV shows have taken to using doppelgangers, clones, robots and multiple-universe residents to explore fractured identity, conformity, existential choice and all that jazz, and you can get a little sick of it. This debut feature for artist-turned-filmmaker Alex Prager is yet another take on those themes, and while it has a strong cast and striking production design, the air leaches out of it so quickly that all that’s left is a sticky goo that achieves little satirical impact. In a future America where the air is so noxious that residents in an unnamed city live inside their apartments nearly all the time, people have to use pods that look like tanning beds or mini holodecks to get face time with others. Estate agent Carol (Elizabeth Banks, who always seems game for this sort of stylised lark) shares a physical space with her teacher spouse Gary (John C Reilly, once again playing a schlubby husband) and their pre-adolescent son Quentin (Toby Larsen). But the fact that avid pod-user Carol is so seldom “there” with her family has put a strain on her marriage and relationship with her kid. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/nov/30/dreamquil-review-elizabeth-banks-and-john-c-reilly-lead-line-is-stepford-wives-ish-domestic-robot-satire",
       "image": "https://i.guim.co.uk/img/media/ad9486c32d006a6517d88d47efd30146db7904bd/469_0_2042_1634/master/2042.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=d6c9c6d2f77c0ebf66378efa5bec4e5e",
       "publishedAt": "2026-11-30T13:00:54.000Z",
@@ -218,54 +266,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-eXotZHJhbWEtMTk4MA",
-      "title": "Early Cranes review – 1980s wartime fable set in a Kyrgyz village is a wonderfully sunlit rural fantasy",
-      "description": "In this gentle, rereleased drama, a boy whose father is away fighting in the 1940s is tasked with a risky mission – obtaining vital fodder for a farm’s horses There’s a terrific energy and exuberance to this 1980 movie from Kyrgyz film-maker Bolotbek Shamshiyev, along with a delicate sweetness and some bold formal daring in the final, ambiguous sequence. It is based on the 1975 novella by the Soviet Kyrgyz author and Gorbachev adviser Chinghiz Aitmatov; the “early cranes” of the title are a good omen, the sign of a good harvest, and may have been intended to recall Mikhail Kalatozov’s hugely influential Soviet war film The Cranes Are Flying. The setting is a remote Kyrgyz village in the early 1940s during the second world war, where all the menfolk have been called up to serve on the eastern front. Sultanmurat (Emil Boronchiyev) is a boisterous teen, shyly in love with Myyzagul (Nurgul Kendirbayeva), a girl in his class. Poor Sultanmurat also daydreams about his dad, who is away at the war, and there is a vivid, sunlit fantasy sequence in which this smiling, good-humoured man has returned to the family’s cottage to be with Sultanmurat’s mother and his brother and sister. His demeanour is sunnier than when he finally appears again, in a moment that is perhaps also fantasy, showing him returning from the war in uniform. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/early-cranes-review-kyrgyz-drama-1980",
-      "image": "https://i.guim.co.uk/img/media/2e6b13dffad226483d1030b4444428503d555c7e/153_0_2061_1648/master/2061.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=0ec91170f5ab44c703936b86036c609c",
-      "publishedAt": "2026-11-30T10:00:56.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-mVlbGdvb2QtbW92aWU",
-      "title": "‘I find immense comfort’: why Uncut Gems is my feelgood movie",
-      "description": "The latest in our series of writers detailing their go-to comfort watches is an unlikely pick for the Safdies’ anxiety-inducing New York spiral Here’s a tip: if you’ve ever wanted to watch someone’s eyes go blank from sheer anxiety in a manner of seconds, just suggest a Safdies film for a casual viewing experience. Across their respective careers, New York-hailing brothers Josh and Benny Safdie have cultivated a cinematic style that capably reproduces the feeling of, let’s say, losing track of a pre-holiday shopping list at the very exact moment you drop your car keys in a gutter and your phone runs out of battery. High-pressure situations are on the menu at all times, and even as they continued their everything-all-at-once filmic swarm last year – the former with the full-throttle coming-of-age jeremiad Marty Supreme, and the latter with the devastating drug spiral of The Smashing Machine – their end-of-an-era 2019 masterwork Uncut Gems still stands as their nerviest and most vertigo-inducing work to date. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie",
-      "image": "https://i.guim.co.uk/img/media/4031b61b51ef874443dc1305e1b2a02996063495/435_0_2144_1716/master/2144.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f968a6ac3d02fabc8a6e6e7350c82161",
-      "publishedAt": "2026-11-30T10:00:56.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "guardian-cmVudHMtZm9ja2Vycw",
-      "title": "How real-life misfortune imitated fiction for the man behind the original Meet the Parents",
-      "description": "Greg Glienna wrote and directed the first film version that Universal bought and remade – but a legal error meant he signed away his rights to his own original film Greg Glienna made the funniest film you didn’t know existed. In the case of his original 1992 version of Meet the Parents, it is less you can see everything and more you can’t see anything since Universal refuse to let him release the movie in any form and screenings are strictly prohibited outside of film festivals. The same cannot be said for the franchise it spawned, a series that has so far grossed over $1.15bn at the box office. The fourth instalment, Focker-in-Law , was released worldwide this week and sees Ariana Grande join regulars Robert De Niro, Ben Stiller and Owen Wilson. The story begins with an 18-year-old Glienna, then an aspiring comedian and film-maker, taking an acting class at the Second City in Chicago and improvising a scene in which his character meets his girlfriend’s father for the first time. While Glienna, speaking on the phone from his California home, would not go as far as to say he “lived with” the idea for the next decade, he did return to the premise when he made short film The Vase. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/greg-glienna-original-meet-the-parents-fockers",
-      "image": "https://i.guim.co.uk/img/media/bd77ac2a7052590a43a21cd4e0ee915b167a858b/15_0_1695_1356/master/1695.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c3c6cc79190332dbb4a15da2aa9f5600",
-      "publishedAt": "2026-11-30T07:08:23.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "TV comics film Christmas special at Norfolk lakes",
-      "description": "The well-loved duo and keen anglers get stuck in during the secret filming in September.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2n83rxjgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f03/live/7f7a2400-e8e2-11f1-a3b9-79c60ec9ab33.jpg",
-      "publishedAt": "2026-11-30T05:48:19.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
     },
     {
       "id": "guardian-W1vdGhlci10cmF1bWE",
@@ -289,18 +289,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Actor and comedian PJ Gallagher dies aged 51",
-      "description": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99b7/live/11b79e90-eb0b-11f1-a094-5fdc692f3e33.jpg",
-      "publishedAt": "2026-11-28T13:34:39.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "TV"
     },
     {
