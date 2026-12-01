@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:31:58.583Z",
+  "generatedAt": "2026-12-01T01:02:16.104Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,90 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-3QtMTIzNTIzMTc0OC8",
+      "title": "Gotham Film Awards 2026 Winners — Updating Live",
+      "description": "Awards season is officially underway. Keep up with all the excitement from the first major ceremony of the year.",
+      "url": "https://www.indiewire.com/awards/results/gotham-film-awards-2026-winners-list-1235231748/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/Screen-Shot-2026-11-30-at-3.44.06-PM.png?w=650",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VzLTEyMzUyMzE2NDgv",
+      "title": "Watch the ‘Spider-Man: Brand New Day’ VFX Supervisor Explain Why You Sometimes Have to Shoot Footage You Know You Won’t Use",
+      "description": "Jerome Chen knows that keeping departments on the same page is often more important than maximizing efficiency on set.",
+      "url": "https://www.indiewire.com/features/craft/spider-man-brand-new-day-vfx-craft-roundtables-1235231648/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/RP_B9507.jpg?w=650",
+      "publishedAt": "2026-11-30T23:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-RzLTEyMzUyMzE1OTIv",
+      "title": "How to Watch the 2026 Gotham Film Awards",
+      "description": "The awards race is officially underway. Here's how to make sure you don't miss the first major ceremony of the season.",
+      "url": "https://www.indiewire.com/news/general-news/how-to-watch-stream-2026-gotham-film-awards-1235231592/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/08/img_54050.webp?w=650",
+      "publishedAt": "2026-11-30T22:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-by0xMjM1MjMxNjIyLw",
+      "title": "John Turturro Taught Tatiana Maslany That Great Artists Always Act Like Beginners",
+      "description": "IndieWire Honors: Maslany has worked with our Vanguard Award recipient on two films and a play in recent years. She tells IndieWire why his process and enthusiasm remain infectious.",
+      "url": "https://www.indiewire.com/features/interviews/tatiana-maslany-working-with-john-turturro-1235231622/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/The-Only-Living-Pickpocket-in-New-York_Group_5445.jpg?w=650",
+      "publishedAt": "2026-11-30T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-3MtMTIzNTIyOTM4My8",
+      "title": "John Turturro Doesn’t Mind If Audiences Throw Things at Him",
+      "description": "IndieWire Honors: Our Vanguard Award winner opens up about a 2026 that included one of the best film roles of his career. But he might be more excited about the Knicks and the play he did in Boston.",
+      "url": "https://www.indiewire.com/features/interviews/john-turturro-interview-only-living-pickpocket-oscar-buzz-knicks-1235229383/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/JOHN-TURTURRO.png?w=650",
+      "publishedAt": "2026-11-30T20:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-bi0xMjM1MjMxNjI3Lw",
+      "title": "Virginie Efira on the ‘All of a Sudden’ Whiteboard Scene, Long Takes with Hamaguchi, and Extreme Roles Like with Verhoeven",
+      "description": "The French star of Ryusuke Hamaguchi's Oscar contender \"All of a Sudden\" (and favorite out of Paul Verhoeven's \"Benedetta\") joins IndieWire's \"Screen Talk\" podcast.",
+      "url": "https://www.indiewire.com/features/podcast/virgine-efira-screen-talk-interview-all-of-a-sudden-1235231627/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2304824537.jpg?w=650",
+      "publishedAt": "2026-11-30T19:29:28.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-LXJ5YW4tZ29zbGluZw",
+      "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
+      "description": "Latest expansion in George Lucas’s franchise sees Gosling as a rogue pilot alongside Amy Adams and Matt Smith Moviegoers are headed back to a galaxy far, far away – Disney has released the first look at Star Wars: Starfighter, the latest feature film in the never-ending expansion of the Star Wars universe, starring Ryan Gosling as a rogue pilot. The first trailer for director Shawn Levy’s Starfighter, slated for release next summer, finds Gosling’s jaded Kade Auberon beaming across the galaxy in a variety of hyper-speed aircraft. Disney has touted the film as featuring “all-new characters and locations”, including a Force-sensitive young boy (Flynn Gray) who Kade is tasked with protecting from mysterious pursuers. The film, written by Jonathan Tropper, also stars Amy Adams as the boy’s mother, along with Mia Goth, Matt Smith and Aaron Pierre in as-yet undisclosed roles. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
+      "image": "https://i.guim.co.uk/img/media/eb5cd0610885c9eba34a99e1fd0e55f6c09c8de8/338_0_1670_1336/master/1670.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=61e9645ba01a27be62a172e6bc80e113",
+      "publishedAt": "2026-11-30T18:43:33.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Trailers"
+    },
     {
       "id": "indiewire-RvLTEyMzUyMzEzOTkv",
       "title": "For Peter Farrelly, There’s No Other Actor Quite Like His ‘I Play Rocky’ Discovery Anthony Ippolito",
@@ -112,18 +196,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-3ItMTIzNTIzMTA4NC8",
-      "title": "Arnold Schwarzenegger and Adam Shankman on Santa, How ‘Terminator’ Predicted Today, and the Kind of Acting School Only Bob Rafelson Would Send the Iconic Star to",
-      "description": "\"The Man with the Bag\" marks the duo's first project together, but as they tell IndieWire, connecting over a Christmas movie was just the beginning for two guys who love to hype each other up.",
-      "url": "https://www.indiewire.com/features/interviews/arnold-schwarzenegger-adam-shankman-santa-terminator-1235231084/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MWTB_UT_250212_ENOCLA_00126R_Crop2_3000.jpg?w=650",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
       "description": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
@@ -137,7 +209,7 @@
     },
     {
       "id": "guardian-y1yb2JvdC1zYXRpcmU",
-      "title": "DreamQuil review – Elizabeth Banks and John C Reilly lead line is Stepford Wives-ish domestic-robot satire",
+      "title": "DreamQuil review – Elizabeth Banks and John C Reilly lead line in Stepford Wives-ish domestic-robot satire",
       "description": "Alex Prager’s near-future horror posits a polluted future where a family are under strain from a mother’s frequent recourse to hi-tech meet-ups, but lacks satiric edge Scads of near-future-set films and TV shows have taken to using doppelgangers, clones, robots and multiple-universe residents to explore fractured identity, conformity, existential choice and all that jazz, and you can a little sick of it. This debut feature for artist-turned-filmmaker Alex Prager is yet another take on those themes, and while it has a strong cast and striking production design, the air leaches out of it so quickly that all that’s left is a sticky goo that achieves little satirical impact. In a future America where the air is so noxious that residents in an unnamed city live inside their apartments nearly all the time, people have to use pods that look like tanning beds or mini holodecks to get face time with others. Estate agent Carol (Elizabeth Banks, who always seems game for this sort of stylised lark) shares a physical space with her teacher spouse Gary (John C Reilly, once again playing a schlubby husband) and their pre-adolescent son Quentin (Toby Larsen). But the fact that avid pod-user Carol is so seldom “there” with her family has put a strain on her marriage and relationship with her kid. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/nov/30/dreamquil-review-elizabeth-banks-and-john-c-reilly-lead-line-is-stepford-wives-ish-domestic-robot-satire",
       "image": "https://i.guim.co.uk/img/media/ad9486c32d006a6517d88d47efd30146db7904bd/469_0_2042_1634/master/2042.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=d6c9c6d2f77c0ebf66378efa5bec4e5e",
@@ -220,42 +292,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-V3LTEyMzUyMjk3Mjkv",
-      "title": "For Comedian Demi Adejuyigbe, Making Silly Videos Has Made Way for Getting Serious About Movies",
-      "description": "IndieWire Honors: The comedian known for his special \"Demi Adejuyigbe Is Going to Do One (1) Backflip\" talks his upcoming hosting gig, his \"Kung Fu Hustle\" Criterion essay, and one day becoming a filmmaker.",
-      "url": "https://www.indiewire.com/features/interviews/indiewire-honors-host-demi-adejuyigbe-interview-1235229729/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/DEMI-ADEJUYIGBE-1.jpg?w=650",
-      "publishedAt": "2026-11-29T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XMtMTIzNTIzMTM3Mi8",
-      "title": "Box Office: ‘Hexed’ Bombs with $32 Million, Continuing Disney’s Original Animation Struggles",
-      "description": "The Mouse House has suffered a string of flops like \"Wish\" and \"Elio\" as it has searched for a new franchise.",
-      "url": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDHEXE_WD016.jpg?w=650",
-      "publishedAt": "2026-11-29T16:18:36.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cC0xMjM1MjMxMzY4Lw",
-      "title": "‘Cliff Booth’ Opens with $4.16 Million in IMAX Limited Release. Why Did Netflix Leave Money on the Table?",
-      "description": "The streamer is reporting box office and giving movies longer theatrical windows. That's a good thing. But why not go all in?",
-      "url": "https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX009.jpg?w=650",
-      "publishedAt": "2026-11-29T16:01:53.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Actor and comedian PJ Gallagher dies aged 51",
       "description": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
@@ -277,30 +313,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-1hLTEyMzUyMzA3NDMv",
-      "title": "‘Odyssey’ Cinematographer Hoyte van Hoytema Was More Interested in the Intimate Than the Epic",
-      "description": "In spite of the film's IMAX cameras and massive scale, the director of photography says that what always interested him and Christopher Nolan was the humanity at the core of their spectacular adventure.",
-      "url": "https://www.indiewire.com/features/craft/odyssey-cinematography-hoyte-van-hoytema-1235230743/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDODYS_UV014.jpg?w=650",
-      "publishedAt": "2026-11-27T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZC0xMjM1MjMwNzQyLw",
-      "title": "Forget Photorealism: How ‘Wildwood’ Made Its Handmade Digital Artistry Visible",
-      "description": "Wētā FX Supervisors Dan Macarin and Sabine Laimer tell IndieWire how they matched the tones and textures of Laika's stop-motion film.",
-      "url": "https://www.indiewire.com/features/animation/weta-fx-visual-effects-supervisors-stop-motion-wildwood-1235230742/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDWILD_EC241.jpg?w=650",
-      "publishedAt": "2026-11-27T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -406,18 +418,6 @@
       "url": "https://www.theguardian.com/film/2026/nov/20/robert-pattinson-batman-james-bond-third-movie-delays-dc",
       "image": "https://i.guim.co.uk/img/media/c8c00617b792d1d53f2d2b318820d5758dc61551/592_0_2225_1782/master/2225.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=61f3b312ec6467b1632eb4f185e73958",
       "publishedAt": "2026-11-20T15:35:15.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-bi1jaG9pY2UtYm9uZA",
-      "title": "Robert Pattinson’s gift for cool, sensual menace makes him an exquisite choice as James Bond | Peter Bradshaw",
-      "description": "Pattinson is a character actor whose talent for inscrutable appraisal may mean a new era for 007. Will this more willowy, classy Bond leave sexism in the shadows? • New James Bond announced ... and the name’s Pattinson, Robert Pattinson • Share your thoughts on the casting • Pattinson’s journey from Harry Potter and Twilight to James Bond If it wasn’t Bond … maybe it would have been Dr No in some hi-tech reboot. But Robert Pattinson – with his movie-star chops and track record in hip A24-type character turns, and his gift for cool, inscrutable appraisal and sensual menace – is an exquisite choice as 007, playing on the darker and more sophisticated notes of Pattinson’s performing personality. And let’s hope, incidentally, that the actor now isn’t forced into a five-hour daily gym regimen to bulk up. I like the taller and more willowy Bond that Pattinson represents, the Bond from whose frame the tux hangs gracefully, the Bond with elegant abandon who’s a former British Naval officer, not a former US Navy Seal, the Bond who with a crinkly-eyed reptilian grin can style out waking up with a hangover after too many whisky-and-sodas at the baccarat table. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/16/robert-pattinson-choice-bond",
-      "image": "https://i.guim.co.uk/img/media/fdbe68e252d8ff1f72989ac7e4235a2529bcdaf7/560_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=c29c1c63795ebe2c85106d977dd8ed49",
-      "publishedAt": "2026-11-16T15:14:37.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
