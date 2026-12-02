@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:58:18.163Z",
+  "generatedAt": "2026-12-02T06:47:44.286Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "description": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d5a/live/1aa32a90-ee19-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-12-02T06:25:36.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-bnRlcnZpZXctMjAyMw",
+      "title": "I spent 90 minutes with Michael Caine three years ago. It taught me a lot about love",
+      "description": "There’s fame and there’s Michael Caine fame. But what does six decades of being a top-tier icon do to your sense of fun, family – and frailty? Michael Caine dies aged 93 A life in pictures Peter Bradshaw on Caine’s legacy These days, interviewers never get proper time with movie stars. That is the received wisdom, at least: what writers grumble to one another while waiting in a hotel for their 15 minutes at the junket, like parents’ evening or the dentist. Once you’re in, the stars are desperate to stay on-message, often hovered over by a personal publicist to check they don’t say anything of interest. Covid made it worse, of course: you really had to keep your distance, especially if they were elderly, and video chats became normalised. Sad, really. And many of these people aren’t even real stars anyway, not proper icons. That’s the gist, anyway. And then, three years ago, I spent an hour and a half with Michael Caine , then 90, in his penthouse on Chelsea Harbour. His wife, Shakira, welcomed me in and gave me coffee, and I got to inspect their pot plants and the balcony, the deep caramel carpets and whopping glossy desk, the big beige sofa for football watching and the photos of their grandchildren – not all of them, of course, because there must have been 5,000, more than I’ve ever seen in any other home. And I got to ask anything I liked. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/02/michael-caine-interview-2023",
+      "image": "https://i.guim.co.uk/img/media/9212cc2f39457510c7200d9423bdf74c4978a63b/143_0_1877_1501/master/1877.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a9cdf129e3363926534247ea0d02adf",
+      "publishedAt": "2026-12-02T06:00:25.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-aG9yZ2FuLWdhdGlzcw",
+      "title": "‘Titters about my height? I turn them into compliments’: Martin Freeman on his best roles – and starring in Only Murders in London",
+      "description": "Ahead of the British Only Murders in the Building, the actor is grilled by fans and friends – including Sharon Horgan and Mark Gatiss – about future parts, addictive shows and his ‘very limited height’ When Martin Freeman’s wife Rachel heard the new season of Only Murders in the Building would be set in London, she advised her husband to throw his hat in the ring. “To tell my team, ‘If there’s anything they want me to do, I’ll do it’,” he says. “So I did,” says Freeman. The pair were big fans of the Disney+ series, which stars Steve Martin, Martin Short and Selena Gomez as a trio of true-crime podcasters and is notorious for the calibre of its cameos: this season features Jennifer Saunders, Olivia Colman, Jim Broadbent and Jamie Demetriou. Yet it’s Freeman’s turn as actor Hugh Gregory – who plays the brutish British version of Brazzos, the TV detective made famous by Martin’s character Charles – who brings the biggest laughs. Continue reading...",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/martin-freeman-best-roles-only-murders-in-london-building-horgan-gatiss",
+      "image": "https://i.guim.co.uk/img/media/c77d2191a4eb3f3160d2d6f016e940850547c48e/383_119_2269_1815/master/2269.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=640d80e793460d7cbcff9297ed7cad47",
+      "publishedAt": "2026-12-02T05:00:21.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-24tMTIzNTIzMTc3Ni8",
+      "title": "Who’s Really Getting Off on ‘The Hunting Wives’?",
+      "description": "Netflix's addictive crime drama has its viewers debating what they want from their entertainment — and what a \"queer TV show\" even is in 2026.",
+      "url": "https://www.indiewire.com/features/commentary/the-hunting-wives-season-2-sex-scenes-audience-reaction-1235231776/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/TCDHUWI_ZX049.jpg?w=650",
+      "publishedAt": "2026-12-02T01:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "indiewire-VwLTEyMzUyMzE4MjYv",
       "title": "How ‘La Bola Negra’ Crafts a Love (and a Sadness) That Lives Across Time",
@@ -76,18 +124,6 @@
       "category": "TV"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-      "description": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/94f4/live/af7d94f0-edc1-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-01T22:31:28.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-ZS0xMjM1MjMyMTk0Lw",
       "title": "Christopher Nolan Remembers Michael Caine: ‘A Master Who Brought Heart and Humor and Grace to Films’",
       "description": "The actor and director enjoyed a 15-year collaboration that lasted from \"Batman Begins\" through \"Tenet.\"",
@@ -113,7 +149,7 @@
     },
     {
       "id": "guardian-YWluZS10cmlidXRlcw",
-      "title": "Sandra Bullock, Anthony Hopkins and more pay tribute to Michael Caine: ‘He was a god in my house’",
+      "title": "Christopher Nolan, Sandra Bullock and more pay tribute to Michael Caine: ‘He was a god in my house’",
       "description": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legendary British actor who has died at the age of 93. News of his death was confirmed by his family to Deadline, who wrote: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.” Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
       "image": "https://i.guim.co.uk/img/media/493cc500e6dc8f00f9731c0b0a1c791c76769b82/78_32_1821_1457/master/1821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=88484a781f53292a9e70950100b6e2f4",
@@ -212,23 +248,11 @@
       "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
       "description": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
       "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d650/live/129612b0-edb3-11f1-99a1-253766e7ad8b.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7c95/live/9860dc30-ee13-11f1-a9a8-412f2227814f.jpg",
       "publishedAt": "2026-12-01T18:32:36.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VtLTEyMzUyMzE2ODAv",
-      "title": "David Greaves Delights in the Surprises — Even with Footage from 1972",
-      "description": "IndieWire Honors: Editor Anne de Mare tells IndieWire about the rare pleasure of working with David Greaves, this season's Magnify Award winner, on his documentary, \"Once Upon a Time in Harlem.\"",
-      "url": "https://www.indiewire.com/features/interviews/anne-de-mare-david-greaves-once-upon-a-time-in-harlem-1235231680/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/GettyImages-2258187866.jpg?w=650",
-      "publishedAt": "2026-12-01T18:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -278,18 +302,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-9mLWNsaWZmLWJvb3Ro",
-      "title": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
-      "description": "Director insists that using artificial intelligence to adjust the appearance of Brad Pitt’s wig isn’t ‘hurting cinema’ and film-makers must embrace the new tech David Fincher has defended his use of generative AI in his new film, The Further Mis-Adventures of Cliff Booth, a follow-up to Quentin Tarantino’s Once Upon a Time in Hollywood, saying he “just [doesn’t] understand why people’s bowels are in an uproar”. In an interview with the Telegraph , Fincher said that he isn’t “hurting cinema” by using AI in his film-making: “I feel that cinema has to embrace technologies that support the audacity of the ideas that should be underpinning it. Technologies that enable you to do new things faster and easier allow you to take more risks in future.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
-      "image": "https://i.guim.co.uk/img/media/04e55cbcf4216d20995545a1574b0944af293c9c/421_239_1153_922/master/1153.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f50b81545fa967e21d71dad5d0885ba",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-LXJ5YW4tZ29zbGluZw",
@@ -398,18 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-G9yeS1kaXJlY3RvcnM",
-      "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
-      "description": "Thirty years after the roles that made her famous, the star of Three Colours: White and the Before trilogy is busier than ever – as a screenwriter and director. But, she says, a lot of people have tried to keep her down To listen to Julie Delpy talk about her workload is to feel the need for a nap coming on. She is writing six screenplays at the moment that range from dark comedies to thrillers. “I don’t do monoculture,” she says. If her producer hadn’t reined her in, she would be working on five horror film scripts too. The actor, writer and director says she doesn’t sleep well – she can sit at her desk for up to 18 hours, writing “until I run out of steam. I know you could think I’m exaggerating. I’m not. If you look at my computer, you will see how bad it is.” We’re on a video call, Delpy from her home in Los Angeles. She is charming – intense and funny in big black-framed glasses. “I look so weird with this angle on my hair,” she says, of the ceiling light behind her. “Like an angry bald man!” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
-      "image": "https://i.guim.co.uk/img/media/207f4bfc289684e56747486d5449e43fc55dda6f/259_0_7713_6173/master/7713.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a4046d6bb5632e7be4cb7228acc14bd9",
-      "publishedAt": "2026-11-26T10:00:52.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-5hdGhhbi1maWVsZGVy",
