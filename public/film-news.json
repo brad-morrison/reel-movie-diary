@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:42:34.864Z",
+  "generatedAt": "2026-12-02T18:39:11.168Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 4
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,150 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-cy0xMjM1MjMyMzA0Lw",
+      "title": "‘Josephine’ Director Beth de Araújo and Stars Gemma Chan and Mason Reeves Bring ‘Radical Authenticity’",
+      "description": "IndieWire Honors: Ahead of \"Josephine\" director Beth de Araújo and stars Gemma Chan and Mason Reeves receiving the Impact Award, the film's composer Miles Ross recalls what made their work on the film so inspiring.",
+      "url": "https://www.indiewire.com/features/interviews/josephine-composer-beth-de-araujo-gemma-chan-mason-reeves-1235232304/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2301849517.jpg?w=650",
+      "publishedAt": "2026-12-02T18:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VyLTEyMzUyMzE4NDUv",
+      "title": "Finding ‘Josephine’: Beth de Araújo Never Gave Up on Her ‘Taxi Driver’-Inspired Vision of a Hypervigilant 8-Year-Old",
+      "description": "IndieWire Honors: Our Impact Award winners, director Beth de Araújo and actor/producer Gemma Chan, reflect on years of persistence that culminated in casting fellow honoree Mason Reeves.",
+      "url": "https://www.indiewire.com/features/interviews/inside-making-josephine-taxi-driver-1235231845/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/BETH-DE-ARAUJO-GEMMA-CHAN-MASON-REEVES.png?w=650",
+      "publishedAt": "2026-12-02T18:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "How Sir Michael Caine had the last laugh with his film flops",
+      "description": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-12-02T17:59:37.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "description": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d5a/live/1aa32a90-ee19-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-12-02T16:49:54.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XMtMTIzNTIzMTk1Mi8",
+      "title": "Lee Chang-dong Watched ‘Possible Love’ Star Jeon Do-yeon Become ‘More Confident’ and ‘More Free’ Across 20 Years",
+      "description": "IndieWire Honors: Master Korean filmmaker Lee Chang-dong looks back on his first film with our Performance Award winner Jeon Do-yeon, \"Secret Sunshine,\" and how her maturing craft paved the way to his latest film, \"Possible Love.\"",
+      "url": "https://www.indiewire.com/features/interviews/lee-chang-dong-jeon-do-yeon-performances-1235231952/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/possible-Love_BTS_R32_AAA01797_RT_New.jpg?w=650",
+      "publishedAt": "2026-12-02T16:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjMyMzA5Lw",
+      "title": "‘Your Mother Your Mother Your Mother’ Dominates Spirit Awards Nominations with 7 Nods",
+      "description": "Comedians John Early and Kate Berlant, who will also host the March 6 ceremony, announced the nominees for the 2027 Indie Spirits live on Film Independent's Instagram.",
+      "url": "https://www.indiewire.com/awards/results/2027-film-independent-spirit-awards-nominations-1235232309/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/YMX3_03452_R.jpg?w=650",
+      "publishedAt": "2026-12-02T16:02:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dvLTEyMzUyMzE1NTcv",
+      "title": "Jeon Do-yeon’s Journey to ‘Possible Love’ Began Two Decades Ago with Lee Chang-dong’s ‘Secret Sunshine’",
+      "description": "IndieWire Honors: Jeon is a household name in Korea, but to many in the U.S., she's a breakout discovery. Our Performance Award winner talks about the complex journey to \"Possible Love\" and one of the richest roles of her career.",
+      "url": "https://www.indiewire.com/features/interviews/jeon-do-yeon-journey-possible-love-began-two-decades-ago-1235231557/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/JEON-DO-YEON.png?w=650",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-GluLXRpbWJlcmxha2U",
+      "title": "‘Not a lot of people know that’: the best Michael Caine impressions, from Steve Coogan to Tom Hanks to Justin Timberlake",
+      "description": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world? In all of history, very few people have been impersonated as widely as Michael Caine. This is for good reason: here was a man with a distinct accent, diction rivalled only in its uniqueness by Christopher Walken’s, and a catchphrase – spurious as it was – upon which countless performers could hang their hats. We’ll start with the foundational text, the impersonations that spawned a legion of impersonations. During a 1972 episode of Parkinson, Peter Sellers slipped unprompted into his Michael Caine. His Caine was unaffected and matter of fact but he did love to quote from the Guinness Book of Records. “It takes a man in a tweed suit five and a half seconds to fall from the top of Big Ben to the ground,” he said, before adding: “Now there’s not many people know that.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/02/best-michael-caine-impressions-steve-coogan-tom-hanks-justin-timberlake",
+      "image": "https://i.guim.co.uk/img/media/312d603c951c4da17687ead085ffee3f5e0bc5e3/377_134_1466_1173/master/1466.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e6a2bf13e8498bb13376bef677cc1975",
+      "publishedAt": "2026-12-02T15:54:49.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-24tMTIzNTIzMjA5MS8",
+      "title": "How Dolly Alderton Made ‘Pride and Prejudice’ Her Own",
+      "description": "Jane Austen's novel hasn't just been adapted for the screen before — it's been made into some of our most iconic movies and shows. That didn't scare writer/showrunner Dolly Alderton, who tells IndieWire how she turned one of our best romances into six episodes of fresh, faithful TV.",
+      "url": "https://www.indiewire.com/features/interviews/pride-and-prejudice-2026-tv-dolly-alderton-made-it-her-own-1235232091/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/PP_Episodic_Image_39.jpg?w=650",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-bi0xMjM1MjMxNzYyLw",
+      "title": "‘Ben’Imana’ Trailer: Rwanda’s First-Ever Oscar Submission Is a Deeply Moving Story of Life After Genocide",
+      "description": "Exclusive: Marie-Clémentine Dusabejambo’s remarkable debut feature already made history at this year's Cannes, and it seems poised to continue its run through awards season.",
+      "url": "https://www.indiewire.com/news/trailers/benimana-trailer-rwanda-first-ever-oscar-submission-1235231762/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/BEN_BANN-2-copy.jpg?w=650",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-NlLWRvY3VtZW50YXJ5",
+      "title": "Just Look Up review – Climate Defiance channels thrilling 60s-style idealism as it takes on corporate bullies",
+      "description": "Energetic documentary follows the efforts of the US direct-action group to raise awareness and disrupt corporate practices Of all the trials faced by the environmentally aware, a minor but significant irritation was being told that if they disliked Adam McKay’s laborious and self-congratulatory climate satire Don’t Look Up , they were part of the problem. At all events, McKay is now executive producer on this very good documentary which glancingly references his earlier film in its title. It is a study of the non-violent US direct action group Climate Defiance , working in the tradition of Act Up and the 60s civil rights movement, that is composed almost entirely of young people; they are part of a generation who still, it seems, have some energy and idealism. Their leader is the gentle, unworldly, slightly eccentric Michael Greenberg, who disconcertingly has a second life as a standup comic in a goofy-weird Steven Wright vein. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/02/just-look-up-review-climate-defiance-documentary",
+      "image": "https://i.guim.co.uk/img/media/de06e5f115f2617461f11f7372077170a83dec6d/922_36_2261_1809/master/2261.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=3e3969b77cf7c7427d039239bab2c31b",
+      "publishedAt": "2026-12-02T13:00:31.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-1hLTEyMzUyMzIzMTkv",
+      "title": "Berlin Film Festival to Open with Courtroom Drama ‘Zoma,’ with ‘Teachers’ Lounge’ Breakout Leonie Benesch and Fassbinder Icon Barbara Sukowa",
+      "description": "Willem Dafoe will serve as president of the 77th edition, running February 10-21, 2027.",
+      "url": "https://www.indiewire.com/news/festivals/berlin-film-festival-2027-opener-zoma-1235232319/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/OY1QrtuknEqe.jpg?w=650",
+      "publishedAt": "2026-12-02T12:56:26.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "guardian-LWhlcm8tY29ja25leQ",
       "title": "‘I’m a cockney with a brain and a million in the bank’: Michael Caine was the ultimate working-class hero",
@@ -28,15 +172,15 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-      "description": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d5a/live/1aa32a90-ee19-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-02T11:46:08.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
+      "id": "guardian-G0tZG9jdW1lbnRhcnk",
+      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+      "description": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December . Sign up here to be emailed a link when the film is live Continue reading...",
+      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+      "image": "https://i.guim.co.uk/img/media/957f6dec1a8ee34b1e924a5c925bf2a53729185c/649_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c159a472e2520d69b86568e06f400bb1",
+      "publishedAt": "2026-12-02T10:00:58.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -54,7 +198,7 @@
     {
       "id": "guardian-dXQtcmVkLWNhcnBldA",
       "title": "‘Zendaya knows I can be a little unhinged’: super-stylist Law Roach on fame, burnout and his best red-carpet moments",
-      "description": "Roach dressed the biggest A-listers in Hollywood, from Ariana Grande to Céline Dion. Then he became a star in his own right. He talks about the pain and pleasure of his ‘service job’ and why he tried and failed to retire ‘Being a stylist is sometimes a thankless business,” says Law Roach. The self-proclaimed “image architect” is on a mission to redistribute power in fashion. At Monday’s Fashion Awards where he presented the award for model of the year, he had stuffed his table with not just celebrities but stylists too. “I wanted to use this opportunity to highlight them,” he says. “Because one, I am a stylist; and two, I know how much work goes into a big carpet.” Of course “stylist” is a misnomer. True, Roach is currently “ stylist in residence ” for the retailer Asos, and rose to fame dressing A-listers such as Zendaya, Céline Dion, Anne Hathaway, Ariana Grande and Jennifer Hudson. He’s put archive pieces centre stage and popularised so-called method dressing, in which actors channel their film roles in their looks – see Zendaya in tennis-ball heels while promoting Challengers in 2024. According to Launchmetrics , a platform that measures “media impact value”, Zendaya’s appearance in a Schiaparelli couture dress for the London premiere of The Odyssey, which Roach styled, generated $21.9m for the fashion label in one week. But at some point this decade – he can’t say when “because it’s so crazy” – Roach became the talent himself. Continue reading...",
+      "description": "Roach dressed the biggest A-listers in Hollywood, from Ariana Grande to Céline Dion. Then he became a star in his own right. He talks about the pain and pleasure of his ‘service job’ and why he tried and failed to retire ‘Being a stylist is sometimes a thankless business,” says Law Roach. The self-proclaimed “image architect” is on a mission to redistribute power in fashion. At Monday’s Fashion Awards where he presented the award for model of the year, he had stuffed the table he curated for the fashion retailer Asos with not just celebrities but stylists too. “I wanted to use this opportunity to highlight them,” he says. “Because one, I am a stylist; and two, I know how much work goes into a big carpet.” Of course “stylist” is a misnomer. True, Roach is currently “ stylist in residence ” for the retailer Asos, and rose to fame dressing A-listers such as Zendaya, Céline Dion, Anne Hathaway, Ariana Grande and Jennifer Hudson. He’s put archive pieces centre stage and popularised so-called method dressing, in which actors channel their film roles in their looks – see Zendaya in tennis-ball heels while promoting Challengers in 2024. According to Launchmetrics , a platform that measures “media impact value”, Zendaya’s appearance in a Schiaparelli couture dress for the London premiere of The Odyssey, which Roach styled, generated $21.9m for the fashion label in one week. But at some point this decade – he can’t say when “because it’s so crazy” – Roach became the talent himself. Continue reading...",
       "url": "https://www.theguardian.com/fashion/2026/dec/02/zendaya-unhinged-stylist-law-roach-fame-burnout-red-carpet",
       "image": "https://i.guim.co.uk/img/media/61b342260a3d980c8d4ce221a73c7acb5cc1cf38/2176_3269_6403_5122/master/6403.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=463b435b848ac83fc885aa555015b586",
       "publishedAt": "2026-12-02T10:00:28.000Z",
@@ -65,7 +209,7 @@
     },
     {
       "id": "guardian-WVudGFyeS1jYW5hZGE",
-      "title": "‘Who gets to define what is a nuisance?’: documentary tackles human v polar bear battle",
+      "title": "‘Fascinating place with a polar bear jail’: Inside a town’s struggle to coexist with apex predator",
       "description": "In the unusual award-winning documentary Nuisance Bear, tensions in the remote Canadian town of Churchill and its ‘polar bear jail’ come to a head Welcome to the polar bear capital of the world . Each year tourists flock to Churchill, a remote port town on the western shore of Hudson Bay in Canada, hoping to spot these white behemoths as they roam the vast windswept tundra. But as a narrator says in the opening minutes of Nuisance Bear , a new documentary: “Stories are like mazes. They lead us where we least expect.” In Churchill, that can include banishment to what is known as “polar bear jail”. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/02/nuisance-bear-documentary-canada",
       "image": "https://i.guim.co.uk/img/media/d92b2e6f52083cd9aacfb6ce270b0d7f6f81bfac/1370_0_2041_1634/master/2041.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=68655b79e17d1a3f6a47464941ad5db9",
@@ -86,30 +230,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-XctdmVpdC1oZWxtZXI",
-      "title": "Gondola review – wordless romance and uproarious flights of fancy in quirky cable car comedy",
-      "description": "There may be no dialogue but there’s plenty of charm in this silent romcom set against the beautiful mountains of Georgia Along with the nominative determinism, German film-maker Veit Helmer offers us some genuine charm and innocent sweetness with his novella-sized film Gondola – which is that rarest of things, a silent film. That is, a film without dialogue: nothing is spoken, only a few words are written on boards. It’s a quirky comedy set on a cable car, like a romcom version of Where Eagles Dare directed by Jacques Tati. Yet for all the innocence, there is something quite adult going on here. Helmer sets his film in the beautiful mountains of Georgia, a country with which the director has a longstanding association. Mathilde Irrmann plays Iva, a young woman who returns to her home village after the death of her father, whose coffin is precariously transported down the valley in the cable car. It is in this cable-car system that Iva then gets a job. She is a kind of conductor, with an elaborate coin-counting ticket dispenser, wearing a rather chic flight-attendant-style uniform. Children, old ladies and even barnyard animals have to be loaded into the cable car. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/02/gondola-review-veit-helmer",
-      "image": "https://i.guim.co.uk/img/media/52c3a0e66e91d454cafa71ac6f73cb278e7ac6f5/94_0_2835_2268/master/2835.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=c154f89e2ea79c8a9c9859efd0b657aa",
-      "publishedAt": "2026-12-02T07:00:25.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-eS1pbi1waWN0dXJlcw",
-      "title": "‘I never thought I was making a western’: 60 years of The Good, the Bad and the Ugly – in pictures",
-      "description": "Six decades on, Sergio Leone’s iconic spaghetti western stands up as one of the most influential films ever made. A new book explores its explosive standoffs – both on and off camera Continue reading...",
-      "url": "https://www.theguardian.com/film/gallery/2026/dec/02/i-never-thought-i-was-making-a-western-60-years-of-the-good-the-bad-and-the-ugly-in-pictures",
-      "image": "https://i.guim.co.uk/img/media/583f3329ffd3392f4ed8202089c4fd4314919fd8/276_0_2559_2048/master/2559.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0bb16fe60af92cefd1a379aa8dfcf812",
-      "publishedAt": "2026-12-02T07:00:24.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-bnRlcnZpZXctMjAyMw",
@@ -196,42 +316,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-JlLTEyMzUyMTMxNzkv",
-      "title": "Fall Festival Movies Sold: Courteney Cox’s ‘Evil Genius’ Lands at Netflix",
-      "description": "Patricia Arquette and David Harbour star in the true crime thriller from the \"Friends\" actress.",
-      "url": "https://www.indiewire.com/news/festivals/fall-festival-movies-sold-so-far-babies-ink-elsinore-1235213179/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/EVIL-GENIUS-TIFF-Still.jpg?w=650",
-      "publishedAt": "2026-12-01T23:09:59.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjMyMTk0Lw",
-      "title": "Christopher Nolan Remembers Michael Caine: ‘A Master Who Brought Heart and Humor and Grace to Films’",
-      "description": "The actor and director enjoyed a 15-year collaboration that lasted from \"Batman Begins\" through \"Tenet.\"",
-      "url": "https://www.indiewire.com/news/general-news/christopher-nolan-remembers-michael-caine-1235232194/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/NolanCaine.jpg?w=650",
-      "publishedAt": "2026-12-01T22:13:23.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-NrLTEyMzUyMzE5NzAv",
-      "title": "Justin H. Min Stars in the Gay Dark Comedy Short ‘Callback,’ Now in the Oscar Race and Streaming Online",
-      "description": "Matthew Puccini's Oscar-qualifying, sinisterly funny short centers on a gay couple who are both actors — what could be more of a nightmare? It's now streaming online, with Elliot Page and Chris Columbus aboard as executive producers.",
-      "url": "https://www.indiewire.com/features/interviews/watch-gay-oscar-qualifying-short-callback-1235231970/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Callback_ShortsMonAmour800.jpg?w=650",
-      "publishedAt": "2026-12-01T22:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-YWluZS10cmlidXRlcw",
       "title": "Christopher Nolan, Sandra Bullock and more pay tribute to Michael Caine: ‘He was a god in my house’",
       "description": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 ‘I spent 90 minutes with Michael Caine three years ago. It taught me a lot about love’ Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legendary British actor who has died at the age of 93. News of his death was confirmed by his family to Deadline, who wrote: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.” Continue reading...",
@@ -244,75 +328,15 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-cy0xMjM1MjMxODI3Lw",
-      "title": "What Walt Disney Animation Studios Can Do to Un-Hex Itself",
-      "description": "Disney Animation has long been too big to truly fail, but right now it's also too big to succeed.",
-      "url": "https://www.indiewire.com/features/animation/walt-disney-animation-five-fixes-to-lackluster-releases-1235231827/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDHEXE_WD005.jpg?w=650",
-      "publishedAt": "2026-12-01T21:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMxOTUxLw",
-      "title": "Phil Lord and Chris Miller on the Team That Brought Rocky to Life in ‘Project Hail Mary’",
-      "description": "IndieWire Honors: The directors celebrate the team of artists who solved one of their film's biggest challenges: breathing life into a rock-like alien creature.",
-      "url": "https://www.indiewire.com/features/interviews/phil-lord-chris-miller-project-hail-mary-collaborators-1235231951/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/PHM_18788_R2_rgb.jpg?w=650",
-      "publishedAt": "2026-12-01T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-bi0xMjM1MjMyMDgxLw",
-      "title": "‘Wicker’ Filmmakers Reuniting with Black Bear on Horror Comedy ‘The Repossession’",
-      "description": "Eleanor Wilson and Alex Huston Fischer will direct Megan Amram's script about a woman who becomes friends with the demon who possessed her.",
-      "url": "https://www.indiewire.com/news/breaking-news/wicker-filmmakers-making-horror-comedy-the-repossession-1235232081/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/W_R_00006.jpg?w=650",
-      "publishedAt": "2026-12-01T20:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-Nhci1jb250ZW5kZXJz",
       "title": "You Can See Everything and The Invite lead early charge to the Oscars",
-      "description": "Documentary and one-location comedy take home major prizes at Gotham awards and New York Film Critics Circle Nathan Fielder’s documentary You Can See Everything and Olivia Wilde’s relationship comedy The Invite have secured early prizes in the race to next year’s Oscars. Last night’s Gotham awards saw The Invite take home best feature and best supporting performance for Penélope Cruz. The actor shared the win with Tom Courtenay who won for the dementia drama Queen at Sea. Continue reading...",
+      "description": "Documentary and one-location comedy take home major prizes at Gotham awards and New York Film Critics Circle Elizabeth Holmes documentary You Can See Everything and Olivia Wilde’s relationship comedy The Invite have secured early prizes in the race to next year’s Oscars. Last night’s Gotham awards saw The Invite take home best feature and best supporting performance for Penélope Cruz. The actor shared the win with Tom Courtenay who won for the dementia drama Queen at Sea. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
       "image": "https://i.guim.co.uk/img/media/453c77132d8bbc25879a957b4043bc6a635503ab/343_142_2303_1842/master/2303.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fca67a8f5a3d803c235a0a16b103cc2c",
       "publishedAt": "2026-12-01T20:00:42.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-eS0xMjM1MjI5NzcwLw",
-      "title": "How James Ortiz, Neal Scanlan, Paul Lambert, and Mag Sarnowska Created Ryan Gosling’s Alien Scene Partner for ‘Project Hail Mary’",
-      "description": "IndieWire Honors: The Innovation Award recipients talk about how they merged performance, creature design, and visual effects to create one of the year's most iconic and endearing movie characters.",
-      "url": "https://www.indiewire.com/features/interviews/project-hail-mary-vfx-creature-puppeteering-team-rocky-1235229770/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/JAMES-ORTIZ-NEAL-SCANLAN-PAUL-LAMBERT-MAG-SARNOWSKA-1.png?w=650",
-      "publishedAt": "2026-12-01T20:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-m8tMTIzNTIzMjA2OS8",
-      "title": "Angela Russo-Otstot Upped to President at Russo Brothers’ AGBO",
-      "description": "Russo-Otstot has been Chief Creative Officer of the \"Everything Everywhere All at Once\" production banner since 2022 and will retain that role in addition to her new title.",
-      "url": "https://www.indiewire.com/news/business/angela-russo-otstot-upped-president-russo-brothers-agbo-1235232069/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2272044133.jpg?w=650",
-      "publishedAt": "2026-12-01T19:00:40.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -350,18 +374,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-2gtY2luZW1hLWRpZXM",
-      "title": "Michael Caine, British icon of cinema, dies aged 93",
-      "description": "One of the most recognisable British actors, his long career included 60s classics Alfie and The Italian Job, and hits such as The Dark Knight • Michael Caine, one of the most recognisable British actors, dies aged 93 – latest updates • Peter Bradshaw: Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand • Caine interviewed in 2023 • A life in pictures – gallery Michael Caine, British cultural icon and one of the most admired actors in cinema, has died aged 93. His family said in a statement: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
-      "image": "https://i.guim.co.uk/img/media/0660b1b8ebfdb7436f499e891b44bb18b5136e4b/321_403_1755_1404/master/1755.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2769a6e601175addd2c18a4d5d6c06a8",
-      "publishedAt": "2026-12-01T17:08:35.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "guardian-bGwtamFtZXMtYm9uZA",
