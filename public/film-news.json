@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:39:11.168Z",
+  "generatedAt": "2026-12-03T01:00:52.346Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,114 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-VzLTEyMzUyMzI2MDAv",
+      "title": "Watch the ‘Club Kid’ Casting Director Explain Why Jordan Firstman’s Close Friends Still Had to Audition",
+      "description": "At IndieWire's Craft Roundtables, Carmen Cuba broke down the delicate balance between authenticity and acting ability that the film had to strike.",
+      "url": "https://www.indiewire.com/features/craft/club-kid-casting-director-craft-roundtables-1235232600/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8062.jpg?w=650",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-2gtMTIzNTIzMjYxNi8",
+      "title": "‘You Can Shut Your Eyes, but You Can’t Shut Your Ears’: Watch Our Sound Roundtable Break Down the Best Audio Storytelling of 2026",
+      "description": "Artists from movies of every size sat down to discuss an art form that can make or break a film.",
+      "url": "https://www.indiewire.com/features/craft/indiewire-craft-roundtables-sound-panel-watch-1235232616/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A4792.jpg?w=650",
+      "publishedAt": "2026-12-02T23:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-V3LTEyMzUyMzI1MTgv",
+      "title": "‘Mystery Science Theater 3000’ Props Are Going Up for Auction, from Puppet Prototypes to Inflatable Moons",
+      "description": "\"MST3K\" creator Joel Hodgson tells IndieWire about the magic roots behind both the iconic series and its farewell charity auction.",
+      "url": "https://www.indiewire.com/features/interviews/mystery-science-theater-3000-auction-joel-hodgson-interview-1235232518/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/220_9999395_4.jpg?w=650",
+      "publishedAt": "2026-12-02T21:46:13.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-ZS0xMjM1MjMwODIxLw",
+      "title": "Carter Burwell Scored ‘Wild Horse Nine’ Like a Modern-Day Western",
+      "description": "The composer tells IndieWire about reuniting with Martin McDonough to explore surprisingly innocent CIA assassins and Easter Island.",
+      "url": "https://www.indiewire.com/features/craft/carter-burwell-scoring-wild-horse-nine-1235230821/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDWIHO_H4003.jpg?w=650",
+      "publishedAt": "2026-12-02T21:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VyLTEyMzUyMzI0MzQv",
+      "title": "‘Paper Tiger’ Producer Anthony Katagas Knows Only ‘People as Talented and Prepared’ as James Gray and Adam Driver Could Have Made This Movie",
+      "description": "IndieWire Honors: Gray's long-time producer expounds on the alchemy of our Wavelength Award winners' ethos and bond while making the gripping crime drama.",
+      "url": "https://www.indiewire.com/features/interviews/paper-tiger-producer-anthony-katagas-james-gray-adam-driver-1235232434/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2276049749.jpg?w=650",
+      "publishedAt": "2026-12-02T20:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-24tMTIzNTIzMjQwMS8",
+      "title": "To Make Their ‘Paper Tiger’ Roar, James Gray and Adam Driver Had to First Find a Shared Motivation",
+      "description": "IndieWire Honors: This season's Wavelength Award winners tell IndieWire how a creative bond borne of mutual admiration transformed when heartbreaking emotional candor became their third wheel.",
+      "url": "https://www.indiewire.com/features/interviews/paper-tiger-james-gray-adam-driver-shared-motivation-1235232401/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/ADAM-DRIVER-JAMES-GRAY.png?w=650",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzMjUxMS8",
+      "title": "‘Violent Night 2’ Review: David Harbour Reprises His Ass-Kicking Santa in a Less Jolly, Thematically Incoherent Sequel",
+      "description": "The twin specters of private equity and toxic masculinity haunt the halls of the film’s mall setting.",
+      "url": "https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDVINI_UV037.jpg?w=650",
+      "publishedAt": "2026-12-02T19:33:49.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-lzLTEyMzUyMzE3Mzcv",
+      "title": "The Violence in ‘Cliff Booth’ Delivers on the Threat Made by ‘Once Upon a Time in Hollywood’",
+      "description": "Quentin Tarantino and David Fincher's collaboration represents the apotheosis of both filmmakers' approach to screen carnage, but it's as beautiful as it is violent. SPOILERS AHEAD.",
+      "url": "https://www.indiewire.com/features/commentary/cliff-booth-violence-once-upon-a-time-in-hollywood-analysis-1235231737/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/UFP25_R02_104y_v04.189840.jpg?w=650",
+      "publishedAt": "2026-12-02T19:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-3QtMTIzNTIzMTkwNS8",
+      "title": "‘Project Hail Mary’ Wins 3 National Board of Review Prizes, Including Best Film and Director — See the Full List",
+      "description": "The Phil Lord- and Chris Miller-directed Amazon MGM film topped the annual list, with \"Wild Horse Nine\" also picking up three big wins.",
+      "url": "https://www.indiewire.com/awards/results/2026-national-board-of-review-winners-list-1235231905/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/03/MCDPRHA_MG028.jpg?w=650",
+      "publishedAt": "2026-12-02T19:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
     {
       "id": "indiewire-cy0xMjM1MjMyMzA0Lw",
       "title": "‘Josephine’ Director Beth de Araújo and Stars Gemma Chan and Mason Reeves Bring ‘Radical Authenticity’",
@@ -76,30 +184,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-cy0xMjM1MjMyMzA5Lw",
-      "title": "‘Your Mother Your Mother Your Mother’ Dominates Spirit Awards Nominations with 7 Nods",
-      "description": "Comedians John Early and Kate Berlant, who will also host the March 6 ceremony, announced the nominees for the 2027 Indie Spirits live on Film Independent's Instagram.",
-      "url": "https://www.indiewire.com/awards/results/2027-film-independent-spirit-awards-nominations-1235232309/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/YMX3_03452_R.jpg?w=650",
-      "publishedAt": "2026-12-02T16:02:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-dvLTEyMzUyMzE1NTcv",
-      "title": "Jeon Do-yeon’s Journey to ‘Possible Love’ Began Two Decades Ago with Lee Chang-dong’s ‘Secret Sunshine’",
-      "description": "IndieWire Honors: Jeon is a household name in Korea, but to many in the U.S., she's a breakout discovery. Our Performance Award winner talks about the complex journey to \"Possible Love\" and one of the richest roles of her career.",
-      "url": "https://www.indiewire.com/features/interviews/jeon-do-yeon-journey-possible-love-began-two-decades-ago-1235231557/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/JEON-DO-YEON.png?w=650",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-GluLXRpbWJlcmxha2U",
       "title": "‘Not a lot of people know that’: the best Michael Caine impressions, from Steve Coogan to Tom Hanks to Justin Timberlake",
       "description": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world? In all of history, very few people have been impersonated as widely as Michael Caine. This is for good reason: here was a man with a distinct accent, diction rivalled only in its uniqueness by Christopher Walken’s, and a catchphrase – spurious as it was – upon which countless performers could hang their hats. We’ll start with the foundational text, the impersonations that spawned a legion of impersonations. During a 1972 episode of Parkinson, Peter Sellers slipped unprompted into his Michael Caine. His Caine was unaffected and matter of fact but he did love to quote from the Guinness Book of Records. “It takes a man in a tweed suit five and a half seconds to fall from the top of Big Ben to the ground,” he said, before adding: “Now there’s not many people know that.” Continue reading...",
@@ -112,30 +196,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-24tMTIzNTIzMjA5MS8",
-      "title": "How Dolly Alderton Made ‘Pride and Prejudice’ Her Own",
-      "description": "Jane Austen's novel hasn't just been adapted for the screen before — it's been made into some of our most iconic movies and shows. That didn't scare writer/showrunner Dolly Alderton, who tells IndieWire how she turned one of our best romances into six episodes of fresh, faithful TV.",
-      "url": "https://www.indiewire.com/features/interviews/pride-and-prejudice-2026-tv-dolly-alderton-made-it-her-own-1235232091/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/PP_Episodic_Image_39.jpg?w=650",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-bi0xMjM1MjMxNzYyLw",
-      "title": "‘Ben’Imana’ Trailer: Rwanda’s First-Ever Oscar Submission Is a Deeply Moving Story of Life After Genocide",
-      "description": "Exclusive: Marie-Clémentine Dusabejambo’s remarkable debut feature already made history at this year's Cannes, and it seems poised to continue its run through awards season.",
-      "url": "https://www.indiewire.com/news/trailers/benimana-trailer-rwanda-first-ever-oscar-submission-1235231762/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/BEN_BANN-2-copy.jpg?w=650",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
-    },
-    {
       "id": "guardian-NlLWRvY3VtZW50YXJ5",
       "title": "Just Look Up review – Climate Defiance channels thrilling 60s-style idealism as it takes on corporate bullies",
       "description": "Energetic documentary follows the efforts of the US direct-action group to raise awareness and disrupt corporate practices Of all the trials faced by the environmentally aware, a minor but significant irritation was being told that if they disliked Adam McKay’s laborious and self-congratulatory climate satire Don’t Look Up , they were part of the problem. At all events, McKay is now executive producer on this very good documentary which glancingly references his earlier film in its title. It is a study of the non-violent US direct action group Climate Defiance , working in the tradition of Act Up and the 60s civil rights movement, that is composed almost entirely of young people; they are part of a generation who still, it seems, have some energy and idealism. Their leader is the gentle, unworldly, slightly eccentric Michael Greenberg, who disconcertingly has a second life as a standup comic in a goofy-weird Steven Wright vein. Continue reading...",
@@ -146,18 +206,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "indiewire-1hLTEyMzUyMzIzMTkv",
-      "title": "Berlin Film Festival to Open with Courtroom Drama ‘Zoma,’ with ‘Teachers’ Lounge’ Breakout Leonie Benesch and Fassbinder Icon Barbara Sukowa",
-      "description": "Willem Dafoe will serve as president of the 77th edition, running February 10-21, 2027.",
-      "url": "https://www.indiewire.com/news/festivals/berlin-film-festival-2027-opener-zoma-1235232319/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/OY1QrtuknEqe.jpg?w=650",
-      "publishedAt": "2026-12-02T12:56:26.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "guardian-LWhlcm8tY29ja25leQ",
@@ -254,54 +302,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-24tMTIzNTIzMTc3Ni8",
-      "title": "Who’s Really Getting Off on ‘The Hunting Wives’?",
-      "description": "Netflix's addictive crime drama has its viewers debating what they want from their entertainment — and what a \"queer TV show\" even is in 2026.",
-      "url": "https://www.indiewire.com/features/commentary/the-hunting-wives-season-2-sex-scenes-audience-reaction-1235231776/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/TCDHUWI_ZX049.jpg?w=650",
-      "publishedAt": "2026-12-02T01:45:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-VwLTEyMzUyMzE4MjYv",
-      "title": "How ‘La Bola Negra’ Crafts a Love (and a Sadness) That Lives Across Time",
-      "description": "Watch composer Raül Refree, casting directors Eva Leira and Yolanda Serrano, hair designer Pablo Morillas, and makeup designer Mariló Osuna of 'La Bola Negra' tell IndieWire about carrying an epic love story across timelines and beyond imagination.",
-      "url": "https://www.indiewire.com/craft-considerations/la-bola-negra-craft-considerations-score-casting-makeup-1235231826/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/CC_LaBolaNegra_Thumb_Key_A.jpg?w=650",
-      "publishedAt": "2026-12-02T00:32:34.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMyMTg4Lw",
-      "title": "Watch the ‘I Play Rocky’ Casting Director Break Down the Search for His Sylvester Stallone",
-      "description": "At IndieWire's Craft Roundtables, Rick Montgomery recalled the moment he knew that Anthony Ippolito was the right man for the job.",
-      "url": "https://www.indiewire.com/features/craft/i-play-rocky-casting-director-craft-roundtables-1235232188/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8116.jpg?w=650",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-JlLTEyMzUyMzIyMzMv",
-      "title": "Tony Gilroy Blasts Oscars for Ruling ‘Behemoth!’ Ineligible for Best Original Score: ‘Anticreative, Anti-Community’",
-      "description": "The film's original song contender \"Your God Is Sleeping\" by Lukas Frank is still eligible.",
-      "url": "https://www.indiewire.com/news/breaking-news/tony-gilroy-blasts-oscars-behemoth-ineligible-score-1235232233/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/Screenshot-2026-07-14-at-9.03.07-AM.png?w=650",
-      "publishedAt": "2026-12-01T23:53:12.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "guardian-My1sYXRlc3QtbmV3cw",
