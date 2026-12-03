@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:49:44.731Z",
+  "generatedAt": "2026-12-03T12:42:51.416Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 5
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,66 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-JlZS03LWRlY2VtYmVy",
+      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+      "description": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike. NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December. Sign up here to be emailed a link when the film is live Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+      "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=310eb3b162de412dc20c31cbe5f540a5",
+      "publishedAt": "2026-12-03T11:02:37.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+      "description": "Pushing Daisies creator Bryan Fuller describes him as the \"epitome of professionalism and comedic genius\".",
+      "url": "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0970/live/ae5f10a0-eef5-11f1-bfc2-e5f6281f8821.jpg",
+      "publishedAt": "2026-12-03T10:08:54.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-WNyaXNpcy1jb21lZHk",
+      "title": "Behemoth! review – Pedro Pascal offers splendidly low-key intensity in witty and elegant midlife-crisis comedy",
+      "description": "Tony Gilroy’s amusing film makes the most of its boyish hero as a cellist struggling to settle down Tony Gilroy has given us an elegant, witty and luxuriously watchable chamber piece with this midlife crisis-comedy set in the world of classical music. Like his thriller Michael Clayton , it is an intense and intensely sympathetic account of how one man stoically bears the lonely burden of masculinity with all its absurdities and indignities. The lead character, played by Pedro Pascal, appears to be a survivor of child abuse, although he doesn’t seem to see it that way. Neither does the worldly woman to whom he reveals the anecdote. Nor, perhaps, does Gilroy himself. Pascal plays Alex Serian, a supremely talented cellist and former child prodigy (Pascal apparently learned to play the cello for this part), respected by colleagues for his vivid and muscular performances but apparently content with the non-soloist, non-starry world of the orchestra rank-and-file. Later, he takes the lowlier position of studio session musician for movie music on a film with the working title “Behemoth” – passages from which amusingly accompany events in his own life in overlapping scene transitions. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/03/behemoth-review-pedro-pascal-offers-splendidly-low-key-intensity-in-witty-and-elegant-midlife-crisis-comedy",
+      "image": "https://i.guim.co.uk/img/media/94f1fb891d1f33008231122100e195d0440c99c5/0_267_2000_1599/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=0176916761baaffe02fd8eaa068c6fb2",
+      "publishedAt": "2026-12-03T10:00:47.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-FsLWFjdGlvbi1oZXJv",
+      "title": "Make my sleigh! Why Santa Claus is returning to his roots as the original action hero",
+      "description": "The guy who couldn’t get down the chimney has been replaced by a buff new superhero, defending Christmas in movies such as Violent Night 2 this season. But how did we get here? Impaling armed robbers with Christmas tree decorations; fighting off mercenaries with a candy cane; tearing baddies limb from limb while flying up chimneys … this is Santa Claus as portrayed by David Harbour in the Violent Night films. No doubt he is more adept at punishing those on his naughty list than he is at delivering toys. Irreverent sendups of the Father Christmas mythology, in which the kindly gift giver is reimagined as a jaded, immortal Viking warrior, Violent Night and its soon to be released sequel are far too brutal for family viewing. But rather than outliers, they are part of a larger cinematic trend reconfiguring Santa as the original action hero. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/03/make-my-sleigh-why-santa-claus-is-returning-to-his-roots-as-the-original-action-hero",
+      "image": "https://i.guim.co.uk/img/media/25710b68eb9b3376bc912348acb3d5e1529d0855/441_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cc4b571930e78218c8bb5aa700d6772a",
+      "publishedAt": "2026-12-03T09:00:46.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-WluLXRoZS1hcmN0aWM",
+      "title": "Nuisance Bear review – it’s humans v polar bears in emotional film about climate crisis in the Arctic",
+      "description": "Gabriela Osio Vanden and Jack Weisman’s documentary tracks the bears that are being driven into human settlements as the ice recedes This beautifully photographed documentary from the Canadian husband-and-wife film-makers Gabriela Osio Vanden and Jack Weisman is about a dysfunctional phenomenon in the Canadian Arctic: the “nuisance” polar bear. It is developed from the directors’ earlier award-winning short of the same title. Their film is set partly in the remote town of Churchill, Manitoba – North America’s polar bear capital – and the nearby Inuit community of Arviat. It is narrated by an Inuit local, Mike Tunalaaq Gibbons, who towards the film’s end reveals his own intimately emotional connection to this subject. Polar bears are now the coalmine-canary of global warming. As the ocean temperature climbs, the ice floes are later and later in arriving, and polar bears spend more time on land, hunting for food. So they have more aggressive and/or traumatised encounters with humans; hunting polar bears has long been a fact of life, but this is now more closely restricted by licensing, despite the fact that there seem to be more of them. Eco-tourists in Manitoba who yearn to see one are encouraged to believe in a kind of polar-bear exceptionalism: that the snowy-white bears are exotically different and more to be prized than brown bears or grizzlies, despite being just as dangerous. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/03/nuisance-bear-review-its-humans-v-polar-bears-in-emotional-film-about-climate-crisis-in-the-arctic",
+      "image": "https://i.guim.co.uk/img/media/d37dbe8666c2512bb2f2d66b711c9a0b813e5c69/327_0_1350_1080/master/1350.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=55e3f4a510640f29cfb302375c1ecca9",
+      "publishedAt": "2026-12-03T07:00:43.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
     {
       "id": "guardian-S1wZXJmb3JtYW5jZXM",
       "title": "‘You just see him and smile’: Guardian writers’ 18 favourite Michael Caine performances",
@@ -256,42 +316,6 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-WVudGFyeS1jYW5hZGE",
-      "title": "‘Fascinating place with a polar bear jail’: Inside a town’s struggle to coexist with apex predator",
-      "description": "In the unusual award-winning documentary Nuisance Bear, tensions in the remote Canadian town of Churchill and its ‘polar bear jail’ come to a head Welcome to the polar bear capital of the world . Each year tourists flock to Churchill, a remote port town on the western shore of Hudson Bay in Canada, hoping to spot these white behemoths as they roam the vast windswept tundra. But as a narrator says in the opening minutes of Nuisance Bear , a new documentary: “Stories are like mazes. They lead us where we least expect.” In Churchill, that can include banishment to what is known as “polar bear jail”. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/02/nuisance-bear-documentary-canada",
-      "image": "https://i.guim.co.uk/img/media/d92b2e6f52083cd9aacfb6ce270b0d7f6f81bfac/1370_0_2041_1634/master/2041.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=68655b79e17d1a3f6a47464941ad5db9",
-      "publishedAt": "2026-12-02T10:00:27.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-bGUtb2YtY3J1ZWx0eQ",
-      "title": "Magellan review – Gael Garcia Bernal is the brutal explorer in brilliant and austerely beautiful chronicle of cruelty",
-      "description": "Lav Diaz’s sinuous study of the legendary explorer isolates the ruthlessness and visionary idealism that drove his world-changing adventures Lav Diaz’s new film is a mysterious, sinuous epic in a series of brilliant and intimidatingly affectless theatrical tableaux, shot from single fixed camera positions, creating disturbingly beautiful images at almost every turn. Human beings and their dramas are captured in the middle distance, as if from a naturalist’s camera trap. So many of these images are of people on a seashore, as if washed up there by some vast apocalyptic calamity. The subject is 16th-century Portuguese explorer and pioneer Ferdinand Magellan, played by Gael García Bernal, who established new trade routes for the Spanish empire; he discovered a vital navigable connection between the Atlantic and Pacific oceans that came to be known as the Strait of Magellan , and made the first European contact with the Philippines. Diaz isolates the strata of cruelty, ruthlessness, imperial arrogance, fanatical self-denial and visionary idealism that lay beneath his historic voyages: a movie that might be put alongside Herzog’s Aguirre: the Wrath of God or Malick’s The New World . Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/02/magellan-review-gael-garcia-bernal-is-the-brutal-explorer-in-brilliant-and-austerely-beautiful-chronicle-of-cruelty",
-      "image": "https://i.guim.co.uk/img/media/351bfb627ae0c2197939eadf81a054f125230fa6/88_0_2701_2160/master/2701.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTUucG5n&enable=upscale&s=4e556ac340eb1b5cf4af7bfe09ee4dd2",
-      "publishedAt": "2026-12-02T10:00:27.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-bnRlcnZpZXctMjAyMw",
-      "title": "I spent 90 minutes with Michael Caine three years ago. It taught me a lot about love",
-      "description": "There’s fame and there’s Michael Caine fame. But what does six decades of being a top-tier icon do to your sense of fun, family – and frailty? Michael Caine dies aged 93 A life in pictures Peter Bradshaw on Caine’s legacy These days, interviewers never get proper time with movie stars. That is the received wisdom, at least: what writers grumble to one another while waiting in a hotel for their 15 minutes at the junket, like parents’ evening or the dentist. Once you’re in, the stars are desperate to stay on-message, often hovered over by a personal publicist to check they don’t say anything of interest. Covid made it worse, of course: you really had to keep your distance, especially if they were elderly, and video chats became normalised. Sad, really. And many of these people aren’t even real stars anyway, not proper icons. That’s the gist, anyway. And then, three years ago, I spent an hour and a half with Michael Caine , then 90, in his penthouse on Chelsea Harbour. His wife, Shakira, welcomed me in and gave me coffee, and I got to inspect their pot plants and the balcony, the deep caramel carpets and whopping glossy desk, the big beige sofa for football watching and the photos of their grandchildren – not all of them, of course, because there must have been 5,000, more than I’ve ever seen in any other home. And I got to ask anything I liked. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/02/michael-caine-interview-2023",
-      "image": "https://i.guim.co.uk/img/media/9212cc2f39457510c7200d9423bdf74c4978a63b/143_0_1877_1501/master/1877.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a9cdf129e3363926534247ea0d02adf",
-      "publishedAt": "2026-12-02T06:00:25.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-aG9yZ2FuLWdhdGlzcw",
       "title": "‘Titters about my height? I turn them into compliments’: Martin Freeman on his best roles – and starring in Only Murders in London",
       "description": "Ahead of the British Only Murders in the Building, the actor is grilled by fans and friends – including Sharon Horgan and Mark Gatiss – about future parts, addictive shows and his ‘very limited height’ When Martin Freeman’s wife Rachel heard the new season of Only Murders in the Building would be set in London, she advised her husband to throw his hat in the ring. “To tell my team, ‘If there’s anything they want me to do, I’ll do it’,” he says. “So I did,” says Freeman. The pair were big fans of the Disney+ series, which stars Steve Martin, Martin Short and Selena Gomez as a trio of true-crime podcasters and is notorious for the calibre of its cameos: this season features Jennifer Saunders, Olivia Colman, Jim Broadbent and Jamie Demetriou. Yet it’s Freeman’s turn as actor Hugh Gregory – who plays the brutish British version of Brazzos, the TV detective made famous by Martin’s character Charles – who brings the biggest laughs. Continue reading...",
@@ -322,18 +346,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
       "image": "https://i.guim.co.uk/img/media/493cc500e6dc8f00f9731c0b0a1c791c76769b82/78_32_1821_1457/master/1821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=88484a781f53292a9e70950100b6e2f4",
       "publishedAt": "2026-12-01T21:38:42.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-Nhci1jb250ZW5kZXJz",
-      "title": "You Can See Everything and The Invite lead early charge to the Oscars",
-      "description": "Documentary and one-location comedy take home major prizes at Gotham awards and New York Film Critics Circle Elizabeth Holmes documentary You Can See Everything and Olivia Wilde’s relationship comedy The Invite have secured early prizes in the race to next year’s Oscars. Last night’s Gotham awards saw The Invite take home best feature and best supporting performance for Penélope Cruz. The actor shared the win with Tom Courtenay who won for the dementia drama Queen at Sea. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
-      "image": "https://i.guim.co.uk/img/media/453c77132d8bbc25879a957b4043bc6a635503ab/343_142_2303_1842/master/2303.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fca67a8f5a3d803c235a0a16b103cc2c",
-      "publishedAt": "2026-12-01T20:00:42.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
