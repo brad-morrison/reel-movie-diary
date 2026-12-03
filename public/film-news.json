@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:00:52.346Z",
+  "generatedAt": "2026-12-03T06:49:44.731Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-S1wZXJmb3JtYW5jZXM",
+      "title": "‘You just see him and smile’: Guardian writers’ 18 favourite Michael Caine performances",
+      "description": "With a monumental career of breathtaking turns – from Alfie to Zulu, dead-eyed hitmen to camp conmen – his sheer presence could carry an entire film or a steal the show with a wry aside Caine’s performance in Educating Rita is my favourite: atypical in a low-key, almost unassuming way – or as unassuming as this supernaturally charismatic actor could ever be. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/03/you-just-see-him-and-smile-guardian-writers-18-favourite-michael-caine-performances",
+      "image": "https://i.guim.co.uk/img/media/46a80c21255c2765144b99db89bd152744c3c19c/808_6_3562_2850/master/3562.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c675a1ad2ad969ad5a79e24d7808b286",
+      "publishedAt": "2026-12-03T06:00:43.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-5zLTEyMzUyMzI1NTcv",
+      "title": "‘Dune: Part Three’ First Reactions: Denis Villeneuve Ends His Trilogy with ‘Awe-Inducing Spectacle’ and a Polarizing Time Jump",
+      "description": "The Warner Bros. blockbuster hits theaters on Friday, December 18.",
+      "url": "https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/03/DUN3-T1-0050rv3.jpg?w=650",
+      "publishedAt": "2026-12-03T05:51:03.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-VzLTEyMzUyMzI2MDAv",
       "title": "Watch the ‘Club Kid’ Casting Director Explain Why Jordan Firstman’s Close Friends Still Had to Audition",
@@ -172,18 +196,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-XMtMTIzNTIzMTk1Mi8",
-      "title": "Lee Chang-dong Watched ‘Possible Love’ Star Jeon Do-yeon Become ‘More Confident’ and ‘More Free’ Across 20 Years",
-      "description": "IndieWire Honors: Master Korean filmmaker Lee Chang-dong looks back on his first film with our Performance Award winner Jeon Do-yeon, \"Secret Sunshine,\" and how her maturing craft paved the way to his latest film, \"Possible Love.\"",
-      "url": "https://www.indiewire.com/features/interviews/lee-chang-dong-jeon-do-yeon-performances-1235231952/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/possible-Love_BTS_R32_AAA01797_RT_New.jpg?w=650",
-      "publishedAt": "2026-12-02T16:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-GluLXRpbWJlcmxha2U",
       "title": "‘Not a lot of people know that’: the best Michael Caine impressions, from Steve Coogan to Tom Hanks to Justin Timberlake",
       "description": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world? In all of history, very few people have been impersonated as widely as Michael Caine. This is for good reason: here was a man with a distinct accent, diction rivalled only in its uniqueness by Christopher Walken’s, and a catchphrase – spurious as it was – upon which countless performers could hang their hats. We’ll start with the foundational text, the impersonations that spawned a legion of impersonations. During a 1972 episode of Parkinson, Peter Sellers slipped unprompted into his Michael Caine. His Caine was unaffected and matter of fact but he did love to quote from the Guinness Book of Records. “It takes a man in a tweed suit five and a half seconds to fall from the top of Big Ben to the ground,” he said, before adding: “Now there’s not many people know that.” Continue reading...",
@@ -226,18 +238,6 @@
       "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
       "image": "https://i.guim.co.uk/img/media/957f6dec1a8ee34b1e924a5c925bf2a53729185c/649_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c159a472e2520d69b86568e06f400bb1",
       "publishedAt": "2026-12-02T10:00:58.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-JlZS03LWRlY2VtYmVy",
-      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-      "description": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike. NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December. Sign up here to be emailed a link when the film is live Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-      "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=310eb3b162de412dc20c31cbe5f540a5",
-      "publishedAt": "2026-12-02T10:00:29.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
