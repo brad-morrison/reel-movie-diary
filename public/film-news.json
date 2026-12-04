@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:36:43.482Z",
+  "generatedAt": "2026-12-04T12:33:22.964Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 7
+      "articles": 6
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-mVjdC1oYWlsLW1hcnk",
+      "title": "Star Wars fans like the idea of Ryan Gosling in Starfighter – but we can’t trust Lucasfilm not to mess it up",
+      "description": "Project Hail Mary has clearly established an appetite for seeing its star in space, but it’s not clear the studio will be able to find the same kind of fresh approach for his franchise debut If you haven’t yet seen the trailer for Star Wars: Starfighter, you are probably alone. It is everywhere; it racked up 126m views in its first 24 hours , as audiences got their first glimpse of what many hope might be the first really original Star Wars entry (if such a thing exists) since the 1977 film that gave the franchise its name. This is a record for the saga. The Force Awakens, which brought the original cast back to the big screen in 2015 for the first time in more than three decades, managed 112m online views in its first day. That trailer had Han Solo and Chewbacca, the Millennium Falcon performing aerial acrobatics, and enough of John Williams’s rousing (if well-worn) score to make grown men weep. What it did not have was Ryan Gosling in space. It turns out this matters. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary",
+      "image": "https://i.guim.co.uk/img/media/548d75182198f7f725f3398d176142267ab6e1f2/606_87_2482_1987/master/2482.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=2b85aabc8f99dedba8af35d1ad251b03",
+      "publishedAt": "2026-12-04T10:18:08.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-bWljaGFlbC1jYWluZQ",
+      "title": "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine",
+      "description": "Michael Caine was the consummate screen actor, his death this week mourned by cinema fans worldwide. But what was he like behind the scenes? Co-stars and directors share their memories of working with a master Barbara Hershey, co-star, Hannah and Her Sisters (1986) Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/04/jude-law-nicolas-cage-jane-horrocks-remember-michael-caine",
+      "image": "https://i.guim.co.uk/img/media/02173beab4926755576b9cda193d7d55c1962a81/0_1875_4082_3266/master/4082.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a4b335bb569698ec493fb83605174194",
+      "publishedAt": "2026-12-04T05:00:35.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-VsLTEyMzUyMzMwMjEv",
       "title": "IndieWire’s Visual Effects Roundtable Celebrated All of the VFX Work That Audiences Never See — Watch",
@@ -176,7 +200,7 @@
       "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
       "description": "Euros Lyn directed Neflix's Pride and Prejudice series, which stars Jack Lowden and Emma Corrin.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/08e4/live/7fee74e0-ef1d-11f1-be7b-cbbb60768047.png",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e622/live/d2e786e0-efaf-11f1-a094-5fdc692f3e33.jpg",
       "publishedAt": "2026-12-03T19:01:39.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
@@ -256,48 +280,12 @@
       "category": "Reviews"
     },
     {
-      "id": "guardian-WluLXRoZS1hcmN0aWM",
-      "title": "Nuisance Bear review – it’s humans v polar bears in emotional film about climate crisis in the Arctic",
-      "description": "Gabriela Osio Vanden and Jack Weisman’s documentary tracks the bears that are being driven into human settlements as the ice recedes This beautifully photographed documentary from the Canadian husband-and-wife film-makers Gabriela Osio Vanden and Jack Weisman is about a dysfunctional phenomenon in the Canadian Arctic: the “nuisance” polar bear. It is developed from the directors’ earlier award-winning short of the same title. Their film is set partly in the remote town of Churchill, Manitoba – North America’s polar bear capital – and the nearby Inuit community of Arviat. It is narrated by an Inuit local, Mike Tunalaaq Gibbons, who towards the film’s end reveals his own intimately emotional connection to this subject. Polar bears are now the coalmine-canary of global warming. As the ocean temperature climbs, the ice floes are later and later in arriving, and polar bears spend more time on land, hunting for food. So they have more aggressive and/or traumatised encounters with humans; hunting polar bears has long been a fact of life, but this is now more closely restricted by licensing, despite the fact that there seem to be more of them. Eco-tourists in Manitoba who yearn to see one are encouraged to believe in a kind of polar-bear exceptionalism: that the snowy-white bears are exotically different and more to be prized than brown bears or grizzlies, despite being just as dangerous. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/03/nuisance-bear-review-its-humans-v-polar-bears-in-emotional-film-about-climate-crisis-in-the-arctic",
-      "image": "https://i.guim.co.uk/img/media/d37dbe8666c2512bb2f2d66b711c9a0b813e5c69/327_0_1350_1080/master/1350.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=55e3f4a510640f29cfb302375c1ecca9",
-      "publishedAt": "2026-12-03T07:00:43.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-S1wZXJmb3JtYW5jZXM",
-      "title": "‘You just see him and smile’: Guardian writers’ 18 favourite Michael Caine performances",
-      "description": "With a monumental career of breathtaking turns – from Alfie to Zulu, dead-eyed hitmen to camp conmen – his sheer presence could carry an entire film or a steal the show with a wry aside Caine’s performance in Educating Rita is my favourite: atypical in a low-key, almost unassuming way – or as unassuming as this supernaturally charismatic actor could ever be. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/03/you-just-see-him-and-smile-guardian-writers-18-favourite-michael-caine-performances",
-      "image": "https://i.guim.co.uk/img/media/46a80c21255c2765144b99db89bd152744c3c19c/808_6_3562_2850/master/3562.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c675a1ad2ad969ad5a79e24d7808b286",
-      "publishedAt": "2026-12-03T06:00:43.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "How Sir Michael Caine had the last laugh with his film flops",
       "description": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
       "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
       "publishedAt": "2026-12-02T17:59:37.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-      "description": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d5a/live/1aa32a90-ee19-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-02T16:49:54.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
