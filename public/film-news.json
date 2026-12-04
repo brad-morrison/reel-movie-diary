@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:14:53.713Z",
+  "generatedAt": "2026-12-04T06:36:43.482Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-VsLTEyMzUyMzMwMjEv",
+      "title": "IndieWire’s Visual Effects Roundtable Celebrated All of the VFX Work That Audiences Never See — Watch",
+      "description": "Artists from six unique films joined IndieWire to break down the multitude of tasks that the department is asked to perform on a given day.",
+      "url": "https://www.indiewire.com/features/craft/craft-roundtables-2026-watch-full-vfx-panel-1235233021/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A6011.jpg?w=650",
+      "publishedAt": "2026-12-04T01:39:10.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-YS0xMjM1MjMyOTgzLw",
       "title": "What Should the Fox Village Theatre’s Marquee Say When It Lights Up Again?",
@@ -169,18 +181,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-dy0xMjM1MjMyNTEyLw",
-      "title": "How Dropout’s ‘MP3’ Turns Musical Comedy Into Its Own Cinematic Universe with a Fake Video Countdown Show",
-      "description": "Writers Jessica McKenna and Zach Reino leaned into the Dropout Cinematic Universe to create the world's best fake music-video countdown series of 2026.",
-      "url": "https://www.indiewire.com/features/interviews/mp3-dropout-zach-reino-jessica-mckenna-interview-1235232512/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MP3-3.jpg?w=650",
-      "publishedAt": "2026-12-03T19:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "TV"
     },
     {
