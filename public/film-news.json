@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:31:13.995Z",
+  "generatedAt": "2026-12-05T00:44:02.834Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,126 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-FwLTEyMzUyMzM0NDgv",
+      "title": "For the Filmmakers Celebrated at IndieWire Honors, the True Reward Was Their Films Being Made",
+      "description": "The winter 2026 of IndieWire Honors was a celebration of the collaboration and resilience it took to make some of the best films of the year.",
+      "url": "https://www.indiewire.com/features/general/indiewire-honors-2026-film-recap-1235233448/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/JCO17577_45e3fe.jpg?w=650",
+      "publishedAt": "2026-12-05T00:31:11.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VzLTEyMzUyMzI4NzQv",
+      "title": "How Do You Cast a Movie About Actors? Watch the ‘Elsinore’ Casting Director Explain",
+      "description": "At IndieWire's Craft Roundtables, \"Elsinore\" casting director Jessica Ronane opened up about the joy of making a movie about the craft of acting.",
+      "url": "https://www.indiewire.com/features/craft/elsinore-casting-director-craft-roundtables-1235232874/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7910.jpg?w=650",
+      "publishedAt": "2026-12-04T23:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzMzAzNS8",
+      "title": "‘Wildwood’ Director Travis Knight Makes a Plea for More Imagination, Not Information, in Hollywood",
+      "description": "IndieWire Honors: Accepting the Spark Award at the 2026 show, the Laika stop-motion wizard discussed going beyond algorithms to find the thing people will love.",
+      "url": "https://www.indiewire.com/news/events/travis-knight-laika-wildwood-indiewire-honors-1235233035/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B2726.jpg?w=650",
+      "publishedAt": "2026-12-04T22:41:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-ZS0xMjM1MjMzMTYwLw",
+      "title": "‘Dune: Part Three’ Crashes the Oscar Race as ‘I Play Rocky,’ Sophie Okonedo, and Antonio Banderas Surge in This Week’s Awards",
+      "description": "\"The Odyssey\" and \"La Bola Negra\" continue to lead the pack, but who's coming up on the outside? Watch out for Jeon Do-yeon. And how did \"Dune\" fare amid mixed early reactions?",
+      "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-chances-critics-choice-1235233160/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/03/DUN3-T1-0050rv3.jpg?w=650",
+      "publishedAt": "2026-12-04T21:42:12.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-RlLTEyMzUyMzEyNTkv",
+      "title": "John Ford and Akira Kurosawa Shaped the Cinematography of ‘Rose’ — but the Most Valuable Influence Was Collaboration",
+      "description": "Director of photography Gerald Kerkletz tells IndieWire about crafting the year's most exquisite period piece in his third collaboration with director Markus Schleinzer.",
+      "url": "https://www.indiewire.com/features/craft/rose-cinematographer-gerald-kerkletz-black-and-white-1235231259/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/ROSE_Still_1_Schubert-ROW-Pictures-WalkerWorm-Film-Gerald-Kerkletz.jpg?w=650",
+      "publishedAt": "2026-12-04T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzMjk1OC8",
+      "title": "Sundance 2027 Predictions: 25 Movies We Hope to (and Hear We Could) See",
+      "description": "New films from Lin-Manuel Miranda, India Donaldson, Emily Mortimer, Sean Durkin, Bill Hader, and more are tipped to debut during Sundance's maiden trip to Boulder.",
+      "url": "https://www.indiewire.com/news/festivals/sundance-film-festival-2027-predictions-1235232958/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Brown-Collage-Summer-Vlog-YouTube-Thumbnail-21.png?w=650",
+      "publishedAt": "2026-12-04T20:20:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-5nLTEyMzUyMzE4MTgv",
+      "title": "Filmmakers Behind Three Netflix Documentary Shorts Ask: What’s Worth Remembering? — Watch the Panel",
+      "description": "Co-directors Lauren DeFilippo and Sam Soko (\"One Last Order\"), director Teboho Edkins and producer Don Edkins (\"an open field\"), and producer Ben Proudfoot (\"The Baddest Speechwriter of All\") discuss how their films preserve real history.",
+      "url": "https://www.indiewire.com/features/interviews/netflix-documentary-shorts-panel-whats-worth-remembering-1235231818/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/an_open_field_Listening.jpeg?w=650",
+      "publishedAt": "2026-12-04T20:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjMzMTQ4Lw",
+      "title": "A24’s Expensive New Bet on Kane Parsons Is One It Can Now Afford to Make",
+      "description": "The \"Backrooms\" director signed a first look film and TV deal with A24 and is closing a deal to direct a \"Backrooms\" sequel.",
+      "url": "https://www.indiewire.com/news/analysis/a24-expensive-bet-kane-parsons-analysis-1235233148/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/MCDBACK_EC114.jpg?w=650",
+      "publishedAt": "2026-12-04T19:36:21.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "indiewire-dsLTEyMzUyMzI4ODYv",
+      "title": "‘It Might Be Your Fault Because You Were Such a Big Influence on Me’: Michael Mann and Peter Berg Reunite to Talk ‘Mosquito Bowl’",
+      "description": "The two filmmakers, who previously collaborated on Mann's \"Collateral\" (which Berg acted in) and \"The Kingdom\" (which Mann produced and Berg directed) sit down to talk about Berg's new Netflix film in this exclusive conversation.",
+      "url": "https://www.indiewire.com/features/interviews/michael-mann-peter-berg-the-mosquito-bowl-1235232886/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/MB_20251002_26576_R.webp?w=650",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-Ni0xMjM1MjMzMTU5Lw",
+      "title": "‘Everytime’ Trailer: Sandra Wollner’s Open World Exploration of Memory and Grief Is IndieWire’s Best Film of 2026",
+      "description": "Germany's Oscar entry, which had an awards-qualifying run this fall, releases in select theaters for all to experience on February 12 via 1-2 Special.",
+      "url": "https://www.indiewire.com/news/trailers/everytime-sandra-wollner-trailer-best-movie-2026-1235233159/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDEVER_EC060-1.jpg?w=650",
+      "publishedAt": "2026-12-04T18:53:07.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
     {
       "id": "indiewire-YS0xMjM1MjMzMDk2Lw",
       "title": "‘La Bola Negra’ Director Javier Ambrossi Thanks Hollywood for Making Los Javis Feel Like They Belong",
@@ -40,42 +160,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-ljLTEyMzUyMjg0OTQv",
-      "title": "A New Podcast Explores the Growing Crisis of AI Music in Movies",
-      "description": "Mark Henry Phillips, creator of the \"Light Box\" podcast, tells IndieWire how AI is impacting composers now that services like Suno have struck studio deals.",
-      "url": "https://www.indiewire.com/features/craft/light-box-podcast-suno-ai-music-1235228494/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-12.55.01.png?w=650",
-      "publishedAt": "2026-12-04T16:36:55.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMzMDcwLw",
-      "title": "Gia Coppola Will Direct That Long-Gestating Film About Making ‘Breakfast at Tiffany’s,’ with Lily Collins as Audrey Hepburn",
-      "description": "The \"Last Showgirl\" filmmaker will next helm \"Golightly,\" based on Sam Wasson’s best-selling book “Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast at Tiffany’s and the Dawn of the Modern Woman.\"",
-      "url": "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2021/05/Breakfast-at-Tiffanys.jpg?w=650",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzMzA0MS8",
-      "title": "James Gray Celebrates the ‘Most Beautiful Art Form the Human Race Has Ever Invented’ at IndieWire Honors",
-      "description": "IndieWire Honors: The \"Paper Tiger\" filmmaker accepted IndieWire's Wavelength Award on behalf of himself and his star Adam Driver, and used his speech to express his love for cinema.",
-      "url": "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZZB7.jpg?w=650",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-3RoaW5nLWZhc2hpb24",
       "title": "Michael Caine’s swaggering style made him as memorable off-screen as on it",
       "description": "Clothing played a leading role in actor’s ladder to success and much of the appeal of his look was the way he wore it The best person to have captured why Michael Caine’s style was so desirable was Caine himself. “A man should dress in a way that you don’t notice,” he once said. “He looks good and you don’t know why.” The British icon of cinema, whose death at 93 was announced on Tuesday , was a virtuoso of intrigue. Clothing played a leading role in Caine’s ladder to success. Similar to how his defiant embracement of his cockney accent challenged ideas around the British class system, his look was his own personal rebellion against traditional establishment dressing. Rather than mimicking a thespian in a stiff suit, his more rakish approach drew attention to just how rigid the boundaries were. Continue reading...",
@@ -86,30 +170,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjMzMDM4Lw",
-      "title": "Demi Adejuyigbe Kicks Off IndieWire Honors with Jokes About ‘I Play Rocky’ Spoilers and What ChatGPT Really Thinks About ‘Artificial’",
-      "description": "IndieWire Honors: The ceremony's host got the evening going with cracks about the Oscars, AI, and the perpetually inoperable AMC Burbank 16 escalator.",
-      "url": "https://www.indiewire.com/news/events/demi-adejuyigbe-indiewire-honors-host-monologue-1235233038/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Demi-IndieWire-Honors.jpg?w=650",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-2QtMTIzNTIzMDc4My8",
-      "title": "Bonnets Before Boys: Jane Austen’s Latest Adaptations Find Fresh Love Stories in Sisterhood",
-      "description": "Sisterhood may not always be the easiest bond in Austen's stories, but a slew of new adaptations are reframing it as perhaps the most important one. In Austen's own life, after all, that was true.",
-      "url": "https://www.indiewire.com/features/commentary/jane-austen-latest-adaptations-love-sisterhood-1235230783/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/PP_Episodic_Image_96.jpg?w=650",
-      "publishedAt": "2026-12-04T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -145,66 +205,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VsLTEyMzUyMzMwMjEv",
-      "title": "IndieWire’s Visual Effects Roundtable Celebrated All of the VFX Work That Audiences Never See — Watch",
-      "description": "Artists from six unique films joined IndieWire to break down the multitude of tasks that the department is asked to perform on a given day.",
-      "url": "https://www.indiewire.com/features/craft/craft-roundtables-2026-watch-full-vfx-panel-1235233021/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A6011.jpg?w=650",
-      "publishedAt": "2026-12-04T01:39:10.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-YS0xMjM1MjMyOTgzLw",
-      "title": "What Should the Fox Village Theatre’s Marquee Say When It Lights Up Again?",
-      "description": "Jason Reitman and his fellow filmmakers want it to read “Directors Village.” But at City Hall on Thursday, public supporters of the $25 million restoration project asked how the new owners could get their due — and keep Westwood’s name in lights.",
-      "url": "https://www.indiewire.com/news/general-news/jason-reitman-fox-village-theatre-marquee-la-1235232983/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/img_7180_1024_464cbf.jpg?w=650",
-      "publishedAt": "2026-12-04T00:14:25.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Classics"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMyODc3Lw",
-      "title": "Watch the ‘Josephine’ Casting Director Explain How You Talk to Child Actors About Authenticity",
-      "description": "At IndieWire's Craft Roundtables, Sarah Kliband explained that working with young performers often involves getting them to un-learn bad habits they picked up from other projects.",
-      "url": "https://www.indiewire.com/features/craft/josephine-casting-director-craft-roundtables-1235232877/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8090.jpg?w=650",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-2UtMTIzNTIzMjgzNi8",
-      "title": "For Glenn Close, Working with Los Javis on ‘La Bola Negra’ Was a Way to ‘Test One’s Courage’",
-      "description": "IndieWire Honors: The recent honorary Oscar winner tells the story of how she met her \"La Bola Negra\" directors Los Javis, and why she accepted a role in a language she doesn't speak.",
-      "url": "https://www.indiewire.com/features/interviews/glenn-close-los-javis-la-bola-negra-courage-1235232836/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/093_LBN_20251027_0388_carlaoset_R2.jpg?w=650",
-      "publishedAt": "2026-12-03T22:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMyODM3Lw",
-      "title": "‘La Bola Negra’ Directors Los Javis Detail How They Learned to Work ‘Without a Net, Without Fear’",
-      "description": "IndieWire Honors: The Spanish filmmaking duo, who will receive this season's Visionary Award, talk through how \"La Bola Negra\" helped them understand what it means to be directors.",
-      "url": "https://www.indiewire.com/features/interviews/la-bola-negra-interview-los-javis-1235232837/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/JAVIER-AMBROSSI-JAVIER-CALVO.jpg?w=650",
-      "publishedAt": "2026-12-03T22:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
