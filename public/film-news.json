@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:44:02.834Z",
+  "generatedAt": "2026-12-05T06:34:46.647Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,42 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-cta2luZy1jaGFybGVz",
+      "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
+      "description": "He might be one of TV’s ultimate action men, but age is finally catching up with the Luther star. He talks about his new folk music, money worries and how it feels to start getting cast as ‘grandads and judges’ Eve Elba is sitting regally at the snack table, watching her son pose for photos with a child’s bike. Yes, Idris Elba has brought his mum to an interview (they have lunch plans this afternoon). “Would you like a sweetie? Have a sweetie!” she says when I introduce myself. Fifteen minutes later, Elba climbs the spiral staircase to the mezzanine-level lounge where I’m waiting and crams his hulking frame into the smallest, least comfortable-looking chair in the room. “I’m very comfortable,” he assures me, flashing that familiar Hollywood smile. His mum remains downstairs, out of earshot. Continue reading...",
+      "url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "image": "https://i.guim.co.uk/img/media/baaac8a0b90110df90dff1fc37e58530dc432eb1/0_1421_8131_6505/master/8131.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=292909ac736a6773515be4d5f77f2448",
+      "publishedAt": "2026-12-05T06:00:20.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-mQtMTIzNTIzMzQ5OC8",
+      "title": "IDA Documentary Award Winners Led by ‘Concrete Land’",
+      "description": "\"You Can See Everything\" left empty-handed, heading into the 2027 documentary feature Oscar race.",
+      "url": "https://www.indiewire.com/awards/results/2026-ida-documentary-award-winners-concrete-land-1235233498/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/0PKdnQsi21ypSCgQN7bfE.jpeg?w=562",
+      "publishedAt": "2026-12-05T05:47:38.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-WQtMTIzNTIzMjk3My8",
+      "title": "The ‘Behemoth’ Score Explained: Why 9 Composers Writing 9 Cues for Wildly Different Source Material Makes Total Sense",
+      "description": "This week's Filmmaker Toolkit Podcast digs deep into the music of \"Behemoth\" with writer/director Tony Gilroy and two of \"The Behemoth Collective\" composers.",
+      "url": "https://www.indiewire.com/features/podcast/the-behemoth-score-explained-1235232973/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDBEHE_H4024.jpg?w=650",
+      "publishedAt": "2026-12-05T01:52:04.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-FwLTEyMzUyMzM0NDgv",
       "title": "For the Filmmakers Celebrated at IndieWire Honors, the True Reward Was Their Films Being Made",
@@ -134,30 +170,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Trailers"
-    },
-    {
-      "id": "indiewire-YS0xMjM1MjMzMDk2Lw",
-      "title": "‘La Bola Negra’ Director Javier Ambrossi Thanks Hollywood for Making Los Javis Feel Like They Belong",
-      "description": "IndieWire Honors: At the 2026 ceremony, Ambrossi, one of our Visionary Award winners, reflected on the people who believed in him before he believed in himself.",
-      "url": "https://www.indiewire.com/news/events/javier-ambrossi-indiewire-honors-speech-la-bola-negra-1235233096/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P10901GR.jpg?w=650",
-      "publishedAt": "2026-12-04T18:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMzMTMxLw",
-      "title": "‘The Odyssey’ Leads 2027 Critics Choice Awards Nominations with Record-Breaking 19 Nods",
-      "description": "Christopher Nolan's \"The Odyssey\" broke the record for Critics Choice Awards nominations, previously set by Greta Gerwig's \"Barbie.\"",
-      "url": "https://www.indiewire.com/awards/results/2027-critics-choice-awards-nominations-1235233131/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/MCDODYS_UV018.jpg?w=650",
-      "publishedAt": "2026-12-04T17:45:15.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
     },
     {
       "id": "guardian-3RoaW5nLWZhc2hpb24",
@@ -398,18 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-WxldGhhbC1iaXp6bGU",
-      "title": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Lorraine Kelly, David Hare and more",
-      "description": "Fans and famous friends put their nosiest questions to the 91-year-old actor It’s mid-afternoon and Judi Dench and I are sitting in the “den” of her country house in Surrey. It’s one of the smallest rooms in her Elizabethan home: timber beams, terracotta-painted walls, her father’s consulting-room desk and chair within touching distance, together with the bronze “Dr Dench” plaque that used to hang on the railings outside their family home in York. Behind Judi’s head hangs an enormous painting of her as M, presented as a gift on her last day of filming on Skyfall . Through the latticed windows is&nbsp;a&nbsp;view on to the garden, which is crowded with trees she plants for lost friends and family – a&nbsp;beloved oak, a tribute to her late husband, actor Michael Williams, towers above the pond. Even though the room is suffused with autumn sunshine, all the lights are on&nbsp;in the house. Judi has always needed light around her – she’s been afraid of the dark since she was small. Continue reading...",
-      "url": "https://www.theguardian.com/culture/2026/nov/28/judi-dench-actor-interview-answers-questions-ian-mckellen-celia-imrie-lethal-bizzle",
-      "image": "https://i.guim.co.uk/img/media/cf8de296e1c9dea782b0b4470633286a02059dd1/1835_1509_1477_1182/master/1477.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1d2711aea0f45c82f688b7cd99b128e2",
-      "publishedAt": "2026-11-28T06:00:35.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-FydmVsLWhvbWV3b3Jr",
