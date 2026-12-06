@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:31:00.563Z",
+  "generatedAt": "2026-12-06T18:28:27.963Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-24tMTIzNTIzMzU0MS8",
+      "title": "David Greaves Is ‘Overcome’ by the Reaction to ‘Once Upon in Harlem’ — a Film 54 Years in the Making",
+      "description": "IndieWire Honors: Accepting the Magnify Award, the documentarian joked that when he agreed to help shoot a film with his father decades ago, \"I had no idea that it would bring me here.\"",
+      "url": "https://www.indiewire.com/news/events/david-greaves-once-upon-in-harlem-reaction-1235233541/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZYVO.jpg?w=650",
+      "publishedAt": "2026-12-06T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-24tMTIzNTIzMzU2NC8",
+      "title": "Box Office: ‘The Hunger Games: Sunrise on the Reaping’ Crosses $500 Million Globally",
+      "description": "\"Violent Night 2\" fizzled at the box office, spelling the end for the schlocky franchise.",
+      "url": "https://www.indiewire.com/news/box-office/hunger-games-sunrise-on-the-reaping-earns-500-million-1235233564/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/solstice-unit-250916-00315rc.jpg?w=650",
+      "publishedAt": "2026-12-06T16:55:06.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-HMtMTIzNTIzMzU1Ny8",
+      "title": "Box Office: Pedro Pascal’s ‘Behemoth!’ Fizzles with $2.7 Million Debut",
+      "description": "The indie studio scored this fall with \"Wild Horse Nine,\" but Tony Gilroy's drama about a troubled cellist won't be another hit.",
+      "url": "https://www.indiewire.com/news/box-office/box-office-pedro-pascal-behemoth-flops-1235233557/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDBEHE_H4024.jpg?w=650",
+      "publishedAt": "2026-12-06T15:53:49.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-JzLTEyMzUyMzMwMzcv",
+      "title": "Anthony Ippolito Pays Tribute to Sylvester Stallone and Hopes His Example Inspires Like-Minded Dreamers",
+      "description": "IndieWire Honors: At our fall event, the star of \"I Play Rocky\" accepted the Breakthrough Award and talked about his personal connection to the story.",
+      "url": "https://www.indiewire.com/news/events/anthony-ippolito-tribute-stallone-indewire-honors-1235233037/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZY81.jpg?w=650",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-NoLTEyMzUyMzM0Nzgv",
       "title": "IndieWire’s Casting Roundtable Celebrated the Search for This Year’s Movie Stars — Watch",
@@ -166,54 +214,6 @@
       "url": "https://www.indiewire.com/features/podcast/the-behemoth-score-explained-1235232973/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDBEHE_H4024.jpg?w=650",
       "publishedAt": "2026-12-05T01:52:04.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-FwLTEyMzUyMzM0NDgv",
-      "title": "For the Filmmakers Celebrated at IndieWire Honors, the True Reward Was Their Films Being Made",
-      "description": "The winter 2026 of IndieWire Honors was a celebration of the collaboration and resilience it took to make some of the best films of the year.",
-      "url": "https://www.indiewire.com/features/general/indiewire-honors-2026-film-recap-1235233448/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/JCO17577_45e3fe.jpg?w=650",
-      "publishedAt": "2026-12-05T00:31:11.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VzLTEyMzUyMzI4NzQv",
-      "title": "How Do You Cast a Movie About Actors? Watch the ‘Elsinore’ Casting Director Explain",
-      "description": "At IndieWire's Craft Roundtables, \"Elsinore\" casting director Jessica Ronane opened up about the joy of making a movie about the craft of acting.",
-      "url": "https://www.indiewire.com/features/craft/elsinore-casting-director-craft-roundtables-1235232874/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7910.jpg?w=650",
-      "publishedAt": "2026-12-04T23:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzMzAzNS8",
-      "title": "‘Wildwood’ Director Travis Knight Makes a Plea for More Imagination, Not Information, in Hollywood",
-      "description": "IndieWire Honors: Accepting the Spark Award at the 2026 show, the Laika stop-motion wizard discussed going beyond algorithms to find the thing people will love.",
-      "url": "https://www.indiewire.com/news/events/travis-knight-laika-wildwood-indiewire-honors-1235233035/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B2726.jpg?w=650",
-      "publishedAt": "2026-12-04T22:41:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjMzMTYwLw",
-      "title": "‘Dune: Part Three’ Crashes the Oscar Race as ‘I Play Rocky,’ Sophie Okonedo, and Antonio Banderas Surge in This Week’s Awards",
-      "description": "\"The Odyssey\" and \"La Bola Negra\" continue to lead the pack, but who's coming up on the outside? Watch out for Jeon Do-yeon. And how did \"Dune\" fare amid mixed early reactions?",
-      "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-chances-critics-choice-1235233160/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/03/DUN3-T1-0050rv3.jpg?w=650",
-      "publishedAt": "2026-12-04T21:42:12.000Z",
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
