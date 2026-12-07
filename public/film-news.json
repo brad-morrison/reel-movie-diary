@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:28:27.963Z",
+  "generatedAt": "2026-12-07T00:47:17.211Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 5
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,78 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-NhLTEyMzUyMzM1NzUv",
+      "title": "‘Possible Love’ Wins Best Film from Los Angeles Film Critics Association",
+      "description": "Lee Chang-dong's Korean drama also won Best Screenplay and Best Lead Performance for Jeon Do-yeon.",
+      "url": "https://www.indiewire.com/awards/results/possible-love-wins-best-film-lafca-1235233575/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/POSSIBLE-love.jpg?w=650",
+      "publishedAt": "2026-12-06T23:55:13.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-5zLTEyMzUyMzI5MjQv",
+      "title": "How to Watch the 2027 Golden Globes Nominations Announcement",
+      "description": "Because you know you won't be able to sleep while awards news is breaking.",
+      "url": "https://www.indiewire.com/news/general-news/how-to-watch-2027-golden-globes-nominations-1235232924/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/01/P11H61X.jpg?w=650",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-mEtMTIzNTIzMzU1Ni8",
+      "title": "‘I See Buildings Fall Like Lightning’ Wins Top Prize at British Independent Film Awards",
+      "description": "Clio Barnard's film won five BIFA prizes, including Best Director and three from the crafts categories.",
+      "url": "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/film_banner_i-see-buildings-fall-like-lightning_o_1jn9kou59lspj9av6m9v1emo1i.jpg?w=650",
+      "publishedAt": "2026-12-06T22:45:34.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-RoLTEyMzUyMzM2MDMv",
+      "title": "Costume Designer Trish Summerville Signed On to ‘Cliff Booth’ Without Knowing What Film David Fincher Was Making",
+      "description": "IndieWire Honors: Spotlight Honoree Yahya Abdul-Mateen II jokes he got an award for costumes because “I look good in clothes.”",
+      "url": "https://www.indiewire.com/news/events/costume-designer-trish-summerville-cliff-booth-1235233603/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/JCO17581.jpg?w=650",
+      "publishedAt": "2026-12-06T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-xtLTEyMzUyMzM1MTcv",
+      "title": "Rare Marilyn Monroe Photographs Reveal the Care Behind This Short Film About Time Travel",
+      "description": "Exclusive: How color photos from \"The Misfits\" and candid images from Monroe's \"Some Like It Hot\" press tour helped filmmaker Remi Gangarossa and historian Scott Fortner retrace her steps for the short film, \"Marilyn’s Dark Paradise.\"",
+      "url": "https://www.indiewire.com/features/interviews/new-marilyn-monroe-photos-dark-paradise-short-film-1235233517/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Scott-Fortner-Collection-Marilyn-Monroe.png?w=650",
+      "publishedAt": "2026-12-06T19:20:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-NoLTEyMzUyMzMzODgv",
+      "title": "‘Project Hail Mary’ Team Shares the Credit for Its Scene-Stealing Alien: ‘We Play Rocky’",
+      "description": "IndieWire Honors: Paul Lambert, Mag Sarnowska, Neal Scanlan, and James Ortiz used their Innovation Award to recognize the many artists who brought Rocky to life.",
+      "url": "https://www.indiewire.com/news/events/project-hail-mary-team-rocky-indiewire-honors-speech-1235233388/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZXSC-e1796420277547.jpg?w=650",
+      "publishedAt": "2026-12-06T19:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-24tMTIzNTIzMzU0MS8",
       "title": "David Greaves Is ‘Overcome’ by the Reaction to ‘Once Upon in Harlem’ — a Film 54 Years in the Making",
@@ -64,6 +136,18 @@
       "category": "Movies"
     },
     {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
+      "publishedAt": "2026-12-06T12:09:52.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
       "id": "indiewire-NoLTEyMzUyMzM0Nzgv",
       "title": "IndieWire’s Casting Roundtable Celebrated the Search for This Year’s Movie Stars — Watch",
       "description": "Five of Hollywood's finest casting directors broke down their often misunderstood art form in a conversation moderated by IndieWire's Chris O'Falt.",
@@ -88,30 +172,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-5uLTEyMzUyMzMzOTEv",
-      "title": "Ruth Madeley Pays Tribute to Judy Heumann at IndieWire Honors: ‘It’s Been the Privilege of a Lifetime’ to Play the Activist",
-      "description": "IndieWire Honors: Our 2026 Breakthrough Award winner used her acceptance speech to reflect on the long road to her first leading role and honor those who came before her.",
-      "url": "https://www.indiewire.com/news/events/indiewire-honors-ruth-madeley-remembers-judy-heumann-1235233391/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B2596.jpg?w=650",
-      "publishedAt": "2026-12-05T19:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMzNDgxLw",
-      "title": "‘Josephine’ Director Beth de Araújo Calls for ‘Equal Financing for Films Directed by Women’",
-      "description": "IndieWire Honors: \"Josephine\" filmmaker Beth de Araújo used her Impact Award acceptance speech alongside her stars Gemma Chan and Mason Reeves to advocate for more financial support for women directors.",
-      "url": "https://www.indiewire.com/news/events/josephine-beth-de-araujo-financing-women-directors-1235233481/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P109018P.jpg?w=650",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Trump renames California forest after film star John Wayne",
       "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
@@ -122,30 +182,6 @@
       "source": "BBC Culture",
       "sourceColour": "red",
       "category": "Movies"
-    },
-    {
-      "id": "indiewire-ei0xMjM1MjMzMTM4Lw",
-      "title": "The ‘Artificial’ Cast Is Already So Sick of Talking About AI, Ike Barinholtz Is Ready to Vomit",
-      "description": "IndieWire Honors: Accepting the Ensemble Award at this season's show, Andrew Garfield, Monica Barbaro, and Barinholtz of the OpenAI film praised director Luca Guadagnino and the film's crew.",
-      "url": "https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B3237.jpg?w=650",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-JzLTEyMzUyMzMyNTkv",
-      "title": "Jeon Do-yeon Says Her ‘Possible Love’ Performance Was Led by Lee Chang-dong Telling Her to ‘Just Feel, Instead of Trying to Express’",
-      "description": "IndieWire Honors: The Korean actress was feted for her staggering performance in the awards favorite at this season’s ceremony.",
-      "url": "https://www.indiewire.com/news/events/jeon-do-yeon-possible-love-indiewire-honors-1235233259/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/JeonDoYeonIndieWireHonors.jpg?w=650",
-      "publishedAt": "2026-12-05T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
     },
     {
       "id": "guardian-C1mYW5zLXRyaWJ1dGU",
@@ -196,30 +232,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-mQtMTIzNTIzMzQ5OC8",
-      "title": "IDA Documentary Award Winners Led by ‘Concrete Land’",
-      "description": "\"You Can See Everything\" left empty-handed, heading into the 2027 documentary feature Oscar race.",
-      "url": "https://www.indiewire.com/awards/results/2026-ida-documentary-award-winners-concrete-land-1235233498/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/0PKdnQsi21ypSCgQN7bfE.jpeg?w=562",
-      "publishedAt": "2026-12-05T05:47:38.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-WQtMTIzNTIzMjk3My8",
-      "title": "The ‘Behemoth’ Score Explained: Why 9 Composers Writing 9 Cues for Wildly Different Source Material Makes Total Sense",
-      "description": "This week's Filmmaker Toolkit Podcast digs deep into the music of \"Behemoth\" with writer/director Tony Gilroy and two of \"The Behemoth Collective\" composers.",
-      "url": "https://www.indiewire.com/features/podcast/the-behemoth-score-explained-1235232973/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDBEHE_H4024.jpg?w=650",
-      "publishedAt": "2026-12-05T01:52:04.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-3RoaW5nLWZhc2hpb24",
       "title": "Michael Caine’s swaggering style made him as memorable off-screen as on it",
       "description": "Clothing played a leading role in actor’s ladder to success and much of the appeal of his look was the way he wore it The best person to have captured why Michael Caine’s style was so desirable was Caine himself. “A man should dress in a way that you don’t notice,” he once said. “He looks good and you don’t know why.” The British icon of cinema, whose death at 93 was announced on Tuesday , was a virtuoso of intrigue. Clothing played a leading role in Caine’s ladder to success. Similar to how his defiant embracement of his cockney accent challenged ideas around the British class system, his look was his own personal rebellion against traditional establishment dressing. Rather than mimicking a thespian in a stiff suit, his more rakish approach drew attention to just how rigid the boundaries were. Continue reading...",
@@ -268,16 +280,16 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-bWljaGFlbC1jYWluZQ",
-      "title": "‘He wanted to do a workout video called Drinking and Smoking Cigars’: readers’ tributes to Michael Caine",
-      "description": "From buying records to introducing himself unnecessarily, the star of Alfie, Zulu and The Italian Job made friends wherever he went Michael Caine was an essential part of so many unforgettable movies. My father, now passed, and I spent hours watching him over the decades. What struck me was his ability to retain his presence while disappearing into a role. He could be ridiculously sexy in Get Carter, complicated in Interstellar, reassuring as Alfred [in Batman] and so many different people and moods that leave an indelible impact on the art of cinema. He will be remembered as one of the greats and I’ll miss the guarantee of quality that his name in the credits provided. Kristine, Sydney, Australia Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/03/he-wanted-to-do-a-workout-video-called-drinking-and-smoking-cigars-readers-tributes-to-michael-caine",
-      "image": "https://i.guim.co.uk/img/media/3f7e0e8d65a3cf2c0bc58b021a9532c26943e96b/747_188_2325_1860/master/2325.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eba71246ea084ef828bbdfe60b1cbcf7",
-      "publishedAt": "2026-12-03T15:34:56.000Z",
+      "id": "guardian-dGljcy1mb3ItdGhhdA",
+      "title": "Toby Stephens: ‘I told mum I’d got Coriolanus. She said: “Do you go on antibiotics for that?”’",
+      "description": "The actor on growing up with famous parents, upsetting Lord Snowdon, being a redhead – and what Clint Eastwood said to him on set Having played them, would it be more to your taste to be a spy, a pirate or an astronaut? Mazzini I’d probably prefer to be a pirate. I don’t really fancy being a spy – seems quite grubby. As for an astronaut, I like being on Earth, if not necessarily terra firma. I like being on the planet. Piracy is a rough life, but at least it’s egalitarian and democratic. Before David Tennant became the 10th Doctor , I emailed the BBC suggesting you! Would you have taken the role? bunfacey Yeah, sure. It’s one of those totemic parts. I’d have given it a crack. I’m not sure just emailing the BBC naming who you think should be Doctor Who is always going to work. But thanks for trying. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/03/toby-stephens-i-told-mum-id-got-coriolanus-she-said-do-you-go-on-antibiotics-for-that",
+      "image": "https://i.guim.co.uk/img/media/c1a55873e0908e2df39c0248c3f517ca32283a25/862_220_2972_2377/master/2972.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=944d40c47aa2bea2730abb73c984ead8",
+      "publishedAt": "2026-12-03T15:00:18.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
+      "category": "TV"
     },
     {
       "id": "guardian-JlZS03LWRlY2VtYmVy",
@@ -301,18 +313,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-G0tZG9jdW1lbnRhcnk",
-      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "description": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December . Sign up here to be emailed a link when the film is live Continue reading...",
-      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-      "image": "https://i.guim.co.uk/img/media/957f6dec1a8ee34b1e924a5c925bf2a53729185c/649_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c159a472e2520d69b86568e06f400bb1",
-      "publishedAt": "2026-12-02T10:00:58.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -358,6 +358,18 @@
       "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
       "image": "https://i.guim.co.uk/img/media/493cc500e6dc8f00f9731c0b0a1c791c76769b82/78_32_1821_1457/master/1821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=88484a781f53292a9e70950100b6e2f4",
       "publishedAt": "2026-12-01T21:38:42.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-Nhci1jb250ZW5kZXJz",
+      "title": "You Can See Everything and The Invite lead early charge to the Oscars",
+      "description": "Documentary and one-location comedy take home major prizes at Gotham awards and New York Film Critics Circle Elizabeth Holmes documentary You Can See Everything and Olivia Wilde’s relationship comedy The Invite have secured early prizes in the race to next year’s Oscars. Last night’s Gotham awards saw The Invite take home best feature and best supporting performance for Penélope Cruz. The actor shared the win with Tom Courtenay who won for the dementia drama Queen at Sea. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
+      "image": "https://i.guim.co.uk/img/media/453c77132d8bbc25879a957b4043bc6a635503ab/343_142_2303_1842/master/2303.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fca67a8f5a3d803c235a0a16b103cc2c",
+      "publishedAt": "2026-12-01T20:00:42.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
