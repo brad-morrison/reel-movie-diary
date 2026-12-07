@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:47:17.211Z",
+  "generatedAt": "2026-12-07T06:48:03.244Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-1maWxtcy1vZi0yMDI2",
+      "title": "The 50 best UK films of 2026",
+      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year *** Continue reading...",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+      "image": "https://i.guim.co.uk/img/media/de6c59fcb55c68107bcd84df3e7eba4ca322a7f7/0_474_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5344dcb65750bfd19f8eca0b9fa8efe",
+      "publishedAt": "2026-12-07T06:00:17.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-NhLTEyMzUyMzM1NzUv",
       "title": "‘Possible Love’ Wins Best Film from Los Angeles Film Critics Association",
@@ -278,18 +290,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-dGljcy1mb3ItdGhhdA",
-      "title": "Toby Stephens: ‘I told mum I’d got Coriolanus. She said: “Do you go on antibiotics for that?”’",
-      "description": "The actor on growing up with famous parents, upsetting Lord Snowdon, being a redhead – and what Clint Eastwood said to him on set Having played them, would it be more to your taste to be a spy, a pirate or an astronaut? Mazzini I’d probably prefer to be a pirate. I don’t really fancy being a spy – seems quite grubby. As for an astronaut, I like being on Earth, if not necessarily terra firma. I like being on the planet. Piracy is a rough life, but at least it’s egalitarian and democratic. Before David Tennant became the 10th Doctor , I emailed the BBC suggesting you! Would you have taken the role? bunfacey Yeah, sure. It’s one of those totemic parts. I’d have given it a crack. I’m not sure just emailing the BBC naming who you think should be Doctor Who is always going to work. But thanks for trying. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/03/toby-stephens-i-told-mum-id-got-coriolanus-she-said-do-you-go-on-antibiotics-for-that",
-      "image": "https://i.guim.co.uk/img/media/c1a55873e0908e2df39c0248c3f517ca32283a25/862_220_2972_2377/master/2972.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=944d40c47aa2bea2730abb73c984ead8",
-      "publishedAt": "2026-12-03T15:00:18.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-JlZS03LWRlY2VtYmVy",
