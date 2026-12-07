@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:33:11.575Z",
+  "generatedAt": "2026-12-07T18:31:25.017Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 5
+      "articles": 7
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,210 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-LWdsb2Jlcy1zdXJnZQ",
+      "title": "Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge",
+      "description": "Nine nominations put the epic in pole position, while Olivia Wilde’s The Invite also enjoys a strong showing The Odyssey leads the pack with nine as Digger scores a surprise pair Full list of nominations The starting gun for movie awards season has been fired … and it’s perhaps a disconcerting moment for fans of You Can See Everything , the teasing, sensationally unpredictable documentary about fraudster Elizabeth Holmes, which has been the talk of the cinema and media worlds, but as a documentary is largely ineligible for most of the Golden Globes. It has got a single nomination, in the slippery cinematic and box office achievement category, a nebulous subheading for films regarded as somehow too successful to ignore. (YCSE shares this with the celebratory Michael Jackson early-years biopic Michael and the brilliant concept horror Backrooms ; also single-noms.) Perhaps the poor showing for You Can See Everything was to be expected. But everyone concerned with the mighty trilogy closer Dune: Part Three could well be miffed with their single nom, for Hans Zimmer’s music. Otherwise it looks like another mighty tidal wave for Christopher Nolan and his massive adaptation of The Odyssey , which is in the lead with nine nominations. It seems as if the awards voters have responded – understandably enough – to the pure, exhilarating ambition of Nolan’s film and his conviction that cinema on a grand scale, experienced communally in movie theatres, is important and uplifting, and that a grand narrative from classical literature about PTSD can be perceived as relevant to today’s war-torn world. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/07/christopher-nolans-the-odyssey-awards-season-nominations-golden-globes-surge",
+      "image": "https://i.guim.co.uk/img/media/f8aff1b73a2f3117db9677dd9d2b2687504f88c8/0_0_2444_1955/master/2444.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=09ae5683172b1affdd4641603be48e72",
+      "publishedAt": "2026-12-07T17:30:54.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
+    {
+      "id": "indiewire-XItMTIzNTIzMzcwMi8",
+      "title": "Two Scream Queens Just Got Golden Globe Noms for Comedy: Does Horror Need Its Own Category?",
+      "description": "Hannah Einbinder (\"Teenage Sex and Death at Camp Miasma\") and Inde Navarrette (\"Obsession\") were nominated for horror in a race that's long forced the genre to choose between drama and comedy.",
+      "url": "https://www.indiewire.com/features/commentary/globes-horror-nominations-inde-navarrette-hannah-einbinder-1235233702/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/scream-queen-comedy.png?w=650",
+      "publishedAt": "2026-12-07T16:13:25.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-GstMTIzNTIzMzgzNS8",
+      "title": "Netflix Taps ‘Zootopia’ Director Rich Moore for Animated Film ‘Eddie and the Beanstalk’",
+      "description": "The film from Skydance Animation and story director Jim Reardon will release on Netflix in 2027.",
+      "url": "https://www.indiewire.com/news/breaking-news/netflix-rich-moore-animated-film-eddie-and-the-beanstalk-1235233835/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Eddie-and-the-Beanstalk-First-Look-Image.jpeg?w=650",
+      "publishedAt": "2026-12-07T16:01:10.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-ci0xMjM1MjMzNjkxLw",
+      "title": "A Hou Hsiao-hsieh Masterpiece Returns: Watch the ‘Goodbye South, Goodbye’ 4K Restoration Trailer",
+      "description": "Exclusive: Shochiku's 4K restoration of the Taiwanese crime classic opens in theaters from Janus Films on January 1, 2027.",
+      "url": "https://www.indiewire.com/news/trailers/hou-hsiao-hsien-goodbye-south-goodbye-restoration-trailer-1235233691/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/30522id_072_0003_30522id_050_w1600.jpg?w=650",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+      "description": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1164/live/29c41440-f269-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-12-07T15:58:57.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-bi0xMjM1MjMzODMyLw",
+      "title": "A24 Got More Golden Globe Nominations Than Any Studio — and It’s Now Valued at $5 Billion",
+      "description": "18 nods are nice, but so is a $400 million investment from firm XN.",
+      "url": "https://www.indiewire.com/news/business/a24-golden-globe-nominations-5-billion-valuation-1235233832/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/Screenshot-2026-05-09-at-9.06.54 PM.png?w=650",
+      "publishedAt": "2026-12-07T15:54:21.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzMzYyMy8",
+      "title": "How the Golden Globe Nominations Will Impact the Oscars: ‘The Odyssey’ Dominates with Nine, ‘Dune: Part Three’ Scores One",
+      "description": "452 voters worldwide made their choices, from Comedy actors Julianne Moore (\"The Debut\") and John Malkovich (\"Wild Horse Nine\") to surprise Comedy contender Yura Borisov (\"Artificial\").",
+      "url": "https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/01/BUC_1004.jpg?w=650",
+      "publishedAt": "2026-12-07T15:51:01.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-mctMTIzNTIzMzc1MS8",
+      "title": "The Golden Globes Illustrate Where the Work Is for Female Directors",
+      "description": "Television. It's on television.",
+      "url": "https://www.indiewire.com/features/commentary/the-golden-globes-directing-nominations-tv-directing-1235233751/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/The-Invite-Seth-Rogen-Olivia-Wilde.jpg?w=650",
+      "publishedAt": "2026-12-07T15:02:55.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzMzc5Mi8",
+      "title": "’Digger’: Could Tom Cruise and Alejandro G. Iñárritu’s Golden Globe Noms Point to More Awards Season Surprises?",
+      "description": "Iñárritu and Cruise’s Globe noms are part of a larger rallying cry seeking justice for a film that some believe was unfairly panned.",
+      "url": "https://www.indiewire.com/news/analysis/digger-tom-cruise-inarritu-golden-globe-oscars-1235233792/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/IMG_3018.jpeg?w=650",
+      "publishedAt": "2026-12-07T14:52:18.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-ZWUtZXZlcnl0aGluZw",
+      "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
+      "description": "Christopher Nolan’s epic comes away as favourite while The Invite, La Bola Negra and The Debut are just behind – but there’s good news for Tom Cruise and Olivia Colman • Full list of nominations • Peter Bradshaw: Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge It was less than three years ago that Christopher Nolan last stormed the Golden Globe awards with Oppenheimer, his biopic of the nuclear scientist starring Cillian Murphy. It took five prizes – including best drama and best director – from eight nominations on the way to its ultimate Oscars triumph, where it swept the board with seven. Now, Nolan looks set to repeat the trick with his latest film, The Odyssey, which – it was revealed during a nominations announcement in Los Angeles on Monday hosted by Cara Delevingne and Mike Colter – is up for nine Golden Globes. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
+      "image": "https://i.guim.co.uk/img/media/424cf3e733c14361130fe0f33135919593fcafab/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8fdfdf21bea9185e54c94bdf3fda7b93",
+      "publishedAt": "2026-12-07T14:31:24.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-JlLTEyMzUyMzM2NjAv",
+      "title": "The Golden Globes Thinks the ‘Behemoth!’ Collective Is Worthy of a Best Score Nomination",
+      "description": "The collective of nine different composers did not qualify for the Oscar, but it may yet snag some awards hardware.",
+      "url": "https://www.indiewire.com/awards/results/behemoth-collective-golden-globes-nomination-best-score-1235233660/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDBEHE_H4016.jpg?w=650",
+      "publishedAt": "2026-12-07T13:57:54.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Golden Globes: The full list of nominations",
+      "description": "The Odyssey, The Invite and La Bola Negra lead the film nominations, while The Beef tops out the TV categories.",
+      "url": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e17/live/db974d90-f269-11f1-bd79-bb64d71299ee.jpg",
+      "publishedAt": "2026-12-07T13:48:07.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjMzNjYyLw",
+      "title": "‘Coyote vs. Acme’ Continues Its Rise Through the Juggernaut of Awards Season",
+      "description": "After pulling in wins from critics groups, three Critics Choice Award noms, and a Golden Globe nod for Best Animated Film, the nearly-lost hybrid gem is suddenly a big contender.",
+      "url": "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDCOVS_EC007.jpg?w=650",
+      "publishedAt": "2026-12-07T13:33:03.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VzLTEyMzUyMzM2NTQv",
+      "title": "Letterboxd to Remain ‘Free-to-Use, Standalone Platform’ as New York Times Closes Sale",
+      "description": "The film website will keep its headquarters in New Zealand and will be ad-supported with subscription options, as it is today.",
+      "url": "https://www.indiewire.com/news/breaking-news/letterboxd-free-to-use-standalone-platform-new-york-times-1235233654/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/LetterboxdNYTLogoSplit.jpg?w=650",
+      "publishedAt": "2026-12-07T13:18:20.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-S13b3JsZC1yZXZpZXc",
+      "title": "It’s Always the End of the World review – 90s crime mystery re-emerges in isolated Cornish bungalow",
+      "description": "A twentysomething couple unearth old tapes and files in a feature debut with a hoarfrost of horror and impressively moody cinematography In this simultaneously claustrophobic and bracing British two-hander taking place in a Cornish seaside cabin, the wind whistles over the soundtrack even with the doors shut. It’s as if the external world is constantly violating the internal – the state of mind bereaved twentysomething Max (Jacob Mellers), holed up there with girlfriend Charlotte (Robyn Faye), is plagued by when he unearths an old suitcase secreted in the undergrowth outside. The cabin once belonged to Charlotte’s uncle, Jeremy (Grant Masters), a former policeman who back in 1997 had been on the verge of cracking open something huge, judging by the files and VHS tapes he left behind. Reeling from his dad’s apparently recent death and also harbouring guilt over an unspecified harm suffered by another girlfriend, Max is drawn to the grimness of this cold case. Starting with the disappearance of two orphaned boys, what is in front of him appears to be an organised network of paedophile abuse and murder stretching right to the top of society. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/07/its-always-the-end-of-the-world-review",
+      "image": "https://i.guim.co.uk/img/media/662ad08be5dd5b730934b1fd228f27926a0d8f44/768_0_2560_2048/master/2560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=ded5f3f5b089af2873651b9fa8208c52",
+      "publishedAt": "2026-12-07T13:00:24.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-N0LTEyMzUyMzI2Mzkv",
+      "title": "Golden Globes 2027: ‘The Odyssey’ Leads with 9 Nominations, ‘Beef’ Tops TV with 5 Nods",
+      "description": "Among other favorites, \"The Invite\" and \"La Bola Negra\" each scored 7 nominations across film categories.",
+      "url": "https://www.indiewire.com/awards/results/golden-globes-nominations-2027-full-list-1235232639/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/matt-damon-the-odyssey.jpg.webp?w=650",
+      "publishedAt": "2026-12-07T12:50:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-ci0xMjM1MjMzNTUxLw",
+      "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer: It’s Miles Morales vs. Miles Morales in Sony Trilogy’s Finale",
+      "description": "The animated Spider-Man movie produced by Phil Lord and Chris Miller opens in theaters June 18.",
+      "url": "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/SBTSV_byd0060_POK.jpg?w=650",
+      "publishedAt": "2026-12-07T12:46:15.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
     {
       "id": "guardian-V0LWJ5LXRvdXJpc3Rz",
       "title": "The Siege of Paradise review – how Italy’s most spectacular natural landscape is being hollowed out by tourists",
@@ -64,30 +268,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-NhLTEyMzUyMzM1NzUv",
-      "title": "‘Possible Love’ Wins Best Film from Los Angeles Film Critics Association",
-      "description": "Lee Chang-dong's Korean drama also won Best Screenplay and Best Lead Performance for Jeon Do-yeon.",
-      "url": "https://www.indiewire.com/awards/results/possible-love-wins-best-film-lafca-1235233575/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/POSSIBLE-love.jpg?w=650",
-      "publishedAt": "2026-12-06T23:55:13.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-5zLTEyMzUyMzI5MjQv",
-      "title": "How to Watch the 2027 Golden Globes Nominations Announcement",
-      "description": "Because you know you won't be able to sleep while awards news is breaking.",
-      "url": "https://www.indiewire.com/news/general-news/how-to-watch-2027-golden-globes-nominations-1235232924/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/01/P11H61X.jpg?w=650",
-      "publishedAt": "2026-12-06T23:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "guardian-GVwZW5kZW50LWZpbG0",
       "title": "I See Buildings Fall Like Lightning named best British independent film",
       "description": "Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best British independent film of the year, in a ceremony that snubbed the top contender Elsinore and its star, Andrew Scott. The winning film, which follows five friends from a working-class estate in Birmingham as they grapple with life in their late 20s, took home five awards at the British independent film awards (Bifas). Clio Barnard won best director for the first time, after last taking home a Bifa in 2010 for debut director. The film also won best editing, casting and music supervision. Continue reading...",
@@ -100,111 +280,15 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-mEtMTIzNTIzMzU1Ni8",
-      "title": "‘I See Buildings Fall Like Lightning’ Wins Top Prize at British Independent Film Awards",
-      "description": "Clio Barnard's film won five BIFA prizes, including Best Director and three from the crafts categories.",
-      "url": "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/film_banner_i-see-buildings-fall-like-lightning_o_1jn9kou59lspj9av6m9v1emo1i.jpg?w=650",
-      "publishedAt": "2026-12-06T22:45:34.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-G0tZG9jdW1lbnRhcnk",
       "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "description": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website at 2pm on 7 December . Sign up here to be emailed a link when the film is live Continue reading...",
+      "description": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians For the best viewing experience, watch documentary NAZA here • Watch NAZA for free on the Guardian’s website now Continue reading...",
       "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
       "image": "https://i.guim.co.uk/img/media/957f6dec1a8ee34b1e924a5c925bf2a53729185c/649_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c159a472e2520d69b86568e06f400bb1",
       "publishedAt": "2026-12-06T22:00:09.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-RoLTEyMzUyMzM2MDMv",
-      "title": "Costume Designer Trish Summerville Signed On to ‘Cliff Booth’ Without Knowing What Film David Fincher Was Making",
-      "description": "IndieWire Honors: Spotlight Honoree Yahya Abdul-Mateen II jokes he got an award for costumes because “I look good in clothes.”",
-      "url": "https://www.indiewire.com/news/events/costume-designer-trish-summerville-cliff-booth-1235233603/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/JCO17581.jpg?w=650",
-      "publishedAt": "2026-12-06T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-xtLTEyMzUyMzM1MTcv",
-      "title": "Rare Marilyn Monroe Photographs Reveal the Care Behind This Short Film About Time Travel",
-      "description": "Exclusive: How color photos from \"The Misfits\" and candid images from Monroe's \"Some Like It Hot\" press tour helped filmmaker Remi Gangarossa and historian Scott Fortner retrace her steps for the short film, \"Marilyn’s Dark Paradise.\"",
-      "url": "https://www.indiewire.com/features/interviews/new-marilyn-monroe-photos-dark-paradise-short-film-1235233517/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Scott-Fortner-Collection-Marilyn-Monroe.png?w=650",
-      "publishedAt": "2026-12-06T19:20:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-NoLTEyMzUyMzMzODgv",
-      "title": "‘Project Hail Mary’ Team Shares the Credit for Its Scene-Stealing Alien: ‘We Play Rocky’",
-      "description": "IndieWire Honors: Paul Lambert, Mag Sarnowska, Neal Scanlan, and James Ortiz used their Innovation Award to recognize the many artists who brought Rocky to life.",
-      "url": "https://www.indiewire.com/news/events/project-hail-mary-team-rocky-indiewire-honors-speech-1235233388/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZXSC-e1796420277547.jpg?w=650",
-      "publishedAt": "2026-12-06T19:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-24tMTIzNTIzMzU0MS8",
-      "title": "David Greaves Is ‘Overcome’ by the Reaction to ‘Once Upon in Harlem’ — a Film 54 Years in the Making",
-      "description": "IndieWire Honors: Accepting the Magnify Award, the documentarian joked that when he agreed to help shoot a film with his father decades ago, \"I had no idea that it would bring me here.\"",
-      "url": "https://www.indiewire.com/news/events/david-greaves-once-upon-in-harlem-reaction-1235233541/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZYVO.jpg?w=650",
-      "publishedAt": "2026-12-06T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-24tMTIzNTIzMzU2NC8",
-      "title": "Box Office: ‘The Hunger Games: Sunrise on the Reaping’ Crosses $500 Million Globally",
-      "description": "\"Violent Night 2\" fizzled at the box office, spelling the end for the schlocky franchise.",
-      "url": "https://www.indiewire.com/news/box-office/hunger-games-sunrise-on-the-reaping-earns-500-million-1235233564/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/solstice-unit-250916-00315rc.jpg?w=650",
-      "publishedAt": "2026-12-06T16:55:06.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-HMtMTIzNTIzMzU1Ny8",
-      "title": "Box Office: Pedro Pascal’s ‘Behemoth!’ Fizzles with $2.7 Million Debut",
-      "description": "The indie studio scored this fall with \"Wild Horse Nine,\" but Tony Gilroy's drama about a troubled cellist won't be another hit.",
-      "url": "https://www.indiewire.com/news/box-office/box-office-pedro-pascal-behemoth-flops-1235233557/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDBEHE_H4024.jpg?w=650",
-      "publishedAt": "2026-12-06T15:53:49.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-JzLTEyMzUyMzMwMzcv",
-      "title": "Anthony Ippolito Pays Tribute to Sylvester Stallone and Hopes His Example Inspires Like-Minded Dreamers",
-      "description": "IndieWire Honors: At our fall event, the star of \"I Play Rocky\" accepted the Breakthrough Award and talked about his personal connection to the story.",
-      "url": "https://www.indiewire.com/news/events/anthony-ippolito-tribute-stallone-indewire-honors-1235233037/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZY81.jpg?w=650",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -220,30 +304,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-NoLTEyMzUyMzM0Nzgv",
-      "title": "IndieWire’s Casting Roundtable Celebrated the Search for This Year’s Movie Stars — Watch",
-      "description": "Five of Hollywood's finest casting directors broke down their often misunderstood art form in a conversation moderated by IndieWire's Chris O'Falt.",
-      "url": "https://www.indiewire.com/features/craft/craft-roundtables-casting-panel-watch-1235233478/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A5133.jpg?w=650",
-      "publishedAt": "2026-12-05T23:56:37.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-m8tMTIzNTIzMzM5OC8",
-      "title": "Tatiana Maslany and Noah Segan Celebrate John Turturro, Who Inhabits Every Character ‘Like a Rent-Controlled Apartment’",
-      "description": "IndieWire Honors: Turturro's \"The Only Living Pickpocket in New York\" director Noah Segan and co-star Tatiana Maslany accepted the Vanguard Award on his behalf.",
-      "url": "https://www.indiewire.com/news/events/indiewire-honors-noah-segan-tatiana-maslany-john-turturro-1235233398/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B3289.jpg?w=650",
-      "publishedAt": "2026-12-05T20:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Trump renames California forest after film star John Wayne",
       "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
@@ -253,42 +313,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-C1mYW5zLXRyaWJ1dGU",
-      "title": "‘It’s just the best Christmas film’: fans pay tribute to Michael Caine at screening of Muppets classic",
-      "description": "It was bittersweet for movie-goers who came to sing along at The Muppet Christmas Carol after the Oscar-winning actor’s death this week He was celebrated for starring in more than 150 films, including some of the most respected releases of the last century, but Michael Caine always felt his best acting was beside Kermit the Frog and Fozzy Bear. The British two-time Oscar winner, who died this week at 93 , played the role of miserly Ebenezer Scrooge in a 1992 felt-filled Muppets adaptation of Charles Dickens’ A Christmas Carol, in which he was joined by a cast of puppet co-stars. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
-      "image": "https://i.guim.co.uk/img/media/e31ad57f26cfd9d91cce779465b7ce74399142dd/0_297_2603_2083/master/2603.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cfa4b1b2a7ce49133791965b8cf8e541",
-      "publishedAt": "2026-12-05T12:00:27.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
-    },
-    {
-      "id": "guardian-ZXItMTk2My1tb3ZpZQ",
-      "title": "‘I want to lay something out for you’: was the mob involved in the JFK assassination?",
-      "description": "Nicholas Celozzi’s uncle told him he knew the truth behind one of the most shocking murders the US has ever seen. Now he’s written a movie about it Celozzi-Ettleson Chevrolet was a pillar of Chicagoland kitsch, the mom-and-pop auto dealership with the inescapable ad blitz and a slogan that would seared itself in the brain: “Where ya always save more money!” Nicholas Celozzi, son of the wise guy-coded lead partner who featured prominently in those local promotions, grew up on the dealership lot, spending a fair chunk of that time hanging out with his uncle Pepe. Celozzi remembers visitors finding his uncle as he sat on an outdoor bench, jotting down the occasional note. It wasn’t until much later that Celozzi realized his uncle, Joseph Giancana, wasn’t crunching numbers; he was running numbers for the west side bookmaking racket overseen by his older brother, Sam, face of the Chicago Outfit – the mob franchise Al Capone put on the map and infamously said to have helped John F Kennedy carry Illinois in the 1960 presidential election. “My father used to yell at him – like ‘Pepe, go sit over there!’” Celozzi recalls. “So I would hang with the guy. We got along.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/05/jfk-assassination-november-1963-movie",
-      "image": "https://i.guim.co.uk/img/media/bb856ff0cce62b7bc37d5db655fa8a7c22d1d310/419_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e875f85daae1eee647313750becc2ccb",
-      "publishedAt": "2026-12-05T11:00:23.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-W5lbWEtcmVsZWFzZXM",
-      "title": "Yay or nay? Guardian film critics on this week’s UK cinema releases",
-      "description": "Gen Z ennui and euphoria, animated film-noir, Eric Cantona untangled and the genius of David Lean – this weekend’s latest drops Summed up in a sentence Portrait of gen Z discontent and disillusion, from director Clio Barnard, follows five friends who grew up together in Birmingham but now face divided destinies. Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/05/yay-or-nay-guardian-film-critics-on-this-weeks-uk-cinema-releases",
-      "image": "https://i.guim.co.uk/img/media/1390982f9c3b630e4c5cda92847066bb99ff4d42/0_108_1080_864/master/1080.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a451bd24d5a24da92dc1cce1ea1beedb",
-      "publishedAt": "2026-12-05T06:00:20.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -316,6 +340,18 @@
       "category": "Movies"
     },
     {
+      "id": "guardian-mVjdC1oYWlsLW1hcnk",
+      "title": "Star Wars fans like the idea of Ryan Gosling in Starfighter – but we can’t trust Lucasfilm not to mess it up",
+      "description": "Project Hail Mary has clearly established an appetite for seeing its star in space, but it’s not clear the studio will be able to find the same kind of fresh approach for his franchise debut If you haven’t yet seen the trailer for Star Wars: Starfighter, you are probably alone. It is everywhere; it racked up 126m views in its first 24 hours , as audiences got their first glimpse of what many hope might be the first really original Star Wars entry (if such a thing exists) since the 1977 film that gave the franchise its name. This is a record for the saga. The Force Awakens, which brought the original cast back to the big screen in 2015 for the first time in more than three decades, managed 112m online views in its first day. That trailer had Han Solo and Chewbacca, the Millennium Falcon performing aerial acrobatics, and enough of John Williams’s rousing (if well-worn) score to make grown men weep. What it did not have was Ryan Gosling in space. It turns out this matters. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary",
+      "image": "https://i.guim.co.uk/img/media/548d75182198f7f725f3398d176142267ab6e1f2/606_87_2482_1987/master/2482.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=2b85aabc8f99dedba8af35d1ad251b03",
+      "publishedAt": "2026-12-04T10:18:08.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Trailers"
+    },
+    {
       "id": "guardian-dGljcy1mb3ItdGhhdA",
       "title": "Toby Stephens: ‘I told mum I’d got Coriolanus. She said: “Do you go on antibiotics for that?”’",
       "description": "The actor on growing up with famous parents, upsetting Lord Snowdon, being a redhead – and what Clint Eastwood said to him on set Having played them, would it be more to your taste to be a spy, a pirate or an astronaut? Mazzini I’d probably prefer to be a pirate. I don’t really fancy being a spy – seems quite grubby. As for an astronaut, I like being on Earth, if not necessarily terra firma. I like being on the planet. Piracy is a rough life, but at least it’s egalitarian and democratic. Before David Tennant became the 10th Doctor , I emailed the BBC suggesting you! Would you have taken the role? bunfacey Yeah, sure. It’s one of those totemic parts. I’d have given it a crack. I’m not sure just emailing the BBC naming who you think should be Doctor Who is always going to work. But thanks for trying. Continue reading...",
@@ -330,7 +366,7 @@
     {
       "id": "guardian-JlZS03LWRlY2VtYmVy",
       "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-      "description": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike. NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December. Sign up here to be emailed a link when the film is live Continue reading...",
+      "description": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences Watch documentary NAZA here NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
       "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=310eb3b162de412dc20c31cbe5f540a5",
       "publishedAt": "2026-12-03T11:02:37.000Z",
@@ -434,18 +470,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-FydmVsLWhvbWV3b3Jr",
-      "title": "Avengers: Doomsday has brought with it more ‘Marvel homework’ than ever. That’s just as it should be",
-      "description": "Working out where returning hero Steve Rogers has been is only one of the multiversal puzzles fans must now get their heads around – which is catnip for the connoisseurs The cinema release of Avengers: Doomsday is now roughly three weeks away and, judging by the final trailer , we’re living in the one timeline where every loose end Marvel has left dangling for years is now worth tugging on. Even the ones we thought the studio had tied up rather nicely. Ever since it became apparent that Chris Evans’ Steve Rogers would be returning in the new film, along with next year’s sequel Avengers: Secret Wars, fans have been asking themselves: where exactly has he been all this time? Now, thanks to the latest footage, we’re beginning to get an idea, and we might also be starting to pick up clues as to why Doctor Doom would take an interest in his new postcode. One of the most startling aspects of the new trailer is the arrival of the Fantastic Four, led by Pedro Pascal’s Reed Richards, on Rogers’ front lawn. We’ve known since the finale of Avengers: Endgame that Steve used Tony Stark’s newly discovered time-travelling tech to go back to the 1940s and live out his life with Peggy Carter during the events of that film – but until recently it seemed most likely that happened in good old Earth-616, the main Marvel Cinematic Universe continuity. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/27/avengers-doomsday-marvel-homework",
-      "image": "https://i.guim.co.uk/img/media/4c64dc52129fc5664fe30604eb6fa7a0f4402d8a/174_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=853523e95e5e1067ac3da3f590d455ee",
-      "publishedAt": "2026-11-27T12:25:54.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Trailers"
     },
     {
       "id": "guardian-cm9vZ2UtZGlja2Vucw",
