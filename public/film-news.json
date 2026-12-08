@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:31:25.017Z",
+  "generatedAt": "2026-12-08T00:43:35.552Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,78 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-eS0xMjM1MjMzNDgzLw",
+      "title": "The Creators of ‘Wildwood’ Built a Gorgeous Epic One Frame at a Time",
+      "description": "Watch cinematographer Caleb Deschanel and production designer Nelson Lowry talk about bringing the magical world of Laika's stop-motion masterpiece to life.",
+      "url": "https://www.indiewire.com/features/craft/wildwood-production-design-cinematography-1235233483/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2025/06/empire_002_2000.0140.jpeg?w=650",
+      "publishedAt": "2026-12-08T00:32:09.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzMzg2OC8",
+      "title": "No One Makes Films the Way Mike Leigh Does — They’re Kinder and Better for It",
+      "description": "The legendary director tells IndieWire about how his radically collaborative approach to acting also impacts storytelling behind the camera.",
+      "url": "https://www.indiewire.com/features/interviews/tender-loving-care-mike-leigh-directing-interview-1235233868/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDTELO_EC002.jpg?w=650",
+      "publishedAt": "2026-12-07T22:17:26.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-lzLTEyMzUyMzQxNzUv",
+      "title": "Black List 2026: Javier Bardem, Will Ferrell, and Reese Witherspoon Among Presenters Unveiling the Hot Screenplays",
+      "description": "The group will unveil the 72 unproduced scripts that are the most liked among 376 balloted executives.",
+      "url": "https://www.indiewire.com/news/general-news/how-to-watch-black-list-2026-screenplays-1235234175/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Blacklist2026Split.jpg?w=650",
+      "publishedAt": "2026-12-07T21:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Golden Globes: The full list of nominations",
+      "description": "The Odyssey, The Invite and La Bola Negra lead the film nominations, while The Beef tops out the TV categories.",
+      "url": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e17/live/db974d90-f269-11f1-bd79-bb64d71299ee.jpg",
+      "publishedAt": "2026-12-07T21:08:03.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjMzNzYxLw",
+      "title": "What Even Is a Box Office Achievement? The Golden Globes’ Eligibility Rules Seem Flimsier Than Ever",
+      "description": "\"You Can See Everything\" and \"Godzilla Minus Zero\" were both theatrical victories, but the Globes are citing undisclosed digital viewership projections as what qualifies each for the award.",
+      "url": "https://www.indiewire.com/awards/industry/golden-globes-box-office-category-wont-explain-rules-1235233761/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/YCSEGodzillaSplitGlobes.jpg?w=650",
+      "publishedAt": "2026-12-07T20:03:54.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTE5Mjg0My8",
+      "title": "After ‘Silent Friend,’ Tony Leung Now Sees Plants as ‘Sentient Beings,’ the Same as Human Beings",
+      "description": "Leung plays a neuroscientist studying the electromagnetic activity inside a ginkgo tree in Ildikó Enyedi's tender, mystical mind-bender; he and his filmmaker talk to IndieWire about their intentions with Leung's first European movie, which is also Hungary's Oscar contender.",
+      "url": "https://www.indiewire.com/features/interviews/tony-leung-silent-friend-interview-1235192843/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/GettyImages-2257121223.jpg?w=650",
+      "publishedAt": "2026-12-07T19:47:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "guardian-LWdsb2Jlcy1zdXJnZQ",
       "title": "Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge",
@@ -53,7 +125,7 @@
     },
     {
       "id": "indiewire-ci0xMjM1MjMzNjkxLw",
-      "title": "A Hou Hsiao-hsieh Masterpiece Returns: Watch the ‘Goodbye South, Goodbye’ 4K Restoration Trailer",
+      "title": "A Hou Hsiao-hsien Masterpiece Returns: Watch the ‘Goodbye South, Goodbye’ 4K Restoration Trailer",
       "description": "Exclusive: Shochiku's 4K restoration of the Taiwanese crime classic opens in theaters from Janus Films on January 1, 2027.",
       "url": "https://www.indiewire.com/news/trailers/hou-hsiao-hsien-goodbye-south-goodbye-restoration-trailer-1235233691/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/30522id_072_0003_30522id_050_w1600.jpg?w=650",
@@ -136,54 +208,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-JlLTEyMzUyMzM2NjAv",
-      "title": "The Golden Globes Thinks the ‘Behemoth!’ Collective Is Worthy of a Best Score Nomination",
-      "description": "The collective of nine different composers did not qualify for the Oscar, but it may yet snag some awards hardware.",
-      "url": "https://www.indiewire.com/awards/results/behemoth-collective-golden-globes-nomination-best-score-1235233660/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDBEHE_H4016.jpg?w=650",
-      "publishedAt": "2026-12-07T13:57:54.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Golden Globes: The full list of nominations",
-      "description": "The Odyssey, The Invite and La Bola Negra lead the film nominations, while The Beef tops out the TV categories.",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e17/live/db974d90-f269-11f1-bd79-bb64d71299ee.jpg",
-      "publishedAt": "2026-12-07T13:48:07.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMzNjYyLw",
-      "title": "‘Coyote vs. Acme’ Continues Its Rise Through the Juggernaut of Awards Season",
-      "description": "After pulling in wins from critics groups, three Critics Choice Award noms, and a Golden Globe nod for Best Animated Film, the nearly-lost hybrid gem is suddenly a big contender.",
-      "url": "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDCOVS_EC007.jpg?w=650",
-      "publishedAt": "2026-12-07T13:33:03.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VzLTEyMzUyMzM2NTQv",
-      "title": "Letterboxd to Remain ‘Free-to-Use, Standalone Platform’ as New York Times Closes Sale",
-      "description": "The film website will keep its headquarters in New Zealand and will be ad-supported with subscription options, as it is today.",
-      "url": "https://www.indiewire.com/news/breaking-news/letterboxd-free-to-use-standalone-platform-new-york-times-1235233654/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/LetterboxdNYTLogoSplit.jpg?w=650",
-      "publishedAt": "2026-12-07T13:18:20.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-S13b3JsZC1yZXZpZXc",
       "title": "It’s Always the End of the World review – 90s crime mystery re-emerges in isolated Cornish bungalow",
       "description": "A twentysomething couple unearth old tapes and files in a feature debut with a hoarfrost of horror and impressively moody cinematography In this simultaneously claustrophobic and bracing British two-hander taking place in a Cornish seaside cabin, the wind whistles over the soundtrack even with the doors shut. It’s as if the external world is constantly violating the internal – the state of mind bereaved twentysomething Max (Jacob Mellers), holed up there with girlfriend Charlotte (Robyn Faye), is plagued by when he unearths an old suitcase secreted in the undergrowth outside. The cabin once belonged to Charlotte’s uncle, Jeremy (Grant Masters), a former policeman who back in 1997 had been on the verge of cracking open something huge, judging by the files and VHS tapes he left behind. Reeling from his dad’s apparently recent death and also harbouring guilt over an unspecified harm suffered by another girlfriend, Max is drawn to the grimness of this cold case. Starting with the disappearance of two orphaned boys, what is in front of him appears to be an organised network of paedophile abuse and murder stretching right to the top of society. Continue reading...",
@@ -194,30 +218,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "indiewire-N0LTEyMzUyMzI2Mzkv",
-      "title": "Golden Globes 2027: ‘The Odyssey’ Leads with 9 Nominations, ‘Beef’ Tops TV with 5 Nods",
-      "description": "Among other favorites, \"The Invite\" and \"La Bola Negra\" each scored 7 nominations across film categories.",
-      "url": "https://www.indiewire.com/awards/results/golden-globes-nominations-2027-full-list-1235232639/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/matt-damon-the-odyssey.jpg.webp?w=650",
-      "publishedAt": "2026-12-07T12:50:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-ci0xMjM1MjMzNTUxLw",
-      "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer: It’s Miles Morales vs. Miles Morales in Sony Trilogy’s Finale",
-      "description": "The animated Spider-Man movie produced by Phil Lord and Chris Miller opens in theaters June 18.",
-      "url": "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/SBTSV_byd0060_POK.jpg?w=650",
-      "publishedAt": "2026-12-07T12:46:15.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
     },
     {
       "id": "guardian-V0LWJ5LXRvdXJpc3Rz",
