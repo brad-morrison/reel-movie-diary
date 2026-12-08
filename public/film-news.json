@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:43:35.552Z",
+  "generatedAt": "2026-12-08T06:36:15.875Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-C1zb3V0aC1hZnJpY2E",
+      "title": "‘Reagan can go to hell’: the riveting film revealing the fierce and furious side of archbishop Desmond Tutu",
+      "description": "He was a man of the cloth, devoted to his family. But as a trove of never-before-seen footage shows, Tutu was also a vehement, aggressive ‘man of steel’ – ready to lay down his life in the fight to end apartheid in South Africa In 1984, Desmond Tutu travelled to the White House for an audience with Ronald Reagan. He had been frustrated by the US president’s resistance to calls for economic sanctions against apartheid South Africa, as well as that of British PM Margaret Thatcher. The hope was that, face to face, the two men could come to an understanding. That wasn’t to be. Tutu met polite resistance, and tensions would continue, reaching fever pitch in 1986 following Reagan’s description of the prospect of sanctions as a “historic act of folly”. Tutu told reporters in Johannesburg: “The west as represented by President Reagan can go to hell as far as I’m concerned. They think we are playing games here while our children are being killed.” Most people will not be accustomed to Tutu speaking with such vehemence. By 1984, the year he won the Nobel peace prize, the South African bishop’s public image had been bolstered from anti-apartheid leader to global moral symbol, a status that would endure until his death in 2021. But in Tutu, a new documentary by Sam Pollard, here is a man of the cloth, typically invoked as a voice of peace and forgiveness, expressing righteous fury and fierce resistance. As Tutu himself says early in the film: “I am a man of peace, but not a pacifist.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/08/reagan-fierce-furious-archbishop-desmond-tutu-apartheid-south-africa",
+      "image": "https://i.guim.co.uk/img/media/a6a7c99d03b845f0173f0ce140a159168761a407/268_1034_3030_2422/master/3030.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e21f67b3906588825fa2a91559103764",
+      "publishedAt": "2026-12-08T05:00:50.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-eS0xMjM1MjMzNDgzLw",
       "title": "The Creators of ‘Wildwood’ Built a Gorgeous Epic One Frame at a Time",
@@ -196,6 +208,18 @@
       "category": "Movies"
     },
     {
+      "id": "guardian-Zi1ub21pbmF0aW9ucw",
+      "title": "Golden Globes 2027: full list of nominations",
+      "description": "All the nominees for the first big awards ceremony of the year, due to take place on 10 January, the 84th edition of the film and television gongs The Odyssey leads the pack with nine as Digger scores a surprise two Peter Bradshaw: Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge Best film – drama All of a Sudden Club Kid Fjord La Bola Negra The Odyssey Possible Love Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/07/golden-globes-2027-full-list-of-nominations",
+      "image": "https://i.guim.co.uk/img/media/65a8c7204735f0a6359389da3fc14cfe82827519/672_0_2304_1844/master/2304.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aec25d8e0768629f7dcfb703aff2cae6",
+      "publishedAt": "2026-12-07T14:37:12.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
       "id": "guardian-ZWUtZXZlcnl0aGluZw",
       "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
       "description": "Christopher Nolan’s epic comes away as favourite while The Invite, La Bola Negra and The Debut are just behind – but there’s good news for Tom Cruise and Olivia Colman • Full list of nominations • Peter Bradshaw: Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge It was less than three years ago that Christopher Nolan last stormed the Golden Globe awards with Oppenheimer, his biopic of the nuclear scientist starring Cillian Murphy. It took five prizes – including best drama and best director – from eight nominations on the way to its ultimate Oscars triumph, where it swept the board with seven. Now, Nolan looks set to repeat the trick with his latest film, The Odyssey, which – it was revealed during a nominations announcement in Los Angeles on Monday hosted by Cara Delevingne and Mike Colter – is up for nine Golden Globes. Continue reading...",
@@ -254,18 +278,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-1maWxtcy1vZi0yMDI2",
-      "title": "The 50 best UK films of 2026",
-      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year *** Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-      "image": "https://i.guim.co.uk/img/media/de6c59fcb55c68107bcd84df3e7eba4ca322a7f7/0_474_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5344dcb65750bfd19f8eca0b9fa8efe",
-      "publishedAt": "2026-12-07T06:00:17.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-GVwZW5kZW50LWZpbG0",
@@ -410,18 +422,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-My1sYXRlc3QtbmV3cw",
-      "title": "Tributes paid after actor Michael Caine dies aged 93 – as it happened",
-      "description": "Official statement says actor ‘died peacefully this morning as he would have wished; at home, surrounded by his family’ Michael Caine, icon of British cinema, dies aged 93 Michael Caine – in his own words Share your memories and tributes to Michael Caine Succession actor Brian Cox, 80, has paid tribute. He said: “He was always ⁠a fine actor. He was a very good actor. “He was probably ​an actor of much greater ‌range than people would give ‌him credit for. He was much more of a craftsman than ‌people gave him credit for actually. He was an incredible craftsman.“ Continue reading...",
-      "url": "https://www.theguardian.com/film/live/2026/dec/01/michael-caine-dies-aged-93-latest-news",
-      "image": "https://i.guim.co.uk/img/media/c1ceef5f245af399c3c730b3c9a977e8160c6a7b/330_0_3073_2458/master/3073.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=60720259cf930459a657679b23909c7d",
-      "publishedAt": "2026-12-01T23:39:14.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "bbc-RfY2FtcGFpZ249cnNz",
