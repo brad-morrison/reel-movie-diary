@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:36:15.875Z",
+  "generatedAt": "2026-12-08T12:33:13.451Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 7
+      "articles": 8
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-1waWxncmltcy1wYXRo",
+      "title": "Santiago: The Camino Therapy review – teen tearaway finds redemption on celebrated pilgrims’ path",
+      "description": "Drama about a teacher and a boy with a troubled past on the Camino trail is compassionate, but lacks the complexity such a story requires Here is another film about the soothing, soul-healing powers of walking the ancient Camino pilgrimage across Europe to Santiago de Compostela in Galicia. It’s based on a real-life programme run by a non-profit in France that offers youth offenders the chance to hike as an alternative to incarceration. But you don’t need a note on the end credits to tell you that its story and the characters are fictional. Inspired by actual events, but tidier, with the happy ending never in any doubt. Alexandra Lamy co-stars as Frederique – Fred to her friends – a teacher in her 50s working in a tough school. She is currently suspended after slapping a pupil, an act that fills her with shame. Meanwhile Adam (Julien Le Berre) grew up in foster care, has a string of convictions, and is months away from turning 18. At his latest court appearance, the judge gives him an ultimatum: walk the 2,000-km route on the Camino or face a custodial sentence. A friend gets Fred a three-month contract as his chaperone. Of course, the point is that Adam and Fred are both troubled souls. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/08/santiago-the-camino-therapy-review-teen-tearaway-finds-redemption-on-celebrated-pilgrims-path",
+      "image": "https://i.guim.co.uk/img/media/47a1c4b242875114aa8ad382f3f33d925eba5822/1739_203_1810_1449/master/1810.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=df46874adfc49049b54b287ce2f59a68",
+      "publishedAt": "2026-12-08T10:00:56.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-bWVudC1kZXJhbmdlZA",
+      "title": "‘It’s part of a well-planned strategy to maximise time at the parks!’ Snuggle up for the ultimate festive romance, as Hallmark gets into bed with Disney",
+      "description": "In Hallmark’s latest Christmas offering, Holiday Ever After forces Lacey Chabert to profess her love for every last Disney attraction, app and snack We have all known for some time that Hallmark Christmas movies are a little formulaic and stale. There’s a go-getting big city girl (played by Lacey Chabert) who ends up spending Christmas in small-town America, only to fall in love with a wholesome plaid-wearing hunk. We have heard this story over and over again, so isn’t it time that Hallmark switched things up a bit? And by “switched things up” I mean [included] “heavily integrated product placement to such a degree that anyone who watched it would start to feel as if they’ve been locked inside a never-ending timeshare scam presentation”. Either way, long story short, there’s a new Hallmark movie entitled Holiday Ever After: A Disney World Wish Come True, and it takes place in Disney World, and the whole thing feels as if the performers and stars made it while Mickey Mouse held a loaded gun to their heads. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/08/hallmark-disney-world-christmas-movie-product-placement-deranged",
+      "image": "https://i.guim.co.uk/img/media/9e2510e022aec390551a954c96732a1ec9727e3f/0_0_3460_2768/master/3460.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5728ffa5486aac850bc6fd20b9579065",
+      "publishedAt": "2026-12-08T08:18:30.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-1maWxtcy1vZi0yMDI2",
+      "title": "The 50 best UK films of 2026",
+      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year *** Continue reading...",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+      "image": "https://i.guim.co.uk/img/media/1651e88eaf2016988a144a4007e24b532f5b1391/0_806_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7cb535873ce952f4953ede7fc8204b25",
+      "publishedAt": "2026-12-08T07:31:50.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-mctY2h1ZW4teWV1bmc",
+      "title": "We Are Born Good review – beef between strangers boils over in Hong Kong grudge revenger",
+      "description": "In Leung Chuen Yeung’s directing debut, a mistake in a restaurant soon spirals into an increasingly poisonous vendetta The frictions of modern life – from financial difficulties to existential discontent – can turn every human interaction into a ticking timebomb. The potential for a social slight to turn into a full-blown grudge is at the heart of the hit Netflix series Beef , and it also animates Leung Chuen Yeung’s directing debut that hinges on the escalating bad blood between Wing-kat (Yeung Wai-lun), a Hong Kong restaurant owner with a chequered past, and hardman Zoey (Chung Suet Ying), an aspiring actor. What begins as a mistake over a food order soon spirals into an increasingly poisonous revenge saga. Some of these hijinks are played for comedy, though Wing-kat’s tactics are markedly more morally questionable than those of his nemesis; for instance, he goes as far as plastering images of Zoey all over adult chatrooms. Bitter as it is, their feud functions primarily as a narrative device; the film zigzags between the two foes’ inner lives and it turns out, despite their vendetta, the pair surprisingly have a lot in common. Both are ostracised from their own families, experience romantic disillusion, and are lost in their career paths. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/08/we-are-born-good-review-hong-kong-revenge-drama-leung-chuen-yeung",
+      "image": "https://i.guim.co.uk/img/media/6a496d5482e37f43634fede98628f8c934d3aa58/308_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=270d3671c06e379b6e7deb2a50545da9",
+      "publishedAt": "2026-12-08T07:00:54.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
     {
       "id": "guardian-C1zb3V0aC1hZnJpY2E",
       "title": "‘Reagan can go to hell’: the riveting film revealing the fierce and furious side of archbishop Desmond Tutu",
@@ -25,6 +73,18 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Selena Gomez on her hot British summer of 2026",
+      "description": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
+      "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dda7/live/f7930430-f287-11f1-8165-b54a730d8d42.jpg",
+      "publishedAt": "2026-12-08T01:05:23.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -230,54 +290,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-S13b3JsZC1yZXZpZXc",
-      "title": "It’s Always the End of the World review – 90s crime mystery re-emerges in isolated Cornish bungalow",
-      "description": "A twentysomething couple unearth old tapes and files in a feature debut with a hoarfrost of horror and impressively moody cinematography In this simultaneously claustrophobic and bracing British two-hander taking place in a Cornish seaside cabin, the wind whistles over the soundtrack even with the doors shut. It’s as if the external world is constantly violating the internal – the state of mind bereaved twentysomething Max (Jacob Mellers), holed up there with girlfriend Charlotte (Robyn Faye), is plagued by when he unearths an old suitcase secreted in the undergrowth outside. The cabin once belonged to Charlotte’s uncle, Jeremy (Grant Masters), a former policeman who back in 1997 had been on the verge of cracking open something huge, judging by the files and VHS tapes he left behind. Reeling from his dad’s apparently recent death and also harbouring guilt over an unspecified harm suffered by another girlfriend, Max is drawn to the grimness of this cold case. Starting with the disappearance of two orphaned boys, what is in front of him appears to be an organised network of paedophile abuse and murder stretching right to the top of society. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/07/its-always-the-end-of-the-world-review",
-      "image": "https://i.guim.co.uk/img/media/662ad08be5dd5b730934b1fd228f27926a0d8f44/768_0_2560_2048/master/2560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=ded5f3f5b089af2873651b9fa8208c52",
-      "publishedAt": "2026-12-07T13:00:24.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-V0LWJ5LXRvdXJpc3Rz",
-      "title": "The Siege of Paradise review – how Italy’s most spectacular natural landscape is being hollowed out by tourists",
-      "description": "Irish film-maker Gar O’Rourke takes us into the narrow streets of the Cinque Terre, where millions of tourists are signalling the picturesque towns’ endgame The breathtakingly beautiful landscape of the Cinque Terre (or “five lands”) on the Italian Riviera is the subject of this lovely looking documentary from Irish film-maker Gar O’Rourke – the five lands being Monterosso, Vernazza, Corniglia, Manarola and Riomaggiore. It has been a Unesco World Heritage Site since 1997 and the location of an ever-expanding tourist industry: around 4,000 people actually live there, coexisting with an annual tourist traffic of about 3.5 million people, including day trippers from cruise ships who fill the narrow streets to bursting but contribute disproportionately little to the tourist economy. The glorious coastal scenes are eminently Instagrammable and social media is driving the influx. As one gloomy Vernazza local puts it: the sound of wheelie suitcases is the sound of the Cinque Terre, and the annual local natural death toll of 26, as against the birthrate of two, means that the population is dwindling – every vacant property is on Airbnb and metal keysafes are now outside almost every front door. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/07/the-siege-of-paradise-review-how-italys-most-spectacular-natural-landscape-is-being-hollowed-out-by-tourists",
-      "image": "https://i.guim.co.uk/img/media/56a1433e6295bc938c2e3a6388137952ace44d28/789_0_2032_1626/master/2032.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=3b4d92b64be1d08f87788aa9e608e359",
-      "publishedAt": "2026-12-07T10:00:21.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-ZlZWxnb29kLW1vdmll",
-      "title": "‘Unencumbered joy’: why The Incredibles is my feelgood movie",
-      "description": "The latest in our series of writers highlighting their most rewatched comfort films is a tribute to the 2004 Pixar adventure and its underlying message When I think of childhood, I think of a sense of weightlessness and carefree energy, but that’s not quite how I remember my own. That’s not to say that I had a bad childhood, but I was hyper-aware of my limitations from an early age. I always felt a duty to “fix” things beyond my tiny hands; like unifying my fractured family or healing the conflict in my parents’ homeland of Sierra Leone. Watching The Incredibles for the first time felt like plugging my imagination directly into a live current of infinite ways to save the world. The film’s release in 2004 coincided with a period of my life when trips to the cinema were deeply intertwined with quality time with my dad. It was also accompanied by an all-out marketing blitz, featuring everything from an Incredibles-themed Christmas light takeover in central London to Happy Meal toys. It’s fair to say that the feelgood factor was lovingly sewn into my heart, as much as it was programmed by the corporate machine. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/07/the-incredibles-feelgood-movie",
-      "image": "https://i.guim.co.uk/img/media/fb55e48ce2165045e0ad32a886bf0164f97a6e99/1195_0_2022_1620/master/2022.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=52a51427a294942d2569b00c4cf478bd",
-      "publishedAt": "2026-12-07T10:00:20.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "guardian-LXJldmlldy1tZWRlYQ",
-      "title": "Recherche Médée review – meditation on the Medea myth and the unthinkability of child murder",
-      "description": "Interviewees including an exhausted single mother read and discuss the issues in a fragmentary lo-fi film essay from psychoanalyst Mathilde Girard French psychoanalyst and film-maker Mathilde Girard has composed a brief lo-fi essay movie, provisional and fragmentary in form. It is an informal, collaborative meditation on the Medea myth; taking as its starting point not Euripides’s play, but the single-act drama Medeamaterial by German dramatist Heiner Müller, the second part of his experimental Medea trilogy. (The title translates as “Medea Research” – but “Medea Studies” is a tempting alternative.) Shooting in natural light, in messy kitchens and front rooms, Girard simply allows different people to read the text, often aloud to one another or to her, and to talk about what it means and what associations it brings to the surface. The participants are an exhausted single mother, a couple negotiating a long-distance relationship, and a gay man pondering his future. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/07/recherche-medee-review-medea",
-      "image": "https://i.guim.co.uk/img/media/a4b514fd4a3d9959649d0e9e155c777507be3c12/262_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=0182164c97e1b57b1a124fbe325cd221",
-      "publishedAt": "2026-12-07T07:00:18.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "guardian-GVwZW5kZW50LWZpbG0",
