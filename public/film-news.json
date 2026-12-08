@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:33:13.451Z",
+  "generatedAt": "2026-12-08T18:30:44.640Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 8
+      "articles": 2
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,114 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-JzLTEyMzUyMzQxNjkv",
+      "title": "Lukas Dhont on Making Love from War in ‘Coward,’ Gay Sex Scenes, and Life on the Oscars Circuit",
+      "description": "The Belgian Oscar nominee, back in the mix this year with his Cannes-winning World War I romance, talks \"La Bola Negra,\" growing up gay in Catholic school, and taking on his first-ever love story.",
+      "url": "https://www.indiewire.com/awards/consider-this/lukas-dhont-coward-gay-sex-scenes-oscars-1235234169/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/indiewire-split-image-1.jpg?w=650",
+      "publishedAt": "2026-12-08T18:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-W0tMTIzNTIzNDEwMy8",
+      "title": "Scott Caan Has Looked Forward to Making a Movie Like ‘Cliff Booth’ His Whole Life — but Contradicts Fincher’s AI Claim",
+      "description": "In David Fincher's \"Once Upon a Time in Hollywood\" spin-off, the actor plays another actor. He tells IndieWire about going \"nuts\" to get the details right, meta nods to his dad, and why \"there was nothing that I saw that we didn't film.\"",
+      "url": "https://www.indiewire.com/features/interviews/scott-caan-making-cliff-booth-fincher-ai-claim-1235234103/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0358835.jpg?w=650",
+      "publishedAt": "2026-12-08T18:05:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XMtMTIzNTIzNDI3OS8",
+      "title": "PGA Awards Reveal Documentary Nominees: ‘You Can See Everything,’ ‘Everest,’ ‘Musk,’ and More",
+      "description": "\"The AI Doc,\" \"American Doctor,\" \"Closure,\" and \"Nuisance Bear\" are also among the first wave of 2027 Producers Guild nominees.",
+      "url": "https://www.indiewire.com/awards/results/2027-pga-awards-documentary-motion-picture-nominees-1235234279/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/you-can-see.webp?w=650",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-9ubm9yLW9iaXR1YXJ5",
+      "title": "Kevin Connor obituary",
+      "description": "Director celebrated for his film adventures of the 1970s such as The Land That Time Forgot If you were in a cinema in the 1970s watching a ripping yarn filled with rubber monsters and papier-mache volcanoes, then chances are it was directed by Kevin Connor, who has died aged 89. Connor was responsible for a string of jolly romps, which he called “Saturday morning movies [with] no pretensions”. Some were adapted from the novels of Edgar Rice Burroughs and all but one was led by Doug McClure , star of the 60s TV western The Virginian and later one of the inspirations for the B-movie has-been Troy McClure in The Simpsons. The dinosaurs in The Land That Time Forgot (1974), co-written by the novelist Michael Moorcock, were operated by puppeteers. There was a step up to “suitmation” – performers wearing monster suits – for At the Earth’s Core (1976). Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/08/kevin-connor-obituary",
+      "image": "https://i.guim.co.uk/img/media/b92893926169983af8be5f6581a992b0f79859b9/40_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b5793c7d9d6cad7b84b6d96c6f76cf78",
+      "publishedAt": "2026-12-08T17:29:39.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-aC0xMjM1MjE0NjY2Lw",
+      "title": "‘Tender Loving Care’ Review: Kate O’Flynn Astonishes in Mike Leigh’s Simple but Profoundly Moving Final Film",
+      "description": "A drama about a week in the life of two social workers, Leigh's supposed swan song pierces with the directness of a closing statement.",
+      "url": "https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/08/img_54050.webp?w=650",
+      "publishedAt": "2026-12-08T16:29:43.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-mctMTIzNTIzMjMzNC8",
+      "title": "Billie Piper on What No One Tells You: You Have to Be Delusional When Making an Indie Film",
+      "description": "The “Elsinore” star says filmmakers must believe in their indie film “to the point of mental illness, because it's that delusion that's going to carry you through.”",
+      "url": "https://www.indiewire.com/features/interviews/indie-film-101-billie-piper-low-budget-filmmaking-1235232334/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/WNOTY_Billie-Piper_Thumbnail.png?w=650",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VuLTEyMzUyMzM4ODcv",
+      "title": "Why the Cinematography of ‘You Can See Everything’ Looks Like ‘A Strange, Surrealist Dream’",
+      "description": "Cinematographer David Bolen didn't See Everything until he saw the film.",
+      "url": "https://www.indiewire.com/features/craft/you-can-see-everything-cinematography-david-bolen-1235233887/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/MCDYOCA_EC125.jpg?w=650",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzNDE2My8",
+      "title": "The ‘Obsession’ Sound Team Played with Negative Space to Avoid Horror Movie Clichés",
+      "description": "Sound supervisor David Kitchens and supervising sound editor and re-recording mixer Ben Zarai tell IndieWire how they crafted the film's most frightening — and funny — moments.",
+      "url": "https://www.indiewire.com/features/craft/obsession-sound-design-david-kitchens-ben-zarai-interview-1235234163/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDOBSE_UC013.jpg?w=650",
+      "publishedAt": "2026-12-08T14:15:13.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-HJpYnV0aW9uLWlyYW4",
+      "title": "An Eye for an Eye review – blood money and retribution in real-life chronicle of abuse and murder in Iran",
+      "description": "Tanaz Eshaghian and Farzad Jafari’s documentary about a domestic killing is an artfully dispassionate portrait of grim patriarchy and women’s rights Filmed entirely in Iran, but partly financed by US and Danish production companies, this documentary feels keenly relevant (given its focus on capital punishment), but also unmistakably grounded in the recent past (as it was made well before the military attack on Iran). Presumably, life in Tehran, where the story unfolds, will now be even harder for the struggling people we meet here: two families connected not just by blood ties, but by terrible crimes, guilt and a thirst for vengeance that can never be adequately slaked. At the centre of things is Tahereh, a middle-aged woman who we first meet after she is released from jail for killing her husband, Hossein, 14 years earlier . The circumstances of his murder remain murky, but Tahereh claimed to be solely responsible; this meant that her two young daughters and son Mohsen, then practically a toddler, would not be implicated. However, the authorities remain sceptical that she acted alone, given his body was found buried vertically and head-first in a hole underneath the floor of her house. Tahereh explained she was driven to murder after years of abuse at Hossein’s hands, and that he was a drug addict considering selling off one of his daughters to pay a debt to a dealer. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/08/an-eye-for-an-eye-review-twisty-turny-tale-personal-retribution-iran",
+      "image": "https://i.guim.co.uk/img/media/26c047ac63cde564ec942e9c0ffa3f98b48c247e/852_0_1804_1444/master/1804.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=5c995b4d3e3e4673368111dddb79b65b",
+      "publishedAt": "2026-12-08T13:00:38.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
     {
       "id": "guardian-1waWxncmltcy1wYXRo",
       "title": "Santiago: The Camino Therapy review – teen tearaway finds redemption on celebrated pilgrims’ path",
@@ -77,7 +185,7 @@
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Selena Gomez on her hot British summer of 2026",
+      "title": "How Selena Gomez fell in love with London while filming Only Murders",
       "description": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
       "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dda7/live/f7930430-f287-11f1-8165-b54a730d8d42.jpg",
@@ -124,18 +232,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Golden Globes: The full list of nominations",
-      "description": "The Odyssey, The Invite and La Bola Negra lead the film nominations, while The Beef tops out the TV categories.",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e17/live/db974d90-f269-11f1-bd79-bb64d71299ee.jpg",
-      "publishedAt": "2026-12-07T21:08:03.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
-    },
-    {
       "id": "indiewire-cy0xMjM1MjMzNzYxLw",
       "title": "What Even Is a Box Office Achievement? The Golden Globes’ Eligibility Rules Seem Flimsier Than Ever",
       "description": "\"You Can See Everything\" and \"Godzilla Minus Zero\" were both theatrical victories, but the Globes are citing undisclosed digital viewership projections as what qualifies each for the award.",
@@ -172,42 +268,6 @@
       "category": "Classics"
     },
     {
-      "id": "indiewire-XItMTIzNTIzMzcwMi8",
-      "title": "Two Scream Queens Just Got Golden Globe Noms for Comedy: Does Horror Need Its Own Category?",
-      "description": "Hannah Einbinder (\"Teenage Sex and Death at Camp Miasma\") and Inde Navarrette (\"Obsession\") were nominated for horror in a race that's long forced the genre to choose between drama and comedy.",
-      "url": "https://www.indiewire.com/features/commentary/globes-horror-nominations-inde-navarrette-hannah-einbinder-1235233702/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/scream-queen-comedy.png?w=650",
-      "publishedAt": "2026-12-07T16:13:25.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-GstMTIzNTIzMzgzNS8",
-      "title": "Netflix Taps ‘Zootopia’ Director Rich Moore for Animated Film ‘Eddie and the Beanstalk’",
-      "description": "The film from Skydance Animation and story director Jim Reardon will release on Netflix in 2027.",
-      "url": "https://www.indiewire.com/news/breaking-news/netflix-rich-moore-animated-film-eddie-and-the-beanstalk-1235233835/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Eddie-and-the-Beanstalk-First-Look-Image.jpeg?w=650",
-      "publishedAt": "2026-12-07T16:01:10.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-ci0xMjM1MjMzNjkxLw",
-      "title": "A Hou Hsiao-hsien Masterpiece Returns: Watch the ‘Goodbye South, Goodbye’ 4K Restoration Trailer",
-      "description": "Exclusive: Shochiku's 4K restoration of the Taiwanese crime classic opens in theaters from Janus Films on January 1, 2027.",
-      "url": "https://www.indiewire.com/news/trailers/hou-hsiao-hsien-goodbye-south-goodbye-restoration-trailer-1235233691/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/30522id_072_0003_30522id_050_w1600.jpg?w=650",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
       "description": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.",
@@ -217,54 +277,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-bi0xMjM1MjMzODMyLw",
-      "title": "A24 Got More Golden Globe Nominations Than Any Studio — and It’s Now Valued at $5 Billion",
-      "description": "18 nods are nice, but so is a $400 million investment from firm XN.",
-      "url": "https://www.indiewire.com/news/business/a24-golden-globe-nominations-5-billion-valuation-1235233832/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/Screenshot-2026-05-09-at-9.06.54 PM.png?w=650",
-      "publishedAt": "2026-12-07T15:54:21.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzMzYyMy8",
-      "title": "How the Golden Globe Nominations Will Impact the Oscars: ‘The Odyssey’ Dominates with Nine, ‘Dune: Part Three’ Scores One",
-      "description": "452 voters worldwide made their choices, from Comedy actors Julianne Moore (\"The Debut\") and John Malkovich (\"Wild Horse Nine\") to surprise Comedy contender Yura Borisov (\"Artificial\").",
-      "url": "https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/01/BUC_1004.jpg?w=650",
-      "publishedAt": "2026-12-07T15:51:01.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-mctMTIzNTIzMzc1MS8",
-      "title": "The Golden Globes Illustrate Where the Work Is for Female Directors",
-      "description": "Television. It's on television.",
-      "url": "https://www.indiewire.com/features/commentary/the-golden-globes-directing-nominations-tv-directing-1235233751/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/The-Invite-Seth-Rogen-Olivia-Wilde.jpg?w=650",
-      "publishedAt": "2026-12-07T15:02:55.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzMzc5Mi8",
-      "title": "’Digger’: Could Tom Cruise and Alejandro G. Iñárritu’s Golden Globe Noms Point to More Awards Season Surprises?",
-      "description": "Iñárritu and Cruise’s Globe noms are part of a larger rallying cry seeking justice for a film that some believe was unfairly panned.",
-      "url": "https://www.indiewire.com/news/analysis/digger-tom-cruise-inarritu-golden-globe-oscars-1235233792/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/IMG_3018.jpeg?w=650",
-      "publishedAt": "2026-12-07T14:52:18.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -316,30 +328,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
-      "publishedAt": "2026-12-06T12:09:52.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Trump renames California forest after film star John Wayne",
-      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
-      "publishedAt": "2026-12-05T16:59:38.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-cta2luZy1jaGFybGVz",
       "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
       "description": "He might be one of TV’s ultimate action men, but age is finally catching up with the Luther star. He talks about his new folk music, money worries and how it feels to start getting cast as ‘grandads and judges’ Eve Elba is sitting regally at the snack table, watching her son pose for photos with a child’s bike. Yes, Idris Elba has brought his mum to an interview (they have lunch plans this afternoon). “Would you like a sweetie? Have a sweetie!” she says when I introduce myself. Fifteen minutes later, Elba climbs the spiral staircase to the mezzanine-level lounge where I’m waiting and crams his hulking frame into the smallest, least comfortable-looking chair in the room. “I’m very comfortable,” he assures me, flashing that familiar Hollywood smile. His mum remains downstairs, out of earshot. Continue reading...",
@@ -350,18 +338,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-      "description": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-04T11:44:26.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
     },
     {
       "id": "guardian-mVjdC1oYWlsLW1hcnk",
@@ -388,30 +364,6 @@
       "category": "TV"
     },
     {
-      "id": "guardian-JlZS03LWRlY2VtYmVy",
-      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-      "description": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences Watch documentary NAZA here NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-      "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=310eb3b162de412dc20c31cbe5f540a5",
-      "publishedAt": "2026-12-03T11:02:37.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "How Sir Michael Caine had the last laugh with his film flops",
-      "description": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-02T17:59:37.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-dXQtcmVkLWNhcnBldA",
       "title": "‘Zendaya knows I can be a little unhinged’: super-stylist Law Roach on fame, burnout and his best red-carpet moments",
       "description": "Roach dressed the biggest A-listers in Hollywood, from Ariana Grande to Céline Dion. Then he became a star in his own right. He talks about the pain and pleasure of his ‘service job’ and why he tried and failed to retire ‘Being a stylist is sometimes a thankless business,” says Law Roach. The self-proclaimed “image architect” is on a mission to redistribute power in fashion. At Monday’s Fashion Awards where he presented the award for model of the year, he had stuffed the table he curated for the fashion retailer Asos with not just celebrities but stylists too. “I wanted to use this opportunity to highlight them,” he says. “Because one, I am a stylist; and two, I know how much work goes into a big carpet.” Of course “stylist” is a misnomer. True, Roach is currently “ stylist in residence ” for the retailer Asos, and rose to fame dressing A-listers such as Zendaya, Céline Dion, Anne Hathaway, Ariana Grande and Jennifer Hudson. He’s put archive pieces centre stage and popularised so-called method dressing, in which actors channel their film roles in their looks – see Zendaya in tennis-ball heels while promoting Challengers in 2024. According to Launchmetrics , a platform that measures “media impact value”, Zendaya’s appearance in a Schiaparelli couture dress for the London premiere of The Odyssey, which Roach styled, generated $21.9m for the fashion label in one week. But at some point this decade – he can’t say when “because it’s so crazy” – Roach became the talent himself. Continue reading...",
@@ -436,18 +388,6 @@
       "category": "TV"
     },
     {
-      "id": "bbc-RfY2FtcGFpZ249cnNz",
-      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-      "description": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
-      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7c95/live/9860dc30-ee13-11f1-a9a8-412f2227814f.jpg",
-      "publishedAt": "2026-12-01T18:32:36.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-ZS1tb3ZpZS1icmFuZA",
       "title": "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
       "description": "One of the shooting stars of Britain’s swinging 60s, the Alfie star, who has died aged 93, was an actor with unmatched charm and an utterly distinctive vocal delivery • ‘I spent 90 minutes with Michael Caine three years ago. It taught me a lot about love’ • A life in pictures – gallery • Latest updates Michael Caine was an icon of British and Hollywood cinema: his face, voice and style formed a Warhol print of pure celebrity, an unmistakable movie legend brand name. What Jean Gabin did for the French, what Humphrey Bogart did for America, Michael Caine did for England. Caine was a hardworking actor who had come up through repertory theatre, a working-class Londoner who throughout his life had to endure condescending and inaccurate newspaper profiles calling him a “cockney”. Caine never quite lost the suspicion that there were snobs in the UK movie and media world who would never accept him and often recalled that his big break, in the movie Zulu , came about because the American film-maker Cy Endfield asked him if he could do a posh officer-type and he said yes; a British director, Caine would say, would never have let him play against type. Amusingly, one of Caine’s last great cameos was in the thriller Tenet by Christopher Nolan, in which he played a drawling establishment type who meets John David Washington for lunch at the Reform club; Washington complains that the Brits think they have a monopoly on snobbery and Caine purrs: “No, more of a controlling interest.” Continue reading...",
@@ -466,18 +406,6 @@
       "url": "https://www.theguardian.com/film/2026/nov/30/david-mitchell-would-be-perfect-as-q-if-roger-moore-were-still-james-bond",
       "image": "https://i.guim.co.uk/img/media/4415e6b518d4fb6c7a01b70646d87aa840322c89/297_0_3818_3055/master/3818.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2d3224744e04aad4185c26e8489e5ce2",
       "publishedAt": "2026-11-30T16:35:43.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-W1vdGhlci10cmF1bWE",
-      "title": "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
-      "description": "We’ve grown too used to watching stars eat hot wings, hug puppies and chat on their friends’ podcasts. But that’s not journalism; it’s entertainment Journalists don’t have to like the people they interview, but it sure helps to be curious about them. As someone who interviews a lot of famous people, I have found it helps to never care if they like you either; as an arts writer it is not like I am ever interrogating war criminals, but it’s never good to pretend that an interview is a natural conversation between mates. It is always a transaction – exposure for another kind of exposure – and a negotiation for how much control either of you are willing to give up. With social media, celebrities are able to control headlines by publishing whatever they like whenever they like. If they do allow an interview, they’re more likely to give it to their mates on their podcasts, with any remaining press time eked out to journalists in tiny slots that leave little space for genuine conversation. This is why watching famous people eat chicken or cuddle puppies or share their bad opinions on the subway is now rote; a conveyor belt of inanities that has replaced the interview in the public consciousness. But when we confuse entertainment with journalism, we lose something vital. It may be funny to see Tom Holland ralphing up hot sauce, but it’s not much more than that. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
-      "image": "https://i.guim.co.uk/img/media/da60657acc0cca151ee167cb5958e5209908b1ae/382_211_4307_3446/master/4307.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=cdffdd9958f85dc6bd1c4bb1543ffeb0",
-      "publishedAt": "2026-11-30T05:19:08.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
