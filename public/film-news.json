@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:43:39.652Z",
+  "generatedAt": "2026-12-09T12:37:53.006Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,11 +16,35 @@
   },
   "articles": [
     {
+      "id": "guardian-bG9uZy1zdHJ1Z2dsZQ",
+      "title": "Tutu review – absorbing and revealing portrait of anti-apartheid hero’s long struggle",
+      "description": "Documentary film shows how the charismatic priest and campaigner took on the near-impossible task of reconciling a new South Africa The hugely eventful and consequential political career of the anti-apartheid campaigner and Nobel peace prize winner Archbishop Desmond Tutu is the subject of this documentary study from director Sam Pollard, beginning with his early years as a young Anglican priest in London in the 60s and 70s. (How very humbling for those of us in Britain, who think of that time and place as grimly racist, to hear how wide-eyed young Tutu thought it a virtual utopia of non-discrimination, compared with his homeland.) From here, we are taken through to his complex, almost sacrificial destiny as the man entrusted by President Nelson Mandela with the near-impossible task of chairing the Truth and Reconciliation Commission, and therefore implicitly absorbing any blame for the inevitable leniency towards the white leaders . The film features intimate and, until now, unseen footage of Tutu shot over many years by South African film-makers Benny Gool and Roger Friedman, who were permitted a Boswellian access to him. Tutu was a charismatic, bubblingly exuberant public speaker: politically committed, and yet also possessing a kind of holy innocence in his faith which did so much to protect him. Pollard’s documentary sets him in context and shows how he spoke with instinctive political shrewdness to black and white constituencies both at home and abroad; Tutu was the emollient “good cop” who, unlike the African National Congress, explicitly repudiated violence . Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/09/tutu-review-absorbing-and-revealing-portrait-of-anti-apartheid-heros-long-struggle",
+      "image": "https://i.guim.co.uk/img/media/c70a85a734670fed19ef0ec60112486c64442023/219_0_2773_2219/master/2773.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=b99ba0681035ffc5e5ce943ffdbb35fa",
+      "publishedAt": "2026-12-09T10:00:06.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-XRvYnktc3RlcGhlbnM",
+      "title": "Mārama review – tense Māori gothic horror is like an ultraviolent B-side to Jane Campion’s The Piano",
+      "description": "Victorian colonialism and Māori culture collide in a lysergic, handsomely made, wildly violent shocker There’s a lot to take in here: a lot of ideas about colonialism and cultural appropriation, a lot of Victorian bonnets and gowns, a lot of dream sequences and complicated backstory plot points. It doesn’t entirely come together, yet there’s an intense flavour to this macabre horror from first-time feature director Taratoa Stappard. Mārama is an 89-minute cheese dream which draws on tropes from Charlotte Brontë and Daphne du Maurier and puts them to work in addressing Britain’s imperial guilt and shame; it sometimes feels like an ultraviolent B-side to Jane Campion’s The Piano. In remote Victorian Yorkshire, a young Māori woman called Mary, or Mārama (Ariāna Osborne), arrives, having been summoned by a mysterious figure who has paid for her sea passage, and claimed to know secrets about her biological parentage, her having been adopted by an English businessman and French wife in New Zealand. This adoptive father is now dead but Mārama is instead welcomed by Nathaniel Cole, robustly played by Toby Stephens as the saturnine, troubled owner of a fantastically opulent, semi-ruined mansion in the middle of the moonlit moor. Nathaniel wants Mārama, now she’s here, to be the governess to his nine-year-old granddaughter and beamingly professes, as an old New Zealand hand who has long traded with the country, to be profoundly respectful of all things Māori. Nathaniel also has a strange, boorish business partner called Jack Fenton (Erroll Shand), a white Englishman who affects Māori face markings and leers at Mārama in such a way that suggests – insufferably – that he knows all about her. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/09/marama-film-review-horror-taratoa-stappard-ariana-osborne-toby-stephens",
+      "image": "https://i.guim.co.uk/img/media/765112531124d63bc14bbf3e11da1ec2951e0941/624_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=1b315a34d05913224f008c477518b9b0",
+      "publishedAt": "2026-12-09T07:00:01.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
       "id": "guardian-1maWxtcy1vZi0yMDI2",
       "title": "The 50 best UK films of 2026",
       "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
       "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-      "image": "https://i.guim.co.uk/img/media/1651e88eaf2016988a144a4007e24b532f5b1391/0_806_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7cb535873ce952f4953ede7fc8204b25",
+      "image": "https://i.guim.co.uk/img/media/2354fd5c349440d18b43571a70924452a084a346/0_255_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bfa03acfbf3c19a43481182ec0c88c06",
       "publishedAt": "2026-12-09T06:02:31.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
@@ -202,30 +226,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/08/santiago-the-camino-therapy-review-teen-tearaway-finds-redemption-on-celebrated-pilgrims-path",
       "image": "https://i.guim.co.uk/img/media/47a1c4b242875114aa8ad382f3f33d925eba5822/1739_203_1810_1449/master/1810.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=df46874adfc49049b54b287ce2f59a68",
       "publishedAt": "2026-12-08T10:00:56.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-bWVudC1kZXJhbmdlZA",
-      "title": "‘It’s part of a well-planned strategy to maximise time at the parks!’ Snuggle up for the ultimate festive romance, as Hallmark gets into bed with Disney",
-      "description": "In Hallmark’s latest Christmas offering, Holiday Ever After forces Lacey Chabert to profess her love for every last Disney attraction, app and snack We have all known for some time that Hallmark Christmas movies are a little formulaic and stale. There’s a go-getting big city girl (played by Lacey Chabert) who ends up spending Christmas in small-town America, only to fall in love with a wholesome plaid-wearing hunk. We have heard this story over and over again, so isn’t it time that Hallmark switched things up a bit? And by “switched things up” I mean [included] “heavily integrated product placement to such a degree that anyone who watched it would start to feel as if they’ve been locked inside a never-ending timeshare scam presentation”. Either way, long story short, there’s a new Hallmark movie entitled Holiday Ever After: A Disney World Wish Come True, and it takes place in Disney World, and the whole thing feels as if the performers and stars made it while Mickey Mouse held a loaded gun to their heads. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/08/hallmark-disney-world-christmas-movie-product-placement-deranged",
-      "image": "https://i.guim.co.uk/img/media/9e2510e022aec390551a954c96732a1ec9727e3f/0_0_3460_2768/master/3460.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5728ffa5486aac850bc6fd20b9579065",
-      "publishedAt": "2026-12-08T08:18:30.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-mctY2h1ZW4teWV1bmc",
-      "title": "We Are Born Good review – beef between strangers boils over in Hong Kong grudge revenger",
-      "description": "In Leung Chuen Yeung’s directing debut, a mistake in a restaurant soon spirals into an increasingly poisonous vendetta The frictions of modern life – from financial difficulties to existential discontent – can turn every human interaction into a ticking timebomb. The potential for a social slight to turn into a full-blown grudge is at the heart of the hit Netflix series Beef , and it also animates Leung Chuen Yeung’s directing debut that hinges on the escalating bad blood between Wing-kat (Yeung Wai-lun), a Hong Kong restaurant owner with a chequered past, and hardman Zoey (Chung Suet Ying), an aspiring actor. What begins as a mistake over a food order soon spirals into an increasingly poisonous revenge saga. Some of these hijinks are played for comedy, though Wing-kat’s tactics are markedly more morally questionable than those of his nemesis; for instance, he goes as far as plastering images of Zoey all over adult chatrooms. Bitter as it is, their feud functions primarily as a narrative device; the film zigzags between the two foes’ inner lives and it turns out, despite their vendetta, the pair surprisingly have a lot in common. Both are ostracised from their own families, experience romantic disillusion, and are lost in their career paths. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/08/we-are-born-good-review-hong-kong-revenge-drama-leung-chuen-yeung",
-      "image": "https://i.guim.co.uk/img/media/6a496d5482e37f43634fede98628f8c934d3aa58/308_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=270d3671c06e379b6e7deb2a50545da9",
-      "publishedAt": "2026-12-08T07:00:54.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
