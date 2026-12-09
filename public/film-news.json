@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:30:44.640Z",
+  "generatedAt": "2026-12-09T00:44:20.151Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 2
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,42 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-WwtMTIzNTIzNDYyNS8",
+      "title": "Matt Reeves Signs Multi-Year First-Look Film Deal with Warner Bros.",
+      "description": "The deal keeps Reeves at his \"The Batman\" studio for the foreseeable future.",
+      "url": "https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1393879904.jpg?w=650",
+      "publishedAt": "2026-12-09T00:19:36.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-duLTEyMzUyMzM0NzYv",
+      "title": "How ‘Elsinore’ Built a National Theatre Stage for Andrew Scott to Play Hamlet",
+      "description": "Production designer Helen Scott tells IndieWire about constructing a 3D puzzle to bring the 1989 production of \"Hamlet\" to life in \"Elsinore.\"",
+      "url": "https://www.indiewire.com/features/craft/elsinore-national-theatre-production-design-1235233476/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDELSI_UC011.jpg?w=650",
+      "publishedAt": "2026-12-08T22:08:38.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-lzLTEyMzUyMzQzNDkv",
+      "title": "The Black List Announces Hollywood’s Favorite Unproduced Screenplays of 2026 — Read the Full List",
+      "description": "This year's Black List was unveiled live Tuesday morning by a star-studded lineup of actors and filmmakers.",
+      "url": "https://www.indiewire.com/news/general-news/the-black-list-2026-screenplays-1235234349/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2021/12/The-Black-List.jpeg?w=650",
+      "publishedAt": "2026-12-08T20:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-JzLTEyMzUyMzQxNjkv",
       "title": "Lukas Dhont on Making Love from War in ‘Coward,’ Gay Sex Scenes, and Life on the Oscars Circuit",
@@ -29,7 +65,7 @@
     },
     {
       "id": "indiewire-W0tMTIzNTIzNDEwMy8",
-      "title": "Scott Caan Has Looked Forward to Making a Movie Like ‘Cliff Booth’ His Whole Life — but Contradicts Fincher’s AI Claim",
+      "title": "Scott Caan Has Looked Forward to Making a Movie Like ‘Cliff Booth’ His Whole Life — but Clarifies Fincher’s AI Claim",
       "description": "In David Fincher's \"Once Upon a Time in Hollywood\" spin-off, the actor plays another actor. He tells IndieWire about going \"nuts\" to get the details right, meta nods to his dad, and why \"there was nothing that I saw that we didn't film.\"",
       "url": "https://www.indiewire.com/features/interviews/scott-caan-making-cliff-booth-fincher-ai-claim-1235234103/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0358835.jpg?w=650",
@@ -220,40 +256,16 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-lzLTEyMzUyMzQxNzUv",
-      "title": "Black List 2026: Javier Bardem, Will Ferrell, and Reese Witherspoon Among Presenters Unveiling the Hot Screenplays",
-      "description": "The group will unveil the 72 unproduced scripts that are the most liked among 376 balloted executives.",
-      "url": "https://www.indiewire.com/news/general-news/how-to-watch-black-list-2026-screenplays-1235234175/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Blacklist2026Split.jpg?w=650",
-      "publishedAt": "2026-12-07T21:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMzNzYxLw",
-      "title": "What Even Is a Box Office Achievement? The Golden Globes’ Eligibility Rules Seem Flimsier Than Ever",
-      "description": "\"You Can See Everything\" and \"Godzilla Minus Zero\" were both theatrical victories, but the Globes are citing undisclosed digital viewership projections as what qualifies each for the award.",
-      "url": "https://www.indiewire.com/awards/industry/golden-globes-box-office-category-wont-explain-rules-1235233761/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/YCSEGodzillaSplitGlobes.jpg?w=650",
-      "publishedAt": "2026-12-07T20:03:54.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XctMTIzNTE5Mjg0My8",
-      "title": "After ‘Silent Friend,’ Tony Leung Now Sees Plants as ‘Sentient Beings,’ the Same as Human Beings",
-      "description": "Leung plays a neuroscientist studying the electromagnetic activity inside a ginkgo tree in Ildikó Enyedi's tender, mystical mind-bender; he and his filmmaker talk to IndieWire about their intentions with Leung's first European movie, which is also Hungary's Oscar contender.",
-      "url": "https://www.indiewire.com/features/interviews/tony-leung-silent-friend-interview-1235192843/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/GettyImages-2257121223.jpg?w=650",
-      "publishedAt": "2026-12-07T19:47:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Golden Globes: The full list of nominations",
+      "description": "The Odyssey, The Invite and La Bola Negra lead the film nominations, while The Beef tops out the TV categories.",
+      "url": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e17/live/db974d90-f269-11f1-bd79-bb64d71299ee.jpg",
+      "publishedAt": "2026-12-07T21:08:03.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
     },
     {
       "id": "guardian-LWdsb2Jlcy1zdXJnZQ",
