@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:37:53.006Z",
+  "generatedAt": "2026-12-09T18:32:08.809Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,186 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-BzLTEyMzUyMzQyMDQv",
+      "title": "What AI Debate? ‘Cliff Booth’ Brings the 1970s Back to Life with Old-School, Analog Sound Design",
+      "description": "David Fincher's longtime sound designer Ren Klyce talks about his handmade approach to the sonic landscape of \"The Further Mis-Adventures of Cliff Booth.\"",
+      "url": "https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/final-trailer-the-further-misadventures-of-cliff-booth.jpg?w=650",
+      "publishedAt": "2026-12-09T18:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dC0xMjM1MjM0MjI2Lw",
+      "title": "Leonardo DiCaprio’s Appian Way Signs First-Look Deal with David Ellison’s Paramount",
+      "description": "The Oscar-winning actor has returned to the studio that previously housed his company.",
+      "url": "https://www.indiewire.com/news/breaking-news/leonardo-dicaprio-appian-signs-first-look-deal-david-ellison-paramount-1235234226/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2024/04/GettyImages-1829952447.jpg?w=650",
+      "publishedAt": "2026-12-09T17:34:07.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-JzLTEyMzUyMzQ2NTUv",
+      "title": "Sundance Festival Leaders Break Down a 2027 Boulder Lineup Filled with Romance, Comedy, and Movies Looking for Distribution",
+      "description": "Sundance Film Festival director Eugene Hernandez and program director Kim Yutani walk IndieWire through hot titles for sale and multiple non-fiction entries, from biodocs on Winnie and Nelson Mandela and Julie Andrews to a dark comedy starring Melissa McCarthy and Connor Storrie as mother and son.",
+      "url": "https://www.indiewire.com/features/interviews/sundance-2027-boulder-lineup-explained-programmers-1235234655/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/H-Red-Original.webp?w=650",
+      "publishedAt": "2026-12-09T17:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-2UtMjAyNy1saW5ldXA",
+      "title": "Keira Knightley, Connor Storrie and Amanda Seyfried lead 2027 Sundance lineup",
+      "description": "Festival moves to Boulder, Colorado, featuring 107 films including actors such as Melissa McCarthy and Daniel Radcliffe World premieres of films including Keira Knightley, Connor Storrie and Amanda Seyfried will head up next year’s Sundance film festival . The long-running celebration of independent cinema will be moving to Boulder, Colorado , for the first edition outside Utah. A total of 107 films will premiere representing 42 countries. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup",
+      "image": "https://i.guim.co.uk/img/media/34f0f8ab74e9c2711693efffab44ea2c58d30a5e/0_620_4525_3617/master/4525.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01b43be37a47213c46b2f6acc4a03f15",
+      "publishedAt": "2026-12-09T17:00:04.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dC0xMjM1MjM0NjQ5Lw",
+      "title": "‘Michael’ Dominates AAFCA Awards 2027 Winners List",
+      "description": "\"Michael\" earned six awards from the African American Film Critics Association, including Best Picture and Best Director, plus an honorary award its costume designer Marci Rodgers.",
+      "url": "https://www.indiewire.com/awards/results/michael-aafca-awards-2027-winners-list-1235234649/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDMICH_LG039.jpg?w=650",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VyLTEyMzUyMzQzOTIv",
+      "title": "Sundance 2027 Lineup Includes New Films from Lin-Manuel Miranda, Werner Herzog, India Donaldson, Emily Mortimer, and More",
+      "description": "As the festival moves to Boulder for its inaugural edition, its lineup is packed with big names, returning stars, and plenty of documentary options.",
+      "url": "https://www.indiewire.com/news/festivals/sundance-film-festival-2027-lineup-new-films-boulder-1235234392/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Octet_Still_1.jpg?w=650",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-50LTEyMzUyMzQyNDcv",
+      "title": "Jasmin Tenucci to Receive 2026 Lynn Shelton of a Certain Age Grant",
+      "description": "Exclusive: The filmmaker will receive a grant of $25,000 to support the making of her debut narrative feature film, \"Purple Cotton.\"",
+      "url": "https://www.indiewire.com/news/general-news/jasmin-tenucci-2026-lynn-shelton-of-a-certain-age-grant-1235234247/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/indiewire-split-image.jpg?w=650",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-ZlLTEyMzUyMzQ2Mzcv",
+      "title": "Melissa McCarthy to Receive Carol Burnett Award, Joins Sylvester Stallone as 2027 ‘Golden Eve’ Honoree",
+      "description": "McCarthy and Stallone are the 2027 recipients of the Golden Globes' Carol Burnett Award and DeMille Award, respectively. Their “Golden Eve” ceremony will air on CBS on Tuesday, January 5, 2027.",
+      "url": "https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MixCollage-08-Dec-2026-05-53-PM-503.jpg?w=650",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-1maWxtcy1vZi0yMDI2",
+      "title": "The 50 best UK films of 2026",
+      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+      "image": "https://i.guim.co.uk/img/media/2354fd5c349440d18b43571a70924452a084a346/1_0_3999_5000/master/3999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f1735a3b4cf599b2b59b5a809246bb1",
+      "publishedAt": "2026-12-09T14:54:19.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "'Please keep the secrets of Avengers: Doomsday', directors tell fans",
+      "description": "The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinematic Universe.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c15d/live/2fb16110-f3da-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-09T14:13:06.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-I0LTEyMzUyMzQ2NDMv",
+      "title": "‘Slayground’ Trailer: Cory Michael Smith Battles Haunted House Amnesia in Jeremy Saulnier’s Latest for A24",
+      "description": "The A24 film from the \"Green Room\" director opens on Friday, January 29.",
+      "url": "https://www.indiewire.com/news/trailers/slayground-trailer-jeremy-saulnier-a24-1235234643/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-9.05.14-AM.png?w=650",
+      "publishedAt": "2026-12-09T14:06:04.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-bG9yZW5jZS1ub2JsZQ",
+      "title": "Yesterday Island review – Groundhog Day on ‘the arse end of Australia’",
+      "description": "This playful indie Australian film is derivative but thoroughly enjoyable – a time-loop comedy with murder and body-swapping Get our weekend culture and lifestyle email There have been all sorts of variations on the time-loop movie – from one about learning to fight aliens to another involving a magical bottle of tequila that turns back time. The small-scale but clever and memorable Australian indie Yesterday Island finds a point of difference by borrowing a trick from the horror movie playbook: what if living the same day again and again were a curse that could be passed on to somebody else, perhaps somebody you really don’t like? Characters who choose to do this – including the protagonist, Amos (Ivan Aristeguieta) – must lure their targets to the edge of existence: a tiny island located, in the words of one character, at “the arse end of Australia”. They seem to manage this with unusual ease, given how remote the place is, though we can forgive a slight stretch of plausibility given how crucial the setting is to this film. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/10/yesterday-island-film-review-sam-voutasg-florence-noble",
+      "image": "https://i.guim.co.uk/img/media/d2020f3d8f15fdab7db9bb436740b3ede61ab5b7/369_0_3892_3115/master/3892.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=068936222aeaf8ca62a86d24005ef693",
+      "publishedAt": "2026-12-09T14:00:41.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-YS0xMjM1MjM0NDYzLw",
+      "title": "Meet the ‘Cliff Booth’ Verdusco Brothers, Whose Secret Audition with a ‘Pulp Fiction’ Scene Led to Hundreds of Takes with David Fincher",
+      "description": "The villains of Quentin Tarantino and David Fincher's \"Once Upon a Time in Hollywood\" sequel, actors Matt Groove and JB Tadena tell IndieWire how they worked together to create two of 2026's most memorable bad guys.",
+      "url": "https://www.indiewire.com/features/interviews/cliff-booth-verdusco-brothers-matt-groove-jb-tadena-1235234463/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/verdusco.jpg?w=650",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-XItcmVuYWlzc2FuY2U",
+      "title": "Once Upon a Time in Harlem review – a stellar generation of black artists remember their Renaissance",
+      "description": "Previously unseen film of a meeting at Duke Ellington’s house in 1972 collects personal testimony from leading figures of the historic cultural flowering that lifted 1920s New York The time in question is 1972, when film-maker William Greaves convened a remarkable get-together in Duke Ellington’s Harlem townhouse; dozens of the surviving luminaries and personalities of the Harlem Renaissance assembled, and Greaves filmed the resulting uproarious, passionate conversations. The reels of film, apparently, have not seen the light of day until now. (Ellington was not in fact there, being evidently too ill to attend, although his absence is never remarked upon.) The guests avidly exchange memories of black America’s 1920s artistic and political movement which was so vital and fundamental it perhaps deserved to be known as simply a Naissance. It was a time when, unlike the Harlem in which they were then meeting, white people often visited to experience the night-life, though often behaved in a loathsome, racist way. Guests include frail but mentally pin-sharp ninetysomething actor Leigh Whipper, society columnist Gerri Major (whose saloniste skill in bringing people together perhaps inspired this event), bookseller and socialist Richard B Moore who is revealed to detest the term “negro” and pioneeringly preferred “African American”, writer and painter Richard Bruce Nugent, poet Arna Bontemps, painter Aaron Douglas and musician Eubie Blake who regales Greaves with memories of his hit 1921 musical Shuffle Along with its cheeky lyrics: “If you’ve never been vamped by a brown skin, you’ve never been vamped at all …” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/09/once-upon-a-time-in-harlem-review-a-stellar-generation-of-black-artists-remember-their-renaissance",
+      "image": "https://i.guim.co.uk/img/media/b29537dfc30f05f2d6322c3e7cff006e7a25a10a/480_0_2570_2056/master/2570.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=de3ea381e21f16c84d3fd81357d07279",
+      "publishedAt": "2026-12-09T13:00:39.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-y1ibGFjay1jaW5lbWE",
+      "title": "‘The boys’ club does exist. Women have to fight and I have no qualms about that’: Mo Abudu on championing Black cinema",
+      "description": "The Secret Lives of Baba Segi’s Wives will premiere at EbonyLife Place, the Nigerian media mogul’s latest project, part of her mission to do for the movies what Afrobeats has for music It’s a busy afternoon in Lagos, says Mo Abudu, over the phone, mid makeup appointment. The Nigerian media mogul is preparing to shoot promotional content for new comedy-drama The Secret Lives of Baba Segi’s Wives, a film based on the acclaimed 2010 book by Nigerian author Lola Shoneyin. Following its release in Africa’s most populated country, the film will premiere in the UK on 11 December. Distribution will be in Odeon cinemas across the country, but in a first for a major African film, it will also be shown at the newly established EbonyLife Place in London. Founded by Abudu, the cinema serves as a dedicated space to showcase Black and African films, and is the first of her chain of cinemas to open outside Africa. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/09/the-boys-club-does-exist-women-have-to-fight-and-i-have-no-qualms-about-that-mo-abudu-on-championing-black-cinema",
+      "image": "https://i.guim.co.uk/img/media/76c1ef9ba14f249cc201aae3e6147bdda192d533/0_513_5504_4403/master/5504.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=51e8e84404c849fa5b7b09b8817bc723",
+      "publishedAt": "2026-12-09T12:52:05.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "guardian-bG9uZy1zdHJ1Z2dsZQ",
       "title": "Tutu review – absorbing and revealing portrait of anti-apartheid hero’s long struggle",
@@ -38,30 +218,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-1maWxtcy1vZi0yMDI2",
-      "title": "The 50 best UK films of 2026",
-      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-      "image": "https://i.guim.co.uk/img/media/2354fd5c349440d18b43571a70924452a084a346/0_255_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bfa03acfbf3c19a43481182ec0c88c06",
-      "publishedAt": "2026-12-09T06:02:31.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-eS1jaW5lbWF4eGluZw",
-      "title": "Forget Barbenheimer! Brace yourself for Dunesday – and the $1,000 ticket",
-      "description": "As Avengers: Doomsday and Dune: Part Three go head to head at the box office, we look at how movies became super-event experiences. Are we now in the age of cinemaxxing? It was Robert Downey Jr who named it. Avengers: Doomsday and Dune: Part Three both open next week and “we’ve decided to coin it”, Downey told an audience in January. “We’re thinking Dunesday.” The internet, still nostalgic for Barbenheimer , did the rest. Warner Bros held the date first and reportedly refused to move. Fans demanded that Marvel shift Doomsday instead. “Should Dunesday be cancelled?” asked Euronews , predicting that it would be “either a two-punch sci-fi knockout or straight submission after round one”. Like many a Hollywood apocalypse, this one is a CG confection. In fact, there is no contest. “They’re not going to cannibalise each other,” says David Gross of Franchise Entertainment Research, “even though they’re both big, spectacular, basically action movies.” The box office, he says, “really expands and contracts to accommodate movies. Are they going to nibble at each other? I just don’t think so. I think superfans will go see both of them in three days. If Walt Disney Studios or Warner Brothers thought they were jeopardising a single dollar, they would move one of them.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing",
-      "image": "https://i.guim.co.uk/img/media/d5d4adbd2752416040b3751ea86374afdcc088eb/1031_0_2171_1738/master/2171.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aac214a8047cac6accfe1ba2a00a708a",
-      "publishedAt": "2026-12-09T05:00:03.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "indiewire-cy0xMjM1MjM0MjE3Lw",
@@ -100,138 +256,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-lzLTEyMzUyMzQzNDkv",
-      "title": "The Black List Announces Hollywood’s Favorite Unproduced Screenplays of 2026 — Read the Full List",
-      "description": "This year's Black List was unveiled live Tuesday morning by a star-studded lineup of actors and filmmakers.",
-      "url": "https://www.indiewire.com/news/general-news/the-black-list-2026-screenplays-1235234349/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2021/12/The-Black-List.jpeg?w=650",
-      "publishedAt": "2026-12-08T20:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-JzLTEyMzUyMzQxNjkv",
-      "title": "Lukas Dhont on Making Love from War in ‘Coward,’ Gay Sex Scenes, and Life on the Oscars Circuit",
-      "description": "The Belgian Oscar nominee, back in the mix this year with his Cannes-winning World War I romance, talks \"La Bola Negra,\" growing up gay in Catholic school, and taking on his first-ever love story.",
-      "url": "https://www.indiewire.com/awards/consider-this/lukas-dhont-coward-gay-sex-scenes-oscars-1235234169/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/indiewire-split-image-1.jpg?w=650",
-      "publishedAt": "2026-12-08T18:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-W0tMTIzNTIzNDEwMy8",
-      "title": "Scott Caan Has Looked Forward to Making a Movie Like ‘Cliff Booth’ His Whole Life — but Clarifies Fincher’s AI Claim",
-      "description": "In David Fincher's \"Once Upon a Time in Hollywood\" spin-off, the actor plays another actor. He tells IndieWire about going \"nuts\" to get the details right, meta nods to his dad, and why \"there was nothing that I saw that we didn't film.\"",
-      "url": "https://www.indiewire.com/features/interviews/scott-caan-making-cliff-booth-fincher-ai-claim-1235234103/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0358835.jpg?w=650",
-      "publishedAt": "2026-12-08T18:05:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XMtMTIzNTIzNDI3OS8",
-      "title": "PGA Awards Reveal Documentary Nominees: ‘You Can See Everything,’ ‘Everest,’ ‘Musk,’ and More",
-      "description": "\"The AI Doc,\" \"American Doctor,\" \"Closure,\" and \"Nuisance Bear\" are also among the first wave of 2027 Producers Guild nominees.",
-      "url": "https://www.indiewire.com/awards/results/2027-pga-awards-documentary-motion-picture-nominees-1235234279/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/you-can-see.webp?w=650",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-9ubm9yLW9iaXR1YXJ5",
-      "title": "Kevin Connor obituary",
-      "description": "Director celebrated for his film adventures of the 1970s such as The Land That Time Forgot If you were in a cinema in the 1970s watching a ripping yarn filled with rubber monsters and papier-mache volcanoes, then chances are it was directed by Kevin Connor, who has died aged 89. Connor was responsible for a string of jolly romps, which he called “Saturday morning movies [with] no pretensions”. Some were adapted from the novels of Edgar Rice Burroughs and all but one was led by Doug McClure , star of the 60s TV western The Virginian and later one of the inspirations for the B-movie has-been Troy McClure in The Simpsons. The dinosaurs in The Land That Time Forgot (1974), co-written by the novelist Michael Moorcock, were operated by puppeteers. There was a step up to “suitmation” – performers wearing monster suits – for At the Earth’s Core (1976). Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/08/kevin-connor-obituary",
-      "image": "https://i.guim.co.uk/img/media/b92893926169983af8be5f6581a992b0f79859b9/40_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b5793c7d9d6cad7b84b6d96c6f76cf78",
-      "publishedAt": "2026-12-08T17:29:39.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-aC0xMjM1MjE0NjY2Lw",
-      "title": "‘Tender Loving Care’ Review: Kate O’Flynn Astonishes in Mike Leigh’s Simple but Profoundly Moving Final Film",
-      "description": "A drama about a week in the life of two social workers, Leigh's supposed swan song pierces with the directness of a closing statement.",
-      "url": "https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/08/img_54050.webp?w=650",
-      "publishedAt": "2026-12-08T16:29:43.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-mctMTIzNTIzMjMzNC8",
-      "title": "Billie Piper on What No One Tells You: You Have to Be Delusional When Making an Indie Film",
-      "description": "The “Elsinore” star says filmmakers must believe in their indie film “to the point of mental illness, because it's that delusion that's going to carry you through.”",
-      "url": "https://www.indiewire.com/features/interviews/indie-film-101-billie-piper-low-budget-filmmaking-1235232334/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/WNOTY_Billie-Piper_Thumbnail.png?w=650",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VuLTEyMzUyMzM4ODcv",
-      "title": "Why the Cinematography of ‘You Can See Everything’ Looks Like ‘A Strange, Surrealist Dream’",
-      "description": "Cinematographer David Bolen didn't See Everything until he saw the film.",
-      "url": "https://www.indiewire.com/features/craft/you-can-see-everything-cinematography-david-bolen-1235233887/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/MCDYOCA_EC125.jpg?w=650",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XctMTIzNTIzNDE2My8",
-      "title": "The ‘Obsession’ Sound Team Played with Negative Space to Avoid Horror Movie Clichés",
-      "description": "Sound supervisor David Kitchens and supervising sound editor and re-recording mixer Ben Zarai tell IndieWire how they crafted the film's most frightening — and funny — moments.",
-      "url": "https://www.indiewire.com/features/craft/obsession-sound-design-david-kitchens-ben-zarai-interview-1235234163/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDOBSE_UC013.jpg?w=650",
-      "publishedAt": "2026-12-08T14:15:13.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-HJpYnV0aW9uLWlyYW4",
-      "title": "An Eye for an Eye review – blood money and retribution in real-life chronicle of abuse and murder in Iran",
-      "description": "Tanaz Eshaghian and Farzad Jafari’s documentary about a domestic killing is an artfully dispassionate portrait of grim patriarchy and women’s rights Filmed entirely in Iran, but partly financed by US and Danish production companies, this documentary feels keenly relevant (given its focus on capital punishment), but also unmistakably grounded in the recent past (as it was made well before the military attack on Iran). Presumably, life in Tehran, where the story unfolds, will now be even harder for the struggling people we meet here: two families connected not just by blood ties, but by terrible crimes, guilt and a thirst for vengeance that can never be adequately slaked. At the centre of things is Tahereh, a middle-aged woman who we first meet after she is released from jail for killing her husband, Hossein, 14 years earlier . The circumstances of his murder remain murky, but Tahereh claimed to be solely responsible; this meant that her two young daughters and son Mohsen, then practically a toddler, would not be implicated. However, the authorities remain sceptical that she acted alone, given his body was found buried vertically and head-first in a hole underneath the floor of her house. Tahereh explained she was driven to murder after years of abuse at Hossein’s hands, and that he was a drug addict considering selling off one of his daughters to pay a debt to a dealer. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/08/an-eye-for-an-eye-review-twisty-turny-tale-personal-retribution-iran",
-      "image": "https://i.guim.co.uk/img/media/26c047ac63cde564ec942e9c0ffa3f98b48c247e/852_0_1804_1444/master/1804.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=5c995b4d3e3e4673368111dddb79b65b",
-      "publishedAt": "2026-12-08T13:00:38.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-1waWxncmltcy1wYXRo",
-      "title": "Santiago: The Camino Therapy review – teen tearaway finds redemption on celebrated pilgrims’ path",
-      "description": "Drama about a teacher and a boy with a troubled past on the Camino trail is compassionate, but lacks the complexity such a story requires Here is another film about the soothing, soul-healing powers of walking the ancient Camino pilgrimage across Europe to Santiago de Compostela in Galicia. It’s based on a real-life programme run by a non-profit in France that offers youth offenders the chance to hike as an alternative to incarceration. But you don’t need a note on the end credits to tell you that its story and the characters are fictional. Inspired by actual events, but tidier, with the happy ending never in any doubt. Alexandra Lamy co-stars as Frederique – Fred to her friends – a teacher in her 50s working in a tough school. She is currently suspended after slapping a pupil, an act that fills her with shame. Meanwhile Adam (Julien Le Berre) grew up in foster care, has a string of convictions, and is months away from turning 18. At his latest court appearance, the judge gives him an ultimatum: walk the 2,000-km route on the Camino or face a custodial sentence. A friend gets Fred a three-month contract as his chaperone. Of course, the point is that Adam and Fred are both troubled souls. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/08/santiago-the-camino-therapy-review-teen-tearaway-finds-redemption-on-celebrated-pilgrims-path",
-      "image": "https://i.guim.co.uk/img/media/47a1c4b242875114aa8ad382f3f33d925eba5822/1739_203_1810_1449/master/1810.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=df46874adfc49049b54b287ce2f59a68",
-      "publishedAt": "2026-12-08T10:00:56.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "How Selena Gomez fell in love with London while filming Only Murders",
       "description": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
@@ -241,18 +265,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-eS0xMjM1MjMzNDgzLw",
-      "title": "The Creators of ‘Wildwood’ Built a Gorgeous Epic One Frame at a Time",
-      "description": "Watch cinematographer Caleb Deschanel and production designer Nelson Lowry talk about bringing the magical world of Laika's stop-motion masterpiece to life.",
-      "url": "https://www.indiewire.com/features/craft/wildwood-production-design-cinematography-1235233483/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/06/empire_002_2000.0140.jpeg?w=650",
-      "publishedAt": "2026-12-08T00:32:09.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -278,18 +290,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Classics"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-      "description": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1164/live/29c41440-f269-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-07T15:58:57.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
     },
     {
       "id": "guardian-Zi1ub21pbmF0aW9ucw",
