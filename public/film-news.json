@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:43:49.021Z",
+  "generatedAt": "2026-12-10T12:39:06.367Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,66 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-l0aGluZy1yZWxlYXNl",
+      "title": "Awards, ethics and Billy biting back: what’s happened since the release of You Can See Everything?",
+      "description": "The record-breaking, conversation-starting Elizabeth Holmes documentary continues to draw attention with new controversies raging If there’s one thing You Can See Everything , Nathan Fielder and Lance Oppenheim’s colossal documentary on disgraced Theranos founder Elizabeth Holmes, has proven without a doubt since its surprise premiere three months ago, it’s this: you may never be able to see it all, but you can certainly keep talking about it. The shifty film has been the subject of near-constant headlines since it screened to rapturous reviews at the New York film festival in late September, followed by a theatrical run that stunned even the most seasoned of pundits; as of 10 December, it has cleared more than $125m at the global box office, a staggering sum for a three-hour documentary not about Taylor Swift. (Among its many madlib-esque box office achievements: it is now the second highest-grossing non-concert documentary ever in North America.) As a cultural phenomenon, You Can See Everything has become both ubiquitous – the subject of an SNL parody , a cottage culture of scene-by-scene breakdowns and countless conversations – and dizzying. Depending on who you listen to, the film is a brilliant secret history of the tech industry ; a vibes-check assault on objective truth ; a twisted romance ; a triumph of nonfiction film-making or an invalidation of it. (For what it’s worth, I still think it’s the film of the year .) It can be difficult to keep track of one’s feelings on the film’s very meta review of human interactions in hyper-closeup, which mutate with each new rewatch or piece of information. As the film tops many a year’s best list and gears up for a perhaps groundbreaking awards season – it could become the first documentary ever nominated for a best picture Oscar – it’s worth grounding the reality distortion zone with some observable facts on its evolving life in the public eye as a continued source of debate. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release",
+      "image": "https://i.guim.co.uk/img/media/9840b4d9a1af24ca0e7a66b1c9ad03fa098fdb77/72_0_1249_999/master/1249.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=725b46eb02f85c27b917b2ff59af7555",
+      "publishedAt": "2026-12-10T11:00:25.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-xhLTEyMzUyMzQ0ODEv",
+      "title": "Understanding Diversity on TV in the Streaming Age Has Never Been More Complex",
+      "description": "A new study from UCLA looks at both originals and library content to get the fullest picture of how people actually watch TV and what they're exposed to.",
+      "url": "https://www.indiewire.com/news/general-news/understanding-diversity-tv-streaming-age-more-complex-ucla-1235234481/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/02/TCDGRA2_EC153.jpg?w=650",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-b3JlLXRoZS1kZWJ1dA",
+      "title": "The show must go on screen: how films about the stage dominated this year",
+      "description": "From The Debut to Elsinore to La Bola Negra, film-makers have been finding comedy and drama in stories about the pull of the theater Spoilers ahead If the ever-rising prices of Broadway tickets – and the travel required for so many people to actually see them – are keeping some theatre fans from actually seeing live shows, maybe they can fill that void with movies that take to the stage. From the high school productions in Mouse and Don’t Say Good Luck to the community-theater drama of Jesse Eisenberg’s comedy The Debut , all the way to the greater historical perspectives of the awards-courting Elsinore and La Bola Negra , plus the theatre at the end of the world in Digger , this may be the first year in ages where movies about plays outnumber (or at least feel competitive with) that old Hollywood standby, movies about movies. The latter can feel like an off-putting self-celebration – by Hollywood, for Hollywood. This crop of theatre movies, though, focuses on undersung subjects. Notably, none of these films are adaptations themselves; the only one with a real Broadway connection is Don’t Say Good Luck, which scales down the hit musical Waitress to fit a high school stage. Digger eventually reveals itself to be about a Broadway-style megaproduction, in a near future where further climate disaster has emboldened a show about how we got here while access beyond the elites has presumably shrunk further. Though Digger is an outlier in this group, it’s also perfectly representative of how these movies bring theatre into a specifically cinematic context, at once larger (in reach and sometimes scope) and smaller (in film’s ability to get closer to the performers and their feelings). Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/10/movies-about-plays-elsinore-the-debut",
+      "image": "https://i.guim.co.uk/img/media/debcc86fa8a392dc14a49f143d94a48aca5e5a8a/311_0_1281_1026/master/1281.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=143a42ae0637d3a50a1ce8594d44d299",
+      "publishedAt": "2026-12-10T10:00:24.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XMtMTIzNTIzNDM1MS8",
+      "title": "‘The Murder of JonBenét Ramsey’ Review: Netflix’s Bleak True-Crime Retelling Is as Senseless as Reality",
+      "description": "Produced and then dropped by Paramount, the starry limited series traces the fumbled, frustrating investigation into the infamous unsolved murder of a 6-year-old girl.",
+      "url": "https://www.indiewire.com/criticism/shows/murder-of-jonbenet-ramsey-review-netflix-series-1235234351/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Murder-of-JonBenet-Ramsey-Netflix-series-Melissa-McCarthy-Clive-Owen-e1796844282226.jpg?w=650",
+      "publishedAt": "2026-12-10T08:02:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-cteW9yay1wYWludGVy",
+      "title": "Jean-Michel Basquiat review – dazzling life of New York painter homes in on cult of celebrity",
+      "description": "This new documentary of the famed young artist uses access to his family and their home movie archives to demystify him, but doesn’t dig deep enough into his work The dazzling and heartbreakingly short life of New York artist Jean-Michel Basquiat is retold by film-makers Viridiana Lieberman and Quinn Whitney Wilson; unlike other earlier movies on this subject, like Sara Driver’s Boom for Real , which became a rather inexact celebration of Basquiat as a primal life force, this documentary has access to the family and to home movie archives, to the stories of how he suffered a near-fatal car accident as a child, and how he was subject to casual racism throughout his life, even after becoming famous. We also hear the personal testimony of Basquiat’s two sisters Lisane Basquiat and Jeanine Heriveaux – this film’s executive producers – who are heard in narrative voiceover for the most part and then later seen on camera, talking openly and emotionally about his death at 27 of a drug overdose. There is a good deal of interest here, and some demystification. Basquiat lived in Brooklyn and ran away from home a lot, adding to his mystique as New York’s legendary “homeless” street artist. But that home, to which he could and did return, was comfortable and prosperous – in material terms, anyway. It was also the centre of unhappiness: his businessman father Gérard separated from his beautiful, gentle, mentally troubled mother Matilde, who despite being awarded custody of children by the court, told Jean-Michel and his sisters they would be better off staying with their father. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/10/jean-michel-basquiat-review-personal-testimony-and-emotional-accounts-of-the-new-york-painter",
+      "image": "https://i.guim.co.uk/img/media/253b1d1612c9a3a0fbdd88c42898c6e64a7bbf74/282_0_3819_3056/master/3819.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=a2cba261ee5337da48897af54d97bb12",
+      "publishedAt": "2026-12-10T07:00:20.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
     {
       "id": "guardian-1maWxtcy1vZi0yMDI2",
       "title": "The 50 best UK films of 2026",
@@ -160,30 +220,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-BzLTEyMzUyMzQyMDQv",
-      "title": "What AI Debate? ‘Cliff Booth’ Brings the 1970s Back to Life with Old-School, Analog Sound Design",
-      "description": "David Fincher's longtime sound designer Ren Klyce talks about his handmade approach to the sonic landscape of \"The Further Mis-Adventures of Cliff Booth.\"",
-      "url": "https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/final-trailer-the-further-misadventures-of-cliff-booth.jpg?w=650",
-      "publishedAt": "2026-12-09T18:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-dC0xMjM1MjM0MjI2Lw",
-      "title": "Leonardo DiCaprio’s Appian Way Signs First-Look Deal with David Ellison’s Paramount",
-      "description": "The Oscar-winning actor has returned to the studio that previously housed his company.",
-      "url": "https://www.indiewire.com/news/breaking-news/leonardo-dicaprio-appian-signs-first-look-deal-david-ellison-paramount-1235234226/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2024/04/GettyImages-1829952447.jpg?w=650",
-      "publishedAt": "2026-12-09T17:34:07.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-2UtMjAyNy1saW5ldXA",
       "title": "Keira Knightley, Connor Storrie and Amanda Seyfried lead 2027 Sundance lineup",
       "description": "Festival moves to Boulder, Colorado, featuring 107 films including actors such as Melissa McCarthy and Daniel Radcliffe World premieres of films including Keira Knightley, Connor Storrie and Amanda Seyfried will head up next year’s Sundance film festival . The long-running celebration of independent cinema will be moving to Boulder, Colorado , for the first edition outside Utah. A total of 107 films will premiere representing 42 countries. Continue reading...",
@@ -206,18 +242,6 @@
       "source": "BBC Culture",
       "sourceColour": "red",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-bG9yZW5jZS1ub2JsZQ",
-      "title": "Yesterday Island review – Groundhog Day on ‘the arse end of Australia’",
-      "description": "This playful indie Australian film is derivative but thoroughly enjoyable – a time-loop comedy with murder and body-swapping Get our weekend culture and lifestyle email There have been all sorts of variations on the time-loop movie – from one about learning to fight aliens to another involving a magical bottle of tequila that turns back time. The small-scale but clever and memorable Australian indie Yesterday Island finds a point of difference by borrowing a trick from the horror movie playbook: what if living the same day again and again were a curse that could be passed on to somebody else, perhaps somebody you really don’t like? Characters who choose to do this – including the protagonist, Amos (Ivan Aristeguieta) – must lure their targets to the edge of existence: a tiny island located, in the words of one character, at “the arse end of Australia”. They seem to manage this with unusual ease, given how remote the place is, though we can forgive a slight stretch of plausibility given how crucial the setting is to this film. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/10/yesterday-island-film-review-sam-voutasg-florence-noble",
-      "image": "https://i.guim.co.uk/img/media/d2020f3d8f15fdab7db9bb436740b3ede61ab5b7/369_0_3892_3115/master/3892.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=068936222aeaf8ca62a86d24005ef693",
-      "publishedAt": "2026-12-09T14:00:41.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -254,18 +278,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-bG9uZy1zdHJ1Z2dsZQ",
-      "title": "Tutu review – absorbing and revealing portrait of anti-apartheid hero’s long struggle",
-      "description": "Documentary film shows how the charismatic priest and campaigner took on the near-impossible task of reconciling a new South Africa The hugely eventful and consequential political career of the anti-apartheid campaigner and Nobel peace prize winner Archbishop Desmond Tutu is the subject of this documentary study from director Sam Pollard, beginning with his early years as a young Anglican priest in London in the 60s and 70s. (How very humbling for those of us in Britain, who think of that time and place as grimly racist, to hear how wide-eyed young Tutu thought it a virtual utopia of non-discrimination, compared with his homeland.) From here, we are taken through to his complex, almost sacrificial destiny as the man entrusted by President Nelson Mandela with the near-impossible task of chairing the Truth and Reconciliation Commission, and therefore implicitly absorbing any blame for the inevitable leniency towards the white leaders . The film features intimate and, until now, unseen footage of Tutu shot over many years by South African film-makers Benny Gool and Roger Friedman, who were permitted a Boswellian access to him. Tutu was a charismatic, bubblingly exuberant public speaker: politically committed, and yet also possessing a kind of holy innocence in his faith which did so much to protect him. Pollard’s documentary sets him in context and shows how he spoke with instinctive political shrewdness to black and white constituencies both at home and abroad; Tutu was the emollient “good cop” who, unlike the African National Congress, explicitly repudiated violence . Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/09/tutu-review-absorbing-and-revealing-portrait-of-anti-apartheid-heros-long-struggle",
-      "image": "https://i.guim.co.uk/img/media/c70a85a734670fed19ef0ec60112486c64442023/219_0_2773_2219/master/2773.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=b99ba0681035ffc5e5ce943ffdbb35fa",
-      "publishedAt": "2026-12-09T10:00:06.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -398,18 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-aG9yZ2FuLWdhdGlzcw",
-      "title": "‘Titters about my height? I turn them into compliments’: Martin Freeman on his best roles – and starring in Only Murders in London",
-      "description": "Ahead of the British Only Murders in the Building, the actor is grilled by fans and friends – including Sharon Horgan and Mark Gatiss – about future parts, addictive shows and his ‘very limited height’ When Martin Freeman’s wife Rachel heard the new season of Only Murders in the Building would be set in London, she advised her husband to throw his hat in the ring. “To tell my team, ‘If there’s anything they want me to do, I’ll do it’,” he says. “So I did,” says Freeman. The pair were big fans of the Disney+ series, which stars Steve Martin, Martin Short and Selena Gomez as a trio of true-crime podcasters and is notorious for the calibre of its cameos: this season features Jennifer Saunders, Olivia Colman, Jim Broadbent and Jamie Demetriou. Yet it’s Freeman’s turn as actor Hugh Gregory – who plays the brutish British version of Brazzos, the TV detective made famous by Martin’s character Charles – who brings the biggest laughs. Continue reading...",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/02/martin-freeman-best-roles-only-murders-in-london-building-horgan-gatiss",
-      "image": "https://i.guim.co.uk/img/media/c77d2191a4eb3f3160d2d6f016e940850547c48e/383_119_2269_1815/master/2269.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=640d80e793460d7cbcff9297ed7cad47",
-      "publishedAt": "2026-12-02T05:00:21.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-ZS1tb3ZpZS1icmFuZA",
