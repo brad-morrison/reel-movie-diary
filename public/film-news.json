@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:32:08.809Z",
+  "generatedAt": "2026-12-10T00:52:14.620Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 4
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,126 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-mUtMTIzNTIzNDkzMy8",
+      "title": "Damon Albarn Had ‘Given Up’ on Being a Film Composer Until Luca Guadagnino Offered Him ‘Artificial’",
+      "description": "The Blur and Gorillaz frontman, now a Golden Globe nominee, tells IndieWire that a past experience scoring a film “made me actually physically ill,” but after “Artificial,” “I love it.”",
+      "url": "https://www.indiewire.com/awards/consider-this/damon-albarn-interview-artificial-score-1235234933/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Damon-Albarn-NYFF-2-Photo-Credit-Michael-Loccisano.jpg?w=650",
+      "publishedAt": "2026-12-09T23:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzNDg2MS8",
+      "title": "‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia",
+      "description": "Cory Santilli's dark comedy, which hails from \"You Can See Everything\" producer Tatiana Bears, never lets its outlandish premise outshine the human awkwardness at its core.",
+      "url": "https://www.indiewire.com/criticism/movies/in-the-mouth-movie-review-1235234861/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-09-at-11.55.41-AM.png?w=650",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-mlzLXZpbGxlbmV1dmU",
+      "title": "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion",
+      "description": "Timothée Chalamet, Zendaya and a creepy Robert Pattinson face colossal battles and karmic justice in a mythic final part of Villeneuve’s Frank Herbert adaptation The third and final part of Denis Villeneuve’s monumental Dune series ascends like a shimmering, shuddering hallucination from the desert, that undulating wilderness through which this film’s hero will roam in tragic solitude, as if on Lear’s blasted heath. Cinematographer Linus Sandgren takes over from Greig Fraser (who shot the first two movies), and production designer Patrice Vermette returns, having worked on all three. Their work is stunning, like the photorealist or photosurrealist book-cover designs of classic sci-fi. Dune: Part Three is, like the first two films, transcendentally vast when seen on an Imax screen; every detail is part of a meticulously imagined and inhabited alien world that could equally come from a distant future or mythic past. It is an epic of empire and the terrible soul-crushing accommodations that leaders make with their need and desire for power, a futurist sci-fi fable that somehow also comes from the world of Kipling or Rider Haggard. It is an amazing spectacle, though perhaps the narrative impulse, despite moving with more assurance after the bafflingly rushed ending to Part Two, has not entirely regained its storytelling momentum. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve",
+      "image": "https://i.guim.co.uk/img/media/38c6838f0cba2df0b81df3de79a34c68ad0d8a82/1002_79_1870_1497/master/1870.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=40652d044883ec7d5a314d38c7faec00",
+      "publishedAt": "2026-12-09T22:00:09.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-dy0xMjM1MjM0MjQ5Lw",
+      "title": "‘Dune: Part Three’ Review: Denis Villeneuve’s Epic Spice Opera Ends with a Fun but Frustrating Whimper",
+      "description": "Paul Atreides loses the plot in a heist movie that enjoyably streamlines its source material while also clarifying why the whole film trilogy fell short.",
+      "url": "https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/03/DUN3-T1-0050rv3.jpg?w=650",
+      "publishedAt": "2026-12-09T22:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-XctMTIzNTE3Mzk0MS8",
+      "title": "‘Bedford Park’ Review: Stephanie Ahn’s Cloudy New Jersey Romance Eulogizes an American Dream",
+      "description": "South Korean actors Moon Choi and Son Sukku fall for each other in this hazy feature debut.",
+      "url": "https://www.indiewire.com/criticism/movies/bedford-park-review-1235173941/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/01/Bedford-Park.jpg?w=650",
+      "publishedAt": "2026-12-09T21:47:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-XItMTIzNTIzNDcwOS8",
+      "title": "What No One Tells You: Winning an Oscar Doesn’t Make You a Better Filmmaker, but People Act Like It Does",
+      "description": "\"Tuner\" sound designer Johnnie Burn on the surprising ways winning the Oscar for “The Zone of Interest” did — and didn't — change his career.",
+      "url": "https://www.indiewire.com/features/interviews/how-does-winning-oscar-affect-filmmaker-career-1235234709/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/WNOTY_Johnnie-Burn_Thumbnail.png?w=650",
+      "publishedAt": "2026-12-09T20:39:48.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzNDczOS8",
+      "title": "‘La Bola Negra’ Mother-Son Stars Lola Dueñas and Carlos González on Almodóvar, Lorca, and the Oscars",
+      "description": "\"La Bola Negra\" stars Lola Dueñas and Carlos González reunite for an IndieWire conversation about the fraught mother-son relationship at the heart of the film's 2017 story.",
+      "url": "https://www.indiewire.com/awards/consider-this/la-bola-negra-lola-duenas-carlos-gonzalez-interview-1235234739/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/la-bola-negra.jpg?w=650",
+      "publishedAt": "2026-12-09T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-RzLTEyMzUyMzQ4MzUv",
+      "title": "Rebecca Miller to Receive the Hunter Award for Career Achievement at 2027 WGA Awards",
+      "description": "Exclusive: Filmmaker Rebecca Miller will receive the Ian McLellan Hunter Award for Career Achievement from the Writers Guild of America East at the Writers Guild Awards on Saturday, February 13, 2027.",
+      "url": "https://www.indiewire.com/awards/results/rebecca-miller-hunter-award-2027-wga-awards-1235234835/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MixCollage-09-Dec-2026-11-35-AM-8098.jpg?w=650",
+      "publishedAt": "2026-12-09T20:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-V3LTEyMzUyMzQ3NzYv",
+      "title": "‘The Spiral’ Review: Italy’s Most Stylish New Horror Director Circles the Drain in a Faustian Morality Play",
+      "description": "\"The Holy Boy\" auteur Paolo Strippoli returns with another film about living with pain, this one starring Jasmine Trinca as a vain housewife who makes a deal with the devil to keep up appearances.",
+      "url": "https://www.indiewire.com/criticism/movies/the-spiral-italian-horror-movie-review-1235234776/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/The_Spiral_Still_Hero-copy.jpg?w=650",
+      "publishedAt": "2026-12-09T20:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-FpLTEyMzUyMzQ3ODMv",
+      "title": "From Netflix to Skydance and Marvel: Why Three Hollywood Players Are Singing Different Tunes on AI",
+      "description": "David Ellison, Kevin Feige, and Ted Sarandos each weighed in this week on artificial intelligence with different opinions and agendas for their companies.",
+      "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=650",
+      "publishedAt": "2026-12-09T19:39:11.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "indiewire-BzLTEyMzUyMzQyMDQv",
       "title": "What AI Debate? ‘Cliff Booth’ Brings the 1970s Back to Life with Old-School, Analog Sound Design",
@@ -64,54 +184,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-dC0xMjM1MjM0NjQ5Lw",
-      "title": "‘Michael’ Dominates AAFCA Awards 2027 Winners List",
-      "description": "\"Michael\" earned six awards from the African American Film Critics Association, including Best Picture and Best Director, plus an honorary award its costume designer Marci Rodgers.",
-      "url": "https://www.indiewire.com/awards/results/michael-aafca-awards-2027-winners-list-1235234649/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDMICH_LG039.jpg?w=650",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VyLTEyMzUyMzQzOTIv",
-      "title": "Sundance 2027 Lineup Includes New Films from Lin-Manuel Miranda, Werner Herzog, India Donaldson, Emily Mortimer, and More",
-      "description": "As the festival moves to Boulder for its inaugural edition, its lineup is packed with big names, returning stars, and plenty of documentary options.",
-      "url": "https://www.indiewire.com/news/festivals/sundance-film-festival-2027-lineup-new-films-boulder-1235234392/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Octet_Still_1.jpg?w=650",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-50LTEyMzUyMzQyNDcv",
-      "title": "Jasmin Tenucci to Receive 2026 Lynn Shelton of a Certain Age Grant",
-      "description": "Exclusive: The filmmaker will receive a grant of $25,000 to support the making of her debut narrative feature film, \"Purple Cotton.\"",
-      "url": "https://www.indiewire.com/news/general-news/jasmin-tenucci-2026-lynn-shelton-of-a-certain-age-grant-1235234247/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/indiewire-split-image.jpg?w=650",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZlLTEyMzUyMzQ2Mzcv",
-      "title": "Melissa McCarthy to Receive Carol Burnett Award, Joins Sylvester Stallone as 2027 ‘Golden Eve’ Honoree",
-      "description": "McCarthy and Stallone are the 2027 recipients of the Golden Globes' Carol Burnett Award and DeMille Award, respectively. Their “Golden Eve” ceremony will air on CBS on Tuesday, January 5, 2027.",
-      "url": "https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MixCollage-08-Dec-2026-05-53-PM-503.jpg?w=650",
-      "publishedAt": "2026-12-09T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "guardian-1maWxtcy1vZi0yMDI2",
       "title": "The 50 best UK films of 2026",
       "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
@@ -136,18 +208,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-I0LTEyMzUyMzQ2NDMv",
-      "title": "‘Slayground’ Trailer: Cory Michael Smith Battles Haunted House Amnesia in Jeremy Saulnier’s Latest for A24",
-      "description": "The A24 film from the \"Green Room\" director opens on Friday, January 29.",
-      "url": "https://www.indiewire.com/news/trailers/slayground-trailer-jeremy-saulnier-a24-1235234643/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-9.05.14-AM.png?w=650",
-      "publishedAt": "2026-12-09T14:06:04.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
-    },
-    {
       "id": "guardian-bG9yZW5jZS1ub2JsZQ",
       "title": "Yesterday Island review – Groundhog Day on ‘the arse end of Australia’",
       "description": "This playful indie Australian film is derivative but thoroughly enjoyable – a time-loop comedy with murder and body-swapping Get our weekend culture and lifestyle email There have been all sorts of variations on the time-loop movie – from one about learning to fight aliens to another involving a magical bottle of tequila that turns back time. The small-scale but clever and memorable Australian indie Yesterday Island finds a point of difference by borrowing a trick from the horror movie playbook: what if living the same day again and again were a curse that could be passed on to somebody else, perhaps somebody you really don’t like? Characters who choose to do this – including the protagonist, Amos (Ivan Aristeguieta) – must lure their targets to the edge of existence: a tiny island located, in the words of one character, at “the arse end of Australia”. They seem to manage this with unusual ease, given how remote the place is, though we can forgive a slight stretch of plausibility given how crucial the setting is to this film. Continue reading...",
@@ -160,15 +220,15 @@
       "category": "Reviews"
     },
     {
-      "id": "indiewire-YS0xMjM1MjM0NDYzLw",
-      "title": "Meet the ‘Cliff Booth’ Verdusco Brothers, Whose Secret Audition with a ‘Pulp Fiction’ Scene Led to Hundreds of Takes with David Fincher",
-      "description": "The villains of Quentin Tarantino and David Fincher's \"Once Upon a Time in Hollywood\" sequel, actors Matt Groove and JB Tadena tell IndieWire how they worked together to create two of 2026's most memorable bad guys.",
-      "url": "https://www.indiewire.com/features/interviews/cliff-booth-verdusco-brothers-matt-groove-jb-tadena-1235234463/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/verdusco.jpg?w=650",
-      "publishedAt": "2026-12-09T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Waterloo Road actor 'overwhelmed' by ADHD effects when he died",
+      "description": "The 31-year-old, who featured in the BBC One drama Waterloo Road as a teenager, died last year.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eppdy9dgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ef9a/live/3d94c040-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
+      "publishedAt": "2026-12-09T13:48:47.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -206,54 +266,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-XRvYnktc3RlcGhlbnM",
-      "title": "Mārama review – tense Māori gothic horror is like an ultraviolent B-side to Jane Campion’s The Piano",
-      "description": "Victorian colonialism and Māori culture collide in a lysergic, handsomely made, wildly violent shocker There’s a lot to take in here: a lot of ideas about colonialism and cultural appropriation, a lot of Victorian bonnets and gowns, a lot of dream sequences and complicated backstory plot points. It doesn’t entirely come together, yet there’s an intense flavour to this macabre horror from first-time feature director Taratoa Stappard. Mārama is an 89-minute cheese dream which draws on tropes from Charlotte Brontë and Daphne du Maurier and puts them to work in addressing Britain’s imperial guilt and shame; it sometimes feels like an ultraviolent B-side to Jane Campion’s The Piano. In remote Victorian Yorkshire, a young Māori woman called Mary, or Mārama (Ariāna Osborne), arrives, having been summoned by a mysterious figure who has paid for her sea passage, and claimed to know secrets about her biological parentage, her having been adopted by an English businessman and French wife in New Zealand. This adoptive father is now dead but Mārama is instead welcomed by Nathaniel Cole, robustly played by Toby Stephens as the saturnine, troubled owner of a fantastically opulent, semi-ruined mansion in the middle of the moonlit moor. Nathaniel wants Mārama, now she’s here, to be the governess to his nine-year-old granddaughter and beamingly professes, as an old New Zealand hand who has long traded with the country, to be profoundly respectful of all things Māori. Nathaniel also has a strange, boorish business partner called Jack Fenton (Erroll Shand), a white Englishman who affects Māori face markings and leers at Mārama in such a way that suggests – insufferably – that he knows all about her. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/09/marama-film-review-horror-taratoa-stappard-ariana-osborne-toby-stephens",
-      "image": "https://i.guim.co.uk/img/media/765112531124d63bc14bbf3e11da1ec2951e0941/624_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=1b315a34d05913224f008c477518b9b0",
-      "publishedAt": "2026-12-09T07:00:01.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM0MjE3Lw",
-      "title": "Casting John Malkovich in ‘Wild Horse Nine’ Required a Lifetime’s Worth of Research — Watch",
-      "description": "At IndieWire's Craft Roundtables, casting director Sarah Finn broke down the process that led her to the film's leading man.",
-      "url": "https://www.indiewire.com/features/craft/wild-horse-nine-casting-director-craft-roundtables-1235234217/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7982.jpg?w=650",
-      "publishedAt": "2026-12-09T01:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-WwtMTIzNTIzNDYyNS8",
-      "title": "Matt Reeves Signs Multi-Year First-Look Film Deal with Warner Bros.",
-      "description": "The deal keeps Reeves at his \"The Batman\" studio for the foreseeable future.",
-      "url": "https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1393879904.jpg?w=650",
-      "publishedAt": "2026-12-09T00:19:36.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-duLTEyMzUyMzM0NzYv",
-      "title": "How ‘Elsinore’ Built a National Theatre Stage for Andrew Scott to Play Hamlet",
-      "description": "Production designer Helen Scott tells IndieWire about constructing a 3D puzzle to bring the 1989 production of \"Hamlet\" to life in \"Elsinore.\"",
-      "url": "https://www.indiewire.com/features/craft/elsinore-national-theatre-production-design-1235233476/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDELSI_UC011.jpg?w=650",
-      "publishedAt": "2026-12-08T22:08:38.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
