@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:37:25.246Z",
+  "generatedAt": "2026-12-11T18:33:20.683Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,11 +16,95 @@
   },
   "articles": [
     {
+      "id": "indiewire-JlLTEyMzUyMTMxNzkv",
+      "title": "Fall Festival Movies Sold: Derek Jarman Doc ‘Queer Edward II’ Lands at Janus",
+      "description": "Theo Rollason's documentary premiered out of competition in Venice.",
+      "url": "https://www.indiewire.com/news/festivals/fall-festival-movies-sold-so-far-babies-ink-elsinore-1235213179/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/Queer-Edward-II.webp?w=650",
+      "publishedAt": "2026-12-11T16:05:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-V6LTEyMzUyMTUzNzcv",
+      "title": "‘Bunker’ Review: A Tech Billionaire Asks Javier Bardem to Build a Doomsday Ark in Florian Zeller’s Heavy-Handed Social Thriller",
+      "description": "Bardem co-stars with real-life wife Penélope Cruz in a movie that fails to make worthwhile use of their individual talents or shared personal history.",
+      "url": "https://www.indiewire.com/criticism/movies/bunker-review-javier-bardem-penelope-cruz-1235215377/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/javier-bardem-bunker.jpg?w=650",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-nQtMTIzNTIzNTcwNi8",
+      "title": "Majority of Americans Have Negative Views About AI in Arts and Entertainment",
+      "description": "A new survey by the Pew Research Center shows that younger people are the most concerned about what AI means for the film and television business and the world.",
+      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=650",
+      "publishedAt": "2026-12-11T15:43:11.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-2gtMTIzNTIxMzU0OS8",
+      "title": "‘Ink’ Review: Danny Boyle’s Rupert Murdoch Pressure Cooker Is a Journalism Thriller Tabloid-Ready for Our Political Apocalypse",
+      "description": "Jack O'Connell plays Larry Lamb opposite Guy Pearce's Murdoch in a stirringly acted but stylistically overcooked rumination on our clickbait-addled world.",
+      "url": "https://www.indiewire.com/criticism/movies/ink-movie-review-danny-boyle-rupert-murdoch-1235213549/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/Ink-Stills-Press-Photos-First-Look-1920x1280-FINAL-LowRes-png.png?w=650",
+      "publishedAt": "2026-12-11T15:25:08.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-bi0xMjM1MjM1MjMwLw",
+      "title": "NBC100: The Live Celebration — The Best, Worst, and Weirdest Moments",
+      "description": "Tina Fey and Amy Poehler, David Letterman and Conan O'Brien, Jerry Seinfeld and Larry David — in a sweet and simple night of synergy, these iconic pairings ranked among the best (and weirdest) of NBC's 100th anniversary celebration.",
+      "url": "https://www.indiewire.com/criticism/shows/nbc-100-special-best-worst-live-celebration-1235235230/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/NBC-100-Tina-Fey-Amy-Poehler-opening-monologue.jpg?w=650",
+      "publishedAt": "2026-12-11T13:54:24.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Classics"
+    },
+    {
+      "id": "guardian-nVzc28tYnJvdGhlcnM",
+      "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+      "description": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to come Imagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like. Actually, you don’t have to imagine too much, because this is essentially the position the studio finds itself in this week following a heartfelt appeal by the directors of the upcoming Avengers: Doomsday, Joe and Anthony Russo, for fans not to spoil the movie . Fair enough, you might think; it is never fun to discover your favourite movie character has been killed off before it starts. The problem here is that Marvel seems determined to throw us as many spoilers as possible. The Russos have a track record with this stuff: they didn’t want anyone to spoil the fact that Robert Downey Jr’s Iron Man got killed off in Avengers: Endgame. Quentin Tarantino issued an open letter asking audiences at Cannes to keep the plot of 2019’s Once Upon a Time … in Hollywood to themselves. In fact, the history of directors telling us not to ruin the film for everyone else goes back at least as far as Psycho in 1960, for which Alfred Hitchcock made it part of the publicity campaign itself. “Please don’t give away the ending,” he implored audiences. “It’s the only one we have.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+      "image": "https://i.guim.co.uk/img/media/9fb758d17d3b4121147a3104b0e4aaee99a0b137/951_0_1812_1450/master/1812.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=69df21ac168c815470462ae43dc0ca50",
+      "publishedAt": "2026-12-11T12:41:42.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-HJleS1nb2xpZ2h0bHk",
+      "title": "Two new rival films reflect enduring fascination with Audrey Hepburn",
+      "description": "Feature dramas – one in post-production and the other in development – tell ‘completely different stories’ about Hollywood star Two rival feature films about Audrey Hepburn are being made by some of the industry’s foremost film-makers more than 30 years after the screen idol’s death. Ashok Amritraj, the Indian-American former tennis player who became one of Hollywood’s biggest producers, is now in post-production on Dinner with Audrey, in which the star is portrayed by Thomasin McKenzie, the New Zealand actor whose performances have been described as subtle yet soulful. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/11/new-rival-audrey-hepburn-films-dinner-with-audrey-golightly",
+      "image": "https://i.guim.co.uk/img/media/b06c14510c50f8d1f5a629a0dbfc4bb887e59080/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6c1ec45aea7ee3a4b4ac233cc5ad33e7",
+      "publishedAt": "2026-12-11T12:41:39.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Clash over Beast Games filming new series in Rome's Colosseum",
       "description": "YouTuber MrBeast's latest game show will see participants compete in the ancient Roman amphitheatre.",
       "url": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8181/live/edeba260-f544-11f1-9603-853cf5de6bc0.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3ef9/live/49899b50-f580-11f1-9aeb-93c1e64a38f2.jpg",
       "publishedAt": "2026-12-11T11:14:21.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
@@ -124,42 +208,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-N0LTEyMzUyMzUxMzcv",
-      "title": "American Cinematheque Crafts Tribute to Honor ‘Digger,’ ‘The Odyssey,’ ‘Dune: Part Three’",
-      "description": "The American Cinematheque will honor \"Primetime\" for the best trailer of the year and \"The Further Mis-Adventures of Cliff Booth\" for being made in Los Angeles.",
-      "url": "https://www.indiewire.com/awards/results/american-cinematheques-tribute-to-crafts-2027-full-list-1235235137/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/IMG_3018.jpeg?w=650",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
-    },
-    {
-      "id": "indiewire-ci0xMjM1MjM1MTA3Lw",
-      "title": "Read the Screenplay for ‘Mouse,’ This Year’s Most Tender and Heartbreaking Awards Contender",
-      "description": "Exclusive: Kelly O'Sullivan's delicate script (which she co-directed alongside partner Alex Thompson) builds the framework for one of this season's most edifying contenders.",
-      "url": "https://www.indiewire.com/features/general/read-mouse-screenplay-kelly-osullivan-awards-contender-1235235107/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/02/202603480_1_ORG.jpg?w=650",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XItMTIzNTE3OTE5Mi8",
-      "title": "‘Rose’ Review: A Gender-Bending Sandra Hüller Astounds in a 17th-Century Historical Fiction Knockout of Devastating Power",
-      "description": "Is Markus Schleinzer's rigorously controlled tale of a German woman who disguises herself as a male soldier the year's first full-out masterpiece? Maybe, baby.",
-      "url": "https://www.indiewire.com/criticism/movies/rose-review-sandra-huller-markus-schleinzer-1235179192/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/02/202614656_1_ORG.jpg?w=650",
-      "publishedAt": "2026-12-10T16:15:57.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
       "id": "guardian-XNsZXktb2JpdHVhcnk",
       "title": "Mark Tildesley obituary",
       "description": "Award-winning production designer for a string of hit films and the opening ceremony of the 2012 London Olympics One summer evening 14 years ago, Mark Tildesley made millions of people all over the world lean closer to their screens murmuring, “No. It can’t be! It is!” For it was Mark who came up with the idea of having the fictional James Bond take the actual Queen Elizabeth II on a helicopter ride before helping her parachute into the London Olympic stadium. Mark came into the office of Danny Boyle, artistic director of the 2012 opening ceremony , with the idea already storyboarded, chuckling, “Probably not feasible.” Mark, who has died aged 63, was known as a production designer, but it is better to think of him as a film-maker, a storyteller who could make walls and objects speak. For the 2002 movie 24 Hour Party People , for instance, he built a replica of the legendary but demolished Manchester nightclub the Haçienda. When I visited the set with Tony Wilson – the club’s founder – Tony burst into tears, Mark’s work was so lovingly accurate. Continue reading...",
@@ -170,30 +218,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "indiewire-ngtMTIzNTIzNDY1Mi8",
-      "title": "The ‘Disclosure Day’ Crafts Team Breaks Down Steven Spielberg’s Ending, from Alien Found Footage to a Newsroom Close Encounter",
-      "description": "Cinematographer Janusz Kaminski, visual effects supervisor Matt Butler, sound editor Andy Nelson, editor Sarah Broshar, and supervising sound editor, sound designer, and re-recording mixer Gary Rydstrom talk about crafting the revelatory final sequence of Spielberg's latest foray into the world of alien visitors.",
-      "url": "https://www.indiewire.com/features/craft/disclosure-day-team-breaks-down-ending-scene-vfx-1235234652/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDIDA_UV023.jpg?w=650",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-dy0xMjM1MjM0NDAzLw",
-      "title": "‘Gods Don’t Give Gifts’ Review: The First Fully AI-Generated Movie Released in U.S. Theaters Is as Hideous and Miserable as You Might Expect",
-      "description": "The internet content studio Gossip Goblin goes feature-length with a vomitous sci-fi anthology that's braindead enough to believe owning up to ugliness counts as profundity.",
-      "url": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GodsDontGiveGiftsReview.jpg.jpg?w=650",
-      "publishedAt": "2026-12-10T15:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
     },
     {
       "id": "guardian-m1hbmNlcy1yYW5rZWQ",
@@ -238,30 +262,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release",
       "image": "https://i.guim.co.uk/img/media/9840b4d9a1af24ca0e7a66b1c9ad03fa098fdb77/72_0_1249_999/master/1249.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=725b46eb02f85c27b917b2ff59af7555",
       "publishedAt": "2026-12-10T11:00:25.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-b3JlLXRoZS1kZWJ1dA",
-      "title": "The show must go on screen: how films about the stage dominated this year",
-      "description": "From The Debut to Elsinore to La Bola Negra, film-makers have been finding comedy and drama in stories about the pull of the theater Spoilers ahead If the ever-rising prices of Broadway tickets – and the travel required for so many people to actually see them – are keeping some theatre fans from actually seeing live shows, maybe they can fill that void with movies that take to the stage. From the high school productions in Mouse and Don’t Say Good Luck to the community-theater drama of Jesse Eisenberg’s comedy The Debut , all the way to the greater historical perspectives of the awards-courting Elsinore and La Bola Negra , plus the theatre at the end of the world in Digger , this may be the first year in ages where movies about plays outnumber (or at least feel competitive with) that old Hollywood standby, movies about movies. The latter can feel like an off-putting self-celebration – by Hollywood, for Hollywood. This crop of theatre movies, though, focuses on undersung subjects. Notably, none of these films are adaptations themselves; the only one with a real Broadway connection is Don’t Say Good Luck, which scales down the hit musical Waitress to fit a high school stage. Digger eventually reveals itself to be about a Broadway-style megaproduction, in a near future where further climate disaster has emboldened a show about how we got here while access beyond the elites has presumably shrunk further. Though Digger is an outlier in this group, it’s also perfectly representative of how these movies bring theatre into a specifically cinematic context, at once larger (in reach and sometimes scope) and smaller (in film’s ability to get closer to the performers and their feelings). Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/10/movies-about-plays-elsinore-the-debut",
-      "image": "https://i.guim.co.uk/img/media/debcc86fa8a392dc14a49f143d94a48aca5e5a8a/311_0_1281_1026/master/1281.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=143a42ae0637d3a50a1ce8594d44d299",
-      "publishedAt": "2026-12-10T10:00:24.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-cteW9yay1wYWludGVy",
-      "title": "Jean-Michel Basquiat review – dazzling life of New York painter homes in on cult of celebrity",
-      "description": "This new documentary of the famed young artist uses access to his family and their home movie archives to demystify him, but doesn’t dig deep enough into his work The dazzling and heartbreakingly short life of New York artist Jean-Michel Basquiat is retold by film-makers Viridiana Lieberman and Quinn Whitney Wilson; unlike other earlier movies on this subject, like Sara Driver’s Boom for Real , which became a rather inexact celebration of Basquiat as a primal life force, this documentary has access to the family and to home movie archives, to the stories of how he suffered a near-fatal car accident as a child, and how he was subject to casual racism throughout his life, even after becoming famous. We also hear the personal testimony of Basquiat’s two sisters Lisane Basquiat and Jeanine Heriveaux – this film’s executive producers – who are heard in narrative voiceover for the most part and then later seen on camera, talking openly and emotionally about his death at 27 of a drug overdose. There is a good deal of interest here, and some demystification. Basquiat lived in Brooklyn and ran away from home a lot, adding to his mystique as New York’s legendary “homeless” street artist. But that home, to which he could and did return, was comfortable and prosperous – in material terms, anyway. It was also the centre of unhappiness: his businessman father Gérard separated from his beautiful, gentle, mentally troubled mother Matilde, who despite being awarded custody of children by the court, told Jean-Michel and his sisters they would be better off staying with their father. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/10/jean-michel-basquiat-review-personal-testimony-and-emotional-accounts-of-the-new-york-painter",
-      "image": "https://i.guim.co.uk/img/media/253b1d1612c9a3a0fbdd88c42898c6e64a7bbf74/282_0_3819_3056/master/3819.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=a2cba261ee5337da48897af54d97bb12",
-      "publishedAt": "2026-12-10T07:00:20.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
