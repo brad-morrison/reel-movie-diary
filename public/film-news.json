@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:51:02.952Z",
+  "generatedAt": "2026-12-11T06:44:01.651Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-1maWxtcy1vZi0yMDI2",
+      "title": "The 50 best UK films of 2026",
+      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+      "image": "https://i.guim.co.uk/img/media/034c0d6363d90299266ea4b2310897dbeb3093f8/0_553_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cf1994cbf58dfe73357f4f8db5a69b0e",
+      "publishedAt": "2026-12-11T06:01:30.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-lhLTEyMzUyMzU1NTYv",
       "title": "‘Dune: Part Three’ Oscar Hopes Decline Beyond the Crafts — What About Denis Villeneuve and Zendaya?",
@@ -184,6 +196,18 @@
       "category": "Movies"
     },
     {
+      "id": "guardian-C1yZXZlYWwtdmlkZW8",
+      "title": "'I didn't take that many!': Robert Pattinson reacts to job theft memes after Bond reveal – video",
+      "description": "The actor laughed off social media posts that joked he was being cast in every big Hollywood project and taking other actors' work, as he promoted Dune: Part Three at the London premiere. Pattinson told reporters he had yet to process being cast as the next James Bond, saying the decision was 'beyond [his] imagination'. He was announced in November as the latest actor to take the role of the British secret agent, succeeding Daniel Craig Continue reading...",
+      "url": "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video",
+      "image": "https://i.guim.co.uk/img/media/677dbb910c550b758bbd3adfcf08b9e61e00f5d2/188_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=35edb5e6142c01094b4d9c309c56ea98",
+      "publishedAt": "2026-12-10T14:22:00.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
       "id": "guardian-VuZS1wYXJ0LXRocmVl",
       "title": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
       "description": "Asked about the the role at the premiere for Dune: Part Three, the actor discussed the whirlwind of segueing from Batman to 007 – and only keeping it a secret for 20 minutes Robert Pattinson has spoken to the media for the first time about being cast as 007, saying: “It’s so beyond my imagination.” Pattinson was responding to reporters’ questions before the UK premiere of Dune: Part Three, in which he plays villainous shape-shifter Scytale. Pattinson told the BBC that “it doesn’t really feel real yet” as he is still working on the sequel to the hit superhero film The Batman, which is now in production in the UK. Continue reading...",
@@ -230,18 +254,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-1maWxtcy1vZi0yMDI2",
-      "title": "The 50 best UK films of 2026",
-      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-      "image": "https://i.guim.co.uk/img/media/64a20323dbd9c62ef9c643612b2bae8d2aeda625/0_344_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e403238146036f34bd8569d783c22a16",
-      "publishedAt": "2026-12-10T06:02:41.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-2UtMjAyNy1saW5ldXA",
@@ -346,18 +358,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
       "image": "https://i.guim.co.uk/img/media/424cf3e733c14361130fe0f33135919593fcafab/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8fdfdf21bea9185e54c94bdf3fda7b93",
       "publishedAt": "2026-12-07T14:31:24.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-GVwZW5kZW50LWZpbG0",
-      "title": "I See Buildings Fall Like Lightning named best British independent film",
-      "description": "Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best British independent film of the year, in a ceremony that snubbed the top contender Elsinore and its star, Andrew Scott. The winning film, which follows five friends from a working-class estate in Birmingham as they grapple with life in their late 20s, took home five awards at the British independent film awards (Bifas). Clio Barnard won best director for the first time, after last taking home a Bifa in 2010 for debut director. The film also won best editing, casting and music supervision. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
-      "image": "https://i.guim.co.uk/img/media/ec2b31c7696df50efa90c299a97ee95622eb06cd/643_57_2357_1886/master/2357.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5fd02f8a6b379857262a4c61eb5c794a",
-      "publishedAt": "2026-12-06T22:57:41.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
