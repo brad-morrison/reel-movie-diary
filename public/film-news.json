@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:44:01.651Z",
+  "generatedAt": "2026-12-11T12:37:25.246Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Clash over Beast Games filming new series in Rome's Colosseum",
+      "description": "YouTuber MrBeast's latest game show will see participants compete in the ancient Roman amphitheatre.",
+      "url": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8181/live/edeba260-f544-11f1-9603-853cf5de6bc0.jpg",
+      "publishedAt": "2026-12-11T11:14:21.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
     {
       "id": "guardian-1maWxtcy1vZi0yMDI2",
       "title": "The 50 best UK films of 2026",
@@ -265,30 +277,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "'Please keep the secrets of Avengers: Doomsday', directors tell fans",
-      "description": "The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinematic Universe.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c15d/live/2fb16110-f3da-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-09T14:13:06.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Waterloo Road actor 'overwhelmed' by ADHD effects when he died",
-      "description": "The 31-year-old, who featured in the BBC One drama Waterloo Road as a teenager, died last year.",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eppdy9dgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ef9a/live/3d94c040-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
-      "publishedAt": "2026-12-09T13:48:47.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
