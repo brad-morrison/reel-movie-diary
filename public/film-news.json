@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:40:47.083Z",
+  "generatedAt": "2026-12-12T18:33:22.153Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 4
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+      "description": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cab8/live/0c873150-f64c-11f1-998e-cbcd9eefb829.jpg",
+      "publishedAt": "2026-12-12T16:06:32.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-eS0xMjM1MjM2MDA0Lw",
+      "title": "‘My Body Had to Do Some Unthinkable Things’: Aaron Taylor-Johnson on the Hypothermia, Full-Frontal Nudity, and Starvation Required to Make ‘Werwulf’",
+      "description": "When even Robert Eggers warns you that his script might be too dark for you, it's a sign that you're getting into something serious.",
+      "url": "https://www.indiewire.com/features/interviews/aaron-taylor-johnson-interview-werwulf-nudity-1235236004/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC008.jpg?w=650",
+      "publishedAt": "2026-12-12T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "guardian-luZW1hLXJlbGVhc2Vz",
       "title": "Hit or miss? Guardian film critics on this week’s UK cinema releases",
@@ -206,18 +230,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "indiewire-lhLTEyMzUyMzU1NTYv",
-      "title": "‘Dune: Part Three’ Oscar Hopes Decline Beyond the Crafts — What About Denis Villeneuve and Zendaya?",
-      "description": "The third entry of Villeneuve's sci-fi trilogy earned mixed reviews, and its chances of scoring nominations outside the crafts categories are dropping fast.",
-      "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/Screen-Shot-2026-07-08-at-11.02.46-AM.png?w=650",
-      "publishedAt": "2026-12-10T21:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
     },
     {
       "id": "guardian-XNsZXktb2JpdHVhcnk",
