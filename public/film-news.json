@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:51:40.332Z",
+  "generatedAt": "2026-12-12T06:40:47.083Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-luZW1hLXJlbGVhc2Vz",
+      "title": "Hit or miss? Guardian film critics on this week’s UK cinema releases",
+      "description": "The great and the good of the Harlem Renaissance, the dazzling life of Basquiat, paradise lost in Italy and a rerelease of the best Christmas movie ever made *** Continue reading...",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/12/hit-or-miss-guardian-film-critics-on-this-weeks-uk-cinema-releases",
+      "image": "https://i.guim.co.uk/img/media/393bf27aff8d5ca56d5bee9405bc96c5c1b44661/0_108_1080_864/master/1080.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6026e3072889a35919d928c500250013",
+      "publishedAt": "2026-12-12T06:00:31.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
     {
       "id": "indiewire-VzLTEyMzUyMzU5Njcv",
       "title": "Is ‘Artificial’ More Nail-Biting Thriller Than Sam Altman Biopic? Los Angeles Premiere Leaves Audiences Unsettled",
@@ -254,18 +266,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-l0aGluZy1yZWxlYXNl",
-      "title": "Awards, ethics and Billy biting back: what’s happened since the release of You Can See Everything?",
-      "description": "The record-breaking, conversation-starting Elizabeth Holmes documentary continues to draw attention with new controversies raging If there’s one thing You Can See Everything , Nathan Fielder and Lance Oppenheim’s colossal documentary on disgraced Theranos founder Elizabeth Holmes, has proven without a doubt since its surprise premiere three months ago, it’s this: you may never be able to see it all, but you can certainly keep talking about it. The shifty film has been the subject of near-constant headlines since it screened to rapturous reviews at the New York film festival in late September, followed by a theatrical run that stunned even the most seasoned of pundits; as of 10 December, it has cleared more than $125m at the global box office, a staggering sum for a three-hour documentary not about Taylor Swift. (Among its many madlib-esque box office achievements: it is now the second highest-grossing non-concert documentary ever in North America.) As a cultural phenomenon, You Can See Everything has become both ubiquitous – the subject of an SNL parody , a cottage culture of scene-by-scene breakdowns and countless conversations – and dizzying. Depending on who you listen to, the film is a brilliant secret history of the tech industry ; a vibes-check assault on objective truth ; a twisted romance ; a triumph of nonfiction film-making or an invalidation of it. (For what it’s worth, I still think it’s the film of the year .) It can be difficult to keep track of one’s feelings on the film’s very meta review of human interactions in hyper-closeup, which mutate with each new rewatch or piece of information. As the film tops many a year’s best list and gears up for a perhaps groundbreaking awards season – it could become the first documentary ever nominated for a best picture Oscar – it’s worth grounding the reality distortion zone with some observable facts on its evolving life in the public eye as a continued source of debate. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release",
-      "image": "https://i.guim.co.uk/img/media/9840b4d9a1af24ca0e7a66b1c9ad03fa098fdb77/72_0_1249_999/master/1249.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=725b46eb02f85c27b917b2ff59af7555",
-      "publishedAt": "2026-12-10T11:00:25.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "guardian-2UtMjAyNy1saW5ldXA",
