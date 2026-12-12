@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:33:20.683Z",
+  "generatedAt": "2026-12-12T00:51:40.332Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,78 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-VzLTEyMzUyMzU5Njcv",
+      "title": "Is ‘Artificial’ More Nail-Biting Thriller Than Sam Altman Biopic? Los Angeles Premiere Leaves Audiences Unsettled",
+      "description": "Luca Guadagnino's portrait of the AI bubble's origins couldn't be more timely. Reactions at the LA premiere were surprising.",
+      "url": "https://www.indiewire.com/awards/consider-this/luca-guadagnino-artificial-premiere-oscar-chances-1235235967/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/EC1_0200_XzuFFOVe.jpg?w=650",
+      "publishedAt": "2026-12-11T21:49:04.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-GstMTIzNTIzNTYwMS8",
+      "title": "IndieWire’s Awards Experts Debate the Globes and the State of the Race — Watch",
+      "description": "\"Screen Talk\" hosts Anne Thompson and Ryan Lattanzio, along with Awards Editor Marcus Jones, break down the snubs, surprises, and also-rans of the Golden Globes nominations and what they mean for the months ahead.",
+      "url": "https://www.indiewire.com/features/podcast/golden-globes-nominations-screen-talk-1235235601/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/TheDebut_Still02R.jpg?w=650",
+      "publishedAt": "2026-12-11T20:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dy0xMjM1MjM1NjU4Lw",
+      "title": "Ludwig Göransson Put Up Walls Inside ‘The Odyssey’ Score So It Would Sound Like Something We’ve Never Heard Before",
+      "description": "The composer tells IndieWire about going on his own musical odyssey to find ancient, resonant sounds.",
+      "url": "https://www.indiewire.com/features/craft/ludwig-goransson-the-odyssey-score-interview-1235235658/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDODYS_UV032-1.jpg?w=650",
+      "publishedAt": "2026-12-11T20:35:33.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-mUtMTIzNTIzMjk3Ni8",
+      "title": "‘Behemoth’: Why Tony Gilroy First Shoots and Edits His Films on an iPhone",
+      "description": "\"I don’t want to make a movie that you can look at your phone,\" Gilroy said on IndieWire's Filmmaker Toolkit podcast, referring to potentially losing audiences by weaving backward and forward in time.",
+      "url": "https://www.indiewire.com/features/podcast/behemoth-tony-gilroy-first-shoots-iphone-1235232976/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/BHMTH_14378_v1.jpg?w=650",
+      "publishedAt": "2026-12-11T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cC0xMjM1MjM1ODIxLw",
+      "title": "Lily Tomlin and George Schlatter on the Legacy of ‘Laugh-In,’ ‘SNL,’ and Donald Trump",
+      "description": "\"Sock It to Me\" explores a sketch comedy show that revolutionized comedy.",
+      "url": "https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-2.32.51-PM.png?w=650",
+      "publishedAt": "2026-12-11T20:05:54.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzNTgzNi8",
+      "title": "Timothée Chalamet and Luca Guadagnino to Reunite for Pearl Harbor Drama ‘Five Decembers’ with Universal in Talks",
+      "description": "Scott Neustadter and Michael H. Weber wrote the spec script based on the novel of the same name by James Kestrel.",
+      "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1441367121.jpg?w=650",
+      "publishedAt": "2026-12-11T18:57:30.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-JlLTEyMzUyMTMxNzkv",
       "title": "Fall Festival Movies Sold: Derek Jarman Doc ‘Queer Edward II’ Lands at Janus",
@@ -134,78 +206,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Reviews"
-    },
-    {
-      "id": "indiewire-NoLTEyMzUyMzU0MzAv",
-      "title": "Where Does Fashion End and Costume Design Begin? Watch IndieWire’s Roundtable Explain",
-      "description": "Costume designers from \"Wildwood,\" \"I Play Rocky,\" \"I Love Boosters,\" \"The Devil Wears Prada 2,\" and \"Obsession\" joined IndieWire for a wide-ranging discussion about dressing our favorite characters.",
-      "url": "https://www.indiewire.com/features/craft/craft-roundtables-costume-panel-watch-1235235430/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A5753.jpg?w=650",
-      "publishedAt": "2026-12-10T21:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-doLTEyMzUyMzQzNDAv",
-      "title": "How Screenwriter Ed Solomon Found His Ideal Collaborator in Steven Soderbergh",
-      "description": "He tells IndieWire that the pair's heist flm \"The Christophers,\" starring Ian McKellen and Michaela Coel, was a match made in London.",
-      "url": "https://www.indiewire.com/awards/consider-this/ed-solomon-christophers-script-collaborating-soderbergh-1235234340/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/09/THE-CHRISTOPHERS_STILL-1.jpeg?w=650",
-      "publishedAt": "2026-12-10T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-mYtMTIzNTIzNTIyNi8",
-      "title": "The 90-Year-Old ‘Nashville’ Screenwriter on Why Robert Altman’s Classic ‘Pissed’ Audiences Off — and How ‘Digger’ Is Doing the Same Thing",
-      "description": "Exclusive: As \"Nashville\" hits Criterion in 4K, Joan Tewkesbury looks back with IndieWire on choreographing Altman's complex, overlapping dialogue for the 1975 musical satire — and why the maligned \"Digger\" is like \"what Altman used to do best.\"",
-      "url": "https://www.indiewire.com/features/interviews/nashville-screenwriter-altman-1975-movie-pissed-people-off-1235235226/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MMDNASH_EC003.jpg?w=650",
-      "publishedAt": "2026-12-10T19:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Classics"
-    },
-    {
-      "id": "indiewire-FsLTEyMzUyMzU0ODYv",
-      "title": "James Cameron Teams with David Ellison’s Skydance After Criticizing Netflix’s Planned Warner Bros. Acquisition",
-      "description": "The \"Avatar\" director will develop, write, and produce two original theatrical films under the deal.",
-      "url": "https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/06/2136248622.jpg?w=650",
-      "publishedAt": "2026-12-10T18:44:22.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-WUtMTIzNTIzNTI1NC8",
-      "title": "Laura Poitras and Rachel Lauren Mueller’s ICE Documentary Short ‘They’re Here’ Isn’t a Horror Movie, but It Was Made to Feel Like One",
-      "description": "Poitras and Mueller integrate dashcam, drone footage, and crowdsourced images to immerse audiences in ICE's paramilitary occupation of Minneapolis in January 2026. Headed for HBO and HBO Max this month, it's one of this season's most searing Best Live Action Documentary Short Oscar candidates.",
-      "url": "https://www.indiewire.com/awards/consider-this/laura-poitras-ice-short-theyre-here-horror-movie-1235235254/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Theyre-Here-CREDIT-Courtesy-of-Jack-Califano-low-res-1.png?w=650",
-      "publishedAt": "2026-12-10T18:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-mctMTIzNTIzNTA0NS8",
-      "title": "Alex Gibney Doesn’t Buy Elon Musk’s Claims He Was Never MAGA and Rejects the Message of ‘You Can See Everything’",
-      "description": "The \"Musk\" director talks about the Elizabeth Holmes doc and America's growing distrust of Silicon Valley.",
-      "url": "https://www.indiewire.com/features/interviews/alex-gibney-elon-musk-maga-you-can-see-everything-1235235045/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/Screen-Shot-2026-09-07-at-5.18.25-PM.png?w=650",
-      "publishedAt": "2026-12-10T17:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "guardian-XNsZXktb2JpdHVhcnk",
