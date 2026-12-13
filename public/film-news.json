@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:35:45.817Z",
+  "generatedAt": "2026-12-13T18:32:53.581Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 1
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+      "description": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg",
+      "publishedAt": "2026-12-13T17:44:26.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "TV actor Lee Majors dies aged 87",
+      "description": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+      "publishedAt": "2026-12-13T16:43:12.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM2MTMyLw",
+      "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Topples ‘Hunger Games’ with $14 Million Debut, Extending Angel Studios’ Hot Streak",
+      "description": "The company behind faith-based hits like \"Young Washington\" and \"Drummer Boy\" is having a comeback year.",
+      "url": "https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-8.47.59-AM.png?w=650",
+      "publishedAt": "2026-12-13T16:01:54.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dlLTEyMzUyMzYxNDMv",
+      "title": "Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average",
+      "description": "Jesse Eisenberg's salute to community theater opened stronger than \"Uncut Gems\" and just behind \"Marty Supreme.\" Can it keep up the momentum?",
+      "url": "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/THE-DEBUT_01-1-e1795810582815.jpg?w=650",
+      "publishedAt": "2026-12-13T15:45:59.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "guardian-RheS1zcGlkZXItbWFu",
       "title": "Massive screens and gen Z teens: how cinema came back from the brink",
@@ -182,30 +230,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-2gtMTIzNTIxMzU0OS8",
-      "title": "‘Ink’ Review: Danny Boyle’s Rupert Murdoch Pressure Cooker Is a Journalism Thriller Tabloid-Ready for Our Political Apocalypse",
-      "description": "Jack O'Connell plays Larry Lamb opposite Guy Pearce's Murdoch in a stirringly acted but stylistically overcooked rumination on our clickbait-addled world.",
-      "url": "https://www.indiewire.com/criticism/movies/ink-movie-review-danny-boyle-rupert-murdoch-1235213549/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/Ink-Stills-Press-Photos-First-Look-1920x1280-FINAL-LowRes-png.png?w=650",
-      "publishedAt": "2026-12-11T15:25:08.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-bi0xMjM1MjM1MjMwLw",
-      "title": "NBC100: The Live Celebration — The Best, Worst, and Weirdest Moments",
-      "description": "Tina Fey and Amy Poehler, David Letterman and Conan O'Brien, Jerry Seinfeld and Larry David — in a sweet and simple night of synergy, these iconic pairings ranked among the best (and weirdest) of NBC's 100th anniversary celebration.",
-      "url": "https://www.indiewire.com/criticism/shows/nbc-100-special-best-worst-live-celebration-1235235230/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/NBC-100-Tina-Fey-Amy-Poehler-opening-monologue.jpg?w=650",
-      "publishedAt": "2026-12-11T13:54:24.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Classics"
     },
     {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
