@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:56:04.570Z",
+  "generatedAt": "2026-12-13T12:35:45.817Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 1
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-RheS1zcGlkZXItbWFu",
+      "title": "Massive screens and gen Z teens: how cinema came back from the brink",
+      "description": "The Odyssey has packed out Imax cinemas, young audiences are on the rise, and the likes of Obsession and You Can See Everything have contributed to a return to pre-pandemic profits. But the movie industry is still wary – what’s going on? The projection room at the Science Museum’s Imax cinema in London is up a back staircase, behind a door that seals shut. There’s something disorienting about entering this room. It feels like a lab in a sci-fi movie. There are big white tables on which sit enormous black film reels. Where a length has been unspooled, you can make out individual frames – the first thing that properly anchors me in the world of cinema: Ariadne studying Cobb’s spinning top in Inception; Oppenheimer welcoming a group of reluctant scientists to Los Alamos. When I arrive, projectionist Tom Smith is prepping for an evening showing of a 40-minute documentary about the Arctic. This requires him to lift, heave and rearrange half the equipment in the room. Smith says projecting a movie in Imax 70mm – twice the width of a standard print and run sideways through the projector so each frame is roughly 10 times bigger – is “a kind of live performance”: listening for the right cues on the soundtrack, catching specks of dust before the audience notice. “It’s tense when we screen a big release for the first time,” he says. “Things can go wrong.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+      "image": "https://i.guim.co.uk/img/media/6e1fc18e3b18134d10d8c52df06146323a141dd7/184_531_3140_2512/master/3140.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c98161810fad472286f856667308ae5c",
+      "publishedAt": "2026-12-13T10:00:01.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-VtZW50YXJ5LXRyZWVz",
+      "title": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
+      "description": "How hugging a tree on a New York street after his brother died led the Oscar-nominated director to Judi Dench’s garden and a live cinema project There is an ancient pine in Japan growing horizontally, held up by dozens of props; a jacaranda that beautifies a Hollywood intersection with its purple blooms; a tree in Venice that holds a library; a Latvian oak that has lived in five different countries in a contested corner of Europe; and a tree in Dame Judi Dench’s garden called Peter Bowles. These extraordinary trees, and the special relationships humans have with them, will adorn the screens of the Barbican on 14 December in the world premiere live performance of a new documentary film. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
+      "image": "https://i.guim.co.uk/img/media/9dc9be991ce4b5a1bd67ecbfeba1eb8e8426b9a5/708_0_4046_3240/master/4046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c04509edac47f8deb68e35a13e396299",
+      "publishedAt": "2026-12-13T07:00:03.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
@@ -208,18 +232,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Clash over Beast Games filming new series in Rome's Colosseum",
-      "description": "YouTuber MrBeast's latest game show will see participants compete in the ancient Roman amphitheatre.",
-      "url": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3ef9/live/49899b50-f580-11f1-9aeb-93c1e64a38f2.jpg",
-      "publishedAt": "2026-12-11T11:14:21.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
-    },
-    {
       "id": "guardian-1maWxtcy1vZi0yMDI2",
       "title": "The 50 best UK films of 2026",
       "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
@@ -238,18 +250,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/10/mark-tildesley-obituary",
       "image": "https://i.guim.co.uk/img/media/16af8c274a1a880992d54ee4488227fc0968cd8b/433_0_4330_3464/master/4330.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a1e83a74f291f7daf91554436c61971a",
       "publishedAt": "2026-12-10T16:12:50.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-m1hbmNlcy1yYW5rZWQ",
-      "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
-      "description": "The much-loved actor, who turns 77 this week, won the outstanding contribution prize at the British Independent Film awards last Sunday. We run down the roles the panel had in mind – and some they probably didn’t A two-bit Threepenny Opera adaptation directed by the ropey Cannon Films supremo Menahem Golan, but worth a peek for the cast. As a corrupt police chief, Tiger Brown, Nighy manhandles Roger Daltrey, who plays a street balladeer, and rubs shoulders with Richard Harris, Julie Walters and Raul Julia. He also sports facial hair, a rare occurrence for Nighy until recently. This, along with Tiger’s Scottish accent, provides a foretaste of his later performance as the tentacle-bearded Davy Jones in several Pirates of the Caribbean movies. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
-      "image": "https://i.guim.co.uk/img/media/bd4a875b8b6a698ff1e019ec5d4cdfd77b9f33b5/497_57_1720_1376/master/1720.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7235dcc49a67380f37f9c6b3fdca6101",
-      "publishedAt": "2026-12-10T14:35:05.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
@@ -304,30 +304,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "How Selena Gomez fell in love with London while filming Only Murders",
-      "description": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
-      "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dda7/live/f7930430-f287-11f1-8165-b54a730d8d42.jpg",
-      "publishedAt": "2026-12-08T01:05:23.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Golden Globes: The full list of nominations",
-      "description": "The Odyssey, The Invite and La Bola Negra lead the film nominations, while The Beef tops out the TV categories.",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e17/live/db974d90-f269-11f1-bd79-bb64d71299ee.jpg",
-      "publishedAt": "2026-12-07T21:08:03.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
-    },
-    {
       "id": "guardian-LWdsb2Jlcy1zdXJnZQ",
       "title": "Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge",
       "description": "Nine nominations put the epic in pole position, while Olivia Wilde’s The Invite also enjoys a strong showing The Odyssey leads the pack with nine as Digger scores a surprise pair Full list of nominations The starting gun for movie awards season has been fired … and it’s perhaps a disconcerting moment for fans of You Can See Everything , the teasing, sensationally unpredictable documentary about fraudster Elizabeth Holmes, which has been the talk of the cinema and media worlds, but as a documentary is largely ineligible for most of the Golden Globes. It has got a single nomination, in the slippery cinematic and box office achievement category, a nebulous subheading for films regarded as somehow too successful to ignore. (YCSE shares this with the celebratory Michael Jackson early-years biopic Michael and the brilliant concept horror Backrooms ; also single-noms.) Perhaps the poor showing for You Can See Everything was to be expected. But everyone concerned with the mighty trilogy closer Dune: Part Three could well be miffed with their single nom, for Hans Zimmer’s music. Otherwise it looks like another mighty tidal wave for Christopher Nolan and his massive adaptation of The Odyssey , which is in the lead with nine nominations. It seems as if the awards voters have responded – understandably enough – to the pure, exhilarating ambition of Nolan’s film and his conviction that cinema on a grand scale, experienced communally in movie theatres, is important and uplifting, and that a grand narrative from classical literature about PTSD can be perceived as relevant to today’s war-torn world. Continue reading...",
@@ -350,18 +326,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-ZWUtZXZlcnl0aGluZw",
-      "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
-      "description": "Christopher Nolan’s epic comes away as favourite while The Invite, La Bola Negra and The Debut are just behind – but there’s good news for Tom Cruise and Olivia Colman • Full list of nominations • Peter Bradshaw: Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge It was less than three years ago that Christopher Nolan last stormed the Golden Globe awards with Oppenheimer, his biopic of the nuclear scientist starring Cillian Murphy. It took five prizes – including best drama and best director – from eight nominations on the way to its ultimate Oscars triumph, where it swept the board with seven. Now, Nolan looks set to repeat the trick with his latest film, The Odyssey, which – it was revealed during a nominations announcement in Los Angeles on Monday hosted by Cara Delevingne and Mike Colter – is up for nine Golden Globes. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
-      "image": "https://i.guim.co.uk/img/media/424cf3e733c14361130fe0f33135919593fcafab/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8fdfdf21bea9185e54c94bdf3fda7b93",
-      "publishedAt": "2026-12-07T14:31:24.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-cta2luZy1jaGFybGVz",
