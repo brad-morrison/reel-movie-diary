@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:55:52.674Z",
+  "generatedAt": "2026-12-14T12:38:38.809Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -16,27 +16,63 @@
   },
   "articles": [
     {
+      "id": "guardian-LWNvbmFuLW9icmllbg",
+      "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+      "description": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports , there was no argument between them and his younger brother Nick, who is set to go on trial for their murder in 2027. In an interview with NBC , Reiner said, referring to the day his parents’ bodies were discovered: “The first day of my new life happened on December 14th, 2025.” Reiner and Singer Reiner had attended a Christmas party with Nick Reiner at Conan O’Brien’s house on the evening of 13 December, where it was suggested Nick’s “erratic” behaviour had resulted in a “heated argument” between him and his father. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+      "image": "https://i.guim.co.uk/img/media/95e34384afe0c0a139607d0223c434a9d7ca241d/93_0_2679_2142/master/2679.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=46f8982eaa56b460f3263d51dd8ac6ae",
+      "publishedAt": "2026-12-14T12:25:52.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
+    {
+      "id": "indiewire-HMtMTIzNTIzNjE2My8",
+      "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Already Sold $100 Million in Advance Tickets at AMC. How Massive Will ‘Dunesday’ Be?",
+      "description": "The two blockbuster hopefuls are facing off in an epic box office battle.",
+      "url": "https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-7.10.45-PM.png?w=650",
+      "publishedAt": "2026-12-14T11:55:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-ZlZWxnb29kLW1vdmll",
+      "title": "‘The exact energy I put on to reset’: why Working Girl is my feelgood movie",
+      "description": "Latest in our series of writers calling attention to their go-to comfort picks is a pleasurable trip back to 80s New York If I’ve only got a few minutes, just the opening credits of Working Girl will do. The first woman on our screen is made of copper. The camera then pulls back from the Statue of Liberty and circles until the Manhattan skyline glides into view, the gospel-flecked sweep of Carly Simon’s Let the River Run heralding New York as the “new Jerusalem” of American possibility. As the unbroken two-minute helicopter shot closes in on the yellow ferry below and settles on Melanie Griffith making a wish over a cupcake on her 30th birthday, I’m already feeling a lot. What has happened, exactly? A woman is on her way to work. Am I OK? Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/working-girl-my-feelgood-movie",
+      "image": "https://i.guim.co.uk/img/media/2c18bc7133772e0af82a07ec6a982ebd7d698f55/238_0_2408_1926/master/2408.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc0e607532bafa62b75eed23a8bb6abc",
+      "publishedAt": "2026-12-14T10:00:30.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-mFuZ2Vycy1yZXZpZXc",
+      "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
+      "description": "Two stories from Yoshiharu Tsuge are put together to make a delicately layered yet perhaps too metatextual piece of film-making Sho Miyake’s film is an elegant reverie, presented in a quietist style – a kind of distant, watercolorist representation of complex human situations. Winner of the Golden Leopard at the Locarno film festival in 2025, this is clearly the work of a very intelligent film-maker; it is an intriguing experience, laying out for us an intricate interplay of sympathies. But I felt the metatextual dual structure in some ways deflects or obstructs emotional engagement with the film. It is an adaptation of two separate manga stories: Yoshiharu Tsuge’s A View of the Seaside and Mr Ben and His Igloo. We begin with a Korean screenwriter in Japan; this is Lee (Shim Eun-kyung). She is thoughtfully writing a script about a young man and woman who meet at the beach at a summer resort (the “two strangers” of the first season, evidently) and go swimming together in the rain – though the romantic and erotic dimensions of the experience are clouded by what seems to be a disaster. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
+      "image": "https://i.guim.co.uk/img/media/db2e6156287414a597e4963a024738af8312238a/526_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=dea8aec998bf0058432dcbd531d8e018",
+      "publishedAt": "2026-12-14T07:00:28.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "We have no money to keep national theatre going, says Michael Sheen",
+      "title": "Michael Sheen's theatre company has 'no money' to carry on without extra help",
       "description": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
       "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a528/live/893d1b60-f48f-11f1-95e4-7551c3b45a6e.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/722e/live/c7cd8d30-f799-11f1-a11e-7d1d67700488.jpg",
       "publishedAt": "2026-12-14T06:11:01.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-1maWxtcy1vZi0yMDI2",
-      "title": "The 50 best UK films of 2026",
-      "description": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite films of the year *** Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-      "image": "https://i.guim.co.uk/img/media/5b87bba7c3ddaef638c3ca11975b8d959f9a21f1/0_371_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b74790184000645684c7c55734b25826",
-      "publishedAt": "2026-12-14T06:06:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -46,6 +82,18 @@
       "url": "https://www.theguardian.com/film/2026/dec/14/best-films-of-2026-in-the-uk-no-5-possible-love",
       "image": "https://i.guim.co.uk/img/media/d586d66f95cba042b513cae8df52d24ccb423585/787_0_2594_2076/master/2594.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2b8162328f4c33330f6e7670785453b",
       "publishedAt": "2026-12-14T06:00:26.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-C13ZWFwb24tZmlsbXM",
+      "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+      "description": "Often appearing as a henchman, Leong garnered the nickname ‘most killed man in Hollywood’ for roles in 80s and 90s action blockbusters The actor, stuntman and martial artist Al Leong, whose credits include Lethal Weapon, Die Hard, Bill & Ted’s Excellent Adventure and Big Trouble in Little China, has died aged 74. Leong died at a medical facility in Burbank, California of complications from a recent stroke, according to a family spokesperson who confirmed his death to the Hollywood Reporter . Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+      "image": "https://i.guim.co.uk/img/media/ef6f7d472648f8f0e22e61d2bcea8410aa95d2a5/0_0_2636_2107/master/2636.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b670b65ab017ad0d0aed43011b4b4e8",
+      "publishedAt": "2026-12-14T01:48:59.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
@@ -62,18 +110,6 @@
       "source": "BBC Culture",
       "sourceColour": "red",
       "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "TV actor Lee Majors dies aged 87",
-      "description": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
-      "publishedAt": "2026-12-13T16:43:12.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
     },
     {
       "id": "indiewire-cy0xMjM1MjM2MTMyLw",
@@ -146,18 +182,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-luZW1hLXJlbGVhc2Vz",
-      "title": "Hit or miss? Guardian film critics on this week’s UK cinema releases",
-      "description": "The great and the good of the Harlem Renaissance, the dazzling life of Basquiat, paradise lost in Italy and a rerelease of the best Christmas movie ever made *** Continue reading...",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/12/hit-or-miss-guardian-film-critics-on-this-weeks-uk-cinema-releases",
-      "image": "https://i.guim.co.uk/img/media/393bf27aff8d5ca56d5bee9405bc96c5c1b44661/0_108_1080_864/master/1080.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6026e3072889a35919d928c500250013",
-      "publishedAt": "2026-12-12T06:00:31.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "indiewire-VzLTEyMzUyMzU5Njcv",
@@ -256,18 +280,6 @@
       "category": "Reviews"
     },
     {
-      "id": "indiewire-nQtMTIzNTIzNTcwNi8",
-      "title": "Majority of Americans Have Negative Views About AI in Arts and Entertainment",
-      "description": "A new survey by the Pew Research Center shows that younger people are the most concerned about what AI means for the film and television business and the world.",
-      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC026.jpg?w=650",
-      "publishedAt": "2026-12-11T15:43:11.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
       "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
       "description": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to come Imagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like. Actually, you don’t have to imagine too much, because this is essentially the position the studio finds itself in this week following a heartfelt appeal by the directors of the upcoming Avengers: Doomsday, Joe and Anthony Russo, for fans not to spoil the movie . Fair enough, you might think; it is never fun to discover your favourite movie character has been killed off before it starts. The problem here is that Marvel seems determined to throw us as many spoilers as possible. The Russos have a track record with this stuff: they didn’t want anyone to spoil the fact that Robert Downey Jr’s Iron Man got killed off in Avengers: Endgame. Quentin Tarantino issued an open letter asking audiences at Cannes to keep the plot of 2019’s Once Upon a Time … in Hollywood to themselves. In fact, the history of directors telling us not to ruin the film for everyone else goes back at least as far as Psycho in 1960, for which Alfred Hitchcock made it part of the publicity campaign itself. “Please don’t give away the ending,” he implored audiences. “It’s the only one we have.” Continue reading...",
@@ -352,18 +364,6 @@
       "category": "Classics"
     },
     {
-      "id": "guardian-Zi1ub21pbmF0aW9ucw",
-      "title": "Golden Globes 2027: full list of nominations",
-      "description": "All the nominees for the first big awards ceremony of the year, due to take place on 10 January, the 84th edition of the film and television gongs The Odyssey leads the pack with nine as Digger scores a surprise two Peter Bradshaw: Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge Best film – drama All of a Sudden Club Kid Fjord La Bola Negra The Odyssey Possible Love Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/07/golden-globes-2027-full-list-of-nominations",
-      "image": "https://i.guim.co.uk/img/media/65a8c7204735f0a6359389da3fc14cfe82827519/672_0_2304_1844/master/2304.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aec25d8e0768629f7dcfb703aff2cae6",
-      "publishedAt": "2026-12-07T14:37:12.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
       "id": "guardian-cta2luZy1jaGFybGVz",
       "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
       "description": "He might be one of TV’s ultimate action men, but age is finally catching up with the Luther star. He talks about his new folk music, money worries and how it feels to start getting cast as ‘grandads and judges’ Eve Elba is sitting regally at the snack table, watching her son pose for photos with a child’s bike. Yes, Idris Elba has brought his mum to an interview (they have lunch plans this afternoon). “Would you like a sweetie? Have a sweetie!” she says when I introduce myself. Fifteen minutes later, Elba climbs the spiral staircase to the mezzanine-level lounge where I’m waiting and crams his hulking frame into the smallest, least comfortable-looking chair in the room. “I’m very comfortable,” he assures me, flashing that familiar Hollywood smile. His mum remains downstairs, out of earshot. Continue reading...",
@@ -418,18 +418,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
       "image": "https://i.guim.co.uk/img/media/6286c6d14884130678f64687608ba16d4005caba/0_0_2461_1477/master/2461.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=39cf340a2cdcd0f34eeb0b053afb91b6",
       "publishedAt": "2026-12-01T17:17:29.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-bGwtamFtZXMtYm9uZA",
-      "title": "David Mitchell would be perfect as Q – if Roger Moore were still James Bond",
-      "description": "The internet seems convinced the Peep Show star should play 007’s gadget master. And he’d be brilliant. Unfortunately, the world – and James Bond – has moved on. Plus I’m not sure he’d totally mesh with Denis Villeneuve … You really thought you could rest easy, didn’t you? You really thought that, once they had named the new James Bond – after a period of speculation that, by this point, has literally lasted for at least 15 years – you might actually get a moment of peace? Well, more fool you. Because look where we are. We now find ourselves in a secondary vortex of speculation, where people gamely try to predict every single supporting actor who might appear in the next James Bond film. There are the Bond girls, of course, with everyone from Margaret Qualley to Sydney Sweeney, Florence Pugh and Zendaya named as potential stars. For villains, Danny Boyle wants Jack O’Connell, while Kristen Stewart, Barry Keoghan and Florence Pugh have also been mooted. M might still be Ralph Fiennes, but people are suggesting Olivia Colman, and, for the sake of completeness, we should probably throw Florence Pugh in the running, too. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/nov/30/david-mitchell-would-be-perfect-as-q-if-roger-moore-were-still-james-bond",
-      "image": "https://i.guim.co.uk/img/media/4415e6b518d4fb6c7a01b70646d87aa840322c89/297_0_3818_3055/master/3818.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2d3224744e04aad4185c26e8489e5ce2",
-      "publishedAt": "2026-11-30T16:35:43.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
