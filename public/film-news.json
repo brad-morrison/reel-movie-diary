@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:38:38.809Z",
+  "generatedAt": "2026-12-14T18:34:28.380Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 2
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,66 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-ZC0xMjM1MjM2MTI5Lw",
+      "title": "‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World?",
+      "description": "The unquenchable appetite audiences once had for comic book movies is a post-9/11 phenomenon, but after COVID, they may no longer meet the moment.",
+      "url": "https://www.indiewire.com/news/analysis/avengers-doomsday-may-box-office-do-superheroes-matter-covid-1235236129/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-6.01.41-PM.png?w=650",
+      "publishedAt": "2026-12-14T18:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM2MjI3Lw",
+      "title": "‘The Hunt for Gollum’ Trailer: Andy Serkis Directs Kate Winslet and Anya Taylor-Joy in the Latest ‘Lord of the Rings’ Movie",
+      "description": "The missing episode, of sorts, inside \"The Lord of the Rings\" will soon storm into theaters with wise hobbit Kate Winslet and elf warrior Anya Taylor-Joy.",
+      "url": "https://www.indiewire.com/news/trailers/the-hunt-for-gollum-trailer-andy-serkis-lord-of-the-rings-1235236227/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/THFG-T1-0047.jpg?w=650",
+      "publishedAt": "2026-12-14T18:02:13.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM2MjA5Lw",
+      "title": "Slamdance Unveils 2027 Lineup; Half of Films from Female and LGBTQ+ Directors",
+      "description": "The festival takes place in Los Angeles in February and will feature films that include an \"It\" cast reunion and movies featuring Michael Shannon, Veronika Slowikowska, and more.",
+      "url": "https://www.indiewire.com/news/festivals/slamdance-2027-lineup-films-female-lgbtq-directors-1235236209/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2025/02/Slamdance-2025-Audience-Award-Winners-Grand-Jury-Award-Winners-Festival-Wide-Award-Winners-and-Honorable-Mentions-.jpg?w=650",
+      "publishedAt": "2026-12-14T16:42:24.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-XN0LWphbWVzLWJvbmQ",
+      "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond? | Stuart Heritage",
+      "description": "According to Christina Ricci, Pattinson is not sexist. Which is great, but could be a disaster for fans, since James Bond loves chauvinism almost as much as he loves guns Those of us with long enough memories will remember the outcry when Daniel Craig was first named as James Bond in 2005. The cause of the outcry was twofold; first, he had blond hair. Second, a week after his unveiling, Craig gave an interview that led to the Evening Standard running the headline “New Bond: I hate guns.” This was bad, of course, because James Bond absolutely bloody loves guns. He loves guns so much that he literally went to the trouble of obtaining a licence to murder people with them. In every James Bond film, how does James Bond say hello to the audience? That’s right, by shooting them in the face with a gun. But James Bond liking guns and the actor playing James Bond not liking guns caused some cognitive dissonance among fans, which stuck around until the release of Casino Royale. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
+      "image": "https://i.guim.co.uk/img/media/e28feec4662db7b2f8ddcdf366c91e860e839eaf/214_0_3571_2857/master/3571.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=6a90e8923730c9963faff861695d7261",
+      "publishedAt": "2026-12-14T13:01:01.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-C1ibG9ja2J1c3Rlci0",
+      "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
+      "description": "‘K3G’ is one of India’s biggest ever blockbusters and retains a devoted audience. Director Karan Johar reflects on a different era of Indian cinema, and a story of fathers and sons he regrets is still relevant Karan Johar has not seen Kabhi Khushi Kabhie Gham for 25 years. The star-studded Bollywood film debuted at No 3 in the UK in December 2001 (behind Harry Potter and The Lord of the Rings) and has acquired nothing short of juggernaut status since. While visiting London to celebrate the film’s 25th anniversary, Johar confesses that he never watches his films and now plans to finally revisit “K3G” (as true fans know it, or Sometimes Happy Sometimes Sad in translation) for the first time since its release. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
+      "image": "https://i.guim.co.uk/img/media/15952184590f592c9e42ab546365484f1ef89792/130_0_2170_1736/master/2170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fed69fba45c94bcf1a64642c36a00648",
+      "publishedAt": "2026-12-14T12:36:45.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
     {
       "id": "guardian-LWNvbmFuLW9icmllbg",
       "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
@@ -78,7 +138,7 @@
     {
       "id": "guardian-XBvc3NpYmxlLWxvdmU",
       "title": "Best films of 2026 in the UK: No 5 – Possible Love",
-      "description": "Lee Chang-dong’s seventh feature is an eclectic exploration of what happens when people are both let down by the world and encounter its understated delights The best films of 2026 in the UK More on the best culture of 2026 Midway through Possible Love, a woman describes the thrill of participating in a worker’s strike with a fervour immediately familiar to anyone who has been pulled into a movement larger than themselves. She recalls the heartfelt solidarity and feeling of equality; the party-like atmosphere; the collective joy which held glimmers of utopia. Everyone really did believe, she recalls, that “a better world was coming soon”. It did not come: minutes later, we see newsreel-style footage of the tragic end, as riot police storm the grounds. The euphoria of the strike was followed by a painful year of mass layoffs, suicides, broken friendships, betrayals and recriminations. This sad protracted aftermath has piqued the interest of one of Possible Love’s protagonists, a director who is making a documentary about the state of labour in South Korea today. She comes from a wealthy background; her subjects do not. As she and her husband grow close to a couple dealing with the fallout of redundancy, Lee uses these two couples to tell a story about worker’s rights, inequality and the love we share in unstable times, nested in a meta-query about the ethics of capturing the pain of others. Continue reading...",
+      "description": "Lee Chang-dong’s seventh feature is an eclectic exploration of what happens when people are both let down by the world and encounter its understated delights Share your top five films of the year​ on socials with our handy template The best films of 2026 in the UK More on the best culture of 2026 Midway through Possible Love, a woman describes the thrill of participating in a worker’s strike with a fervour immediately familiar to anyone who has been pulled into a movement larger than themselves. She recalls the heartfelt solidarity and feeling of equality; the party-like atmosphere; the collective joy which held glimmers of utopia. Everyone really did believe, she recalls, that “a better world was coming soon”. It did not come: minutes later, we see newsreel-style footage of the tragic end, as riot police storm the grounds. The euphoria of the strike was followed by a painful year of mass layoffs, suicides, broken friendships, betrayals and recriminations. This sad protracted aftermath has piqued the interest of one of Possible Love’s protagonists, a director who is making a documentary about the state of labour in South Korea today. She comes from a wealthy background; her subjects do not. As she and her husband grow close to a couple dealing with the fallout of redundancy, Lee uses these two couples to tell a story about worker’s rights, inequality and the love we share in unstable times, nested in a meta-query about the ethics of capturing the pain of others. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/14/best-films-of-2026-in-the-uk-no-5-possible-love",
       "image": "https://i.guim.co.uk/img/media/d586d66f95cba042b513cae8df52d24ccb423585/787_0_2594_2076/master/2594.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2b8162328f4c33330f6e7670785453b",
       "publishedAt": "2026-12-14T06:00:26.000Z",
@@ -133,42 +193,6 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-RheS1zcGlkZXItbWFu",
-      "title": "Massive screens and gen Z teens: how cinema came back from the brink",
-      "description": "The Odyssey has packed out Imax cinemas, young audiences are on the rise, and the likes of Obsession and You Can See Everything have contributed to a return to pre-pandemic profits. But the movie industry is still wary – what’s going on? The projection room at the Science Museum’s Imax cinema in London is up a back staircase, behind a door that seals shut. There’s something disorienting about entering this room. It feels like a lab in a sci-fi movie. There are big white tables on which sit enormous black film reels. Where a length has been unspooled, you can make out individual frames – the first thing that properly anchors me in the world of cinema: Ariadne studying Cobb’s spinning top in Inception; Oppenheimer welcoming a group of reluctant scientists to Los Alamos. When I arrive, projectionist Tom Smith is prepping for an evening showing of a 40-minute documentary about the Arctic. This requires him to lift, heave and rearrange half the equipment in the room. Smith says projecting a movie in Imax 70mm – twice the width of a standard print and run sideways through the projector so each frame is roughly 10 times bigger – is “a kind of live performance”: listening for the right cues on the soundtrack, catching specks of dust before the audience notice. “It’s tense when we screen a big release for the first time,” he says. “Things can go wrong.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
-      "image": "https://i.guim.co.uk/img/media/6e1fc18e3b18134d10d8c52df06146323a141dd7/184_531_3140_2512/master/3140.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c98161810fad472286f856667308ae5c",
-      "publishedAt": "2026-12-13T10:00:01.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-VtZW50YXJ5LXRyZWVz",
-      "title": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
-      "description": "How hugging a tree on a New York street after his brother died led the Oscar-nominated director to Judi Dench’s garden and a live cinema project There is an ancient pine in Japan growing horizontally, held up by dozens of props; a jacaranda that beautifies a Hollywood intersection with its purple blooms; a tree in Venice that holds a library; a Latvian oak that has lived in five different countries in a contested corner of Europe; and a tree in Dame Judi Dench’s garden called Peter Bowles. These extraordinary trees, and the special relationships humans have with them, will adorn the screens of the Barbican on 14 December in the world premiere live performance of a new documentary film. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
-      "image": "https://i.guim.co.uk/img/media/9dc9be991ce4b5a1bd67ecbfeba1eb8e8426b9a5/708_0_4046_3240/master/4046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c04509edac47f8deb68e35a13e396299",
-      "publishedAt": "2026-12-13T07:00:03.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-      "description": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cab8/live/0c873150-f64c-11f1-998e-cbcd9eefb829.jpg",
-      "publishedAt": "2026-12-12T18:40:53.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -242,42 +266,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Movies"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzNTgzNi8",
-      "title": "Timothée Chalamet and Luca Guadagnino to Reunite for Pearl Harbor Drama ‘Five Decembers’ with Universal in Talks",
-      "description": "Scott Neustadter and Michael H. Weber wrote the spec script based on the novel of the same name by James Kestrel.",
-      "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1441367121.jpg?w=650",
-      "publishedAt": "2026-12-11T18:57:30.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-JlLTEyMzUyMTMxNzkv",
-      "title": "Fall Festival Movies Sold: Derek Jarman Doc ‘Queer Edward II’ Lands at Janus",
-      "description": "Theo Rollason's documentary premiered out of competition in Venice.",
-      "url": "https://www.indiewire.com/news/festivals/fall-festival-movies-sold-so-far-babies-ink-elsinore-1235213179/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/Queer-Edward-II.webp?w=650",
-      "publishedAt": "2026-12-11T16:05:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-V6LTEyMzUyMTUzNzcv",
-      "title": "‘Bunker’ Review: A Tech Billionaire Asks Javier Bardem to Build a Doomsday Ark in Florian Zeller’s Heavy-Handed Social Thriller",
-      "description": "Bardem co-stars with real-life wife Penélope Cruz in a movie that fails to make worthwhile use of their individual talents or shared personal history.",
-      "url": "https://www.indiewire.com/criticism/movies/bunker-review-javier-bardem-penelope-cruz-1235215377/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/javier-bardem-bunker.jpg?w=650",
-      "publishedAt": "2026-12-11T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
     },
     {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
