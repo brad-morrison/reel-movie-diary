@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:32:53.581Z",
+  "generatedAt": "2026-12-14T00:56:02.975Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 4
     },
     "indiewire": {
       "ok": true,
@@ -21,7 +21,19 @@
       "description": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
       "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg",
-      "publishedAt": "2026-12-13T17:44:26.000Z",
+      "publishedAt": "2026-12-13T22:00:49.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "We have no money to keep national theatre going, says Michael Sheen",
+      "description": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a528/live/893d1b60-f48f-11f1-95e4-7551c3b45a6e.jpg",
+      "publishedAt": "2026-12-13T21:58:44.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
