@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:38:17.121Z",
+  "generatedAt": "2026-12-15T18:35:41.154Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 2
+      "articles": 1
     },
     "indiewire": {
       "ok": true,
@@ -16,8 +16,44 @@
   },
   "articles": [
     {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
+      "description": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/118c/live/47b3ce00-f8ae-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-15T18:00:45.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-ZS0xMjM1MjM2NTQ1Lw",
+      "title": "The Only Acceptable Amount of AI in Scriptwriting Is Zero",
+      "description": "A new study makes it clear that Gen Z finds \"brainstorming\" and \"research\" work with AI just as unacceptable as having an LLM spit out a script.",
+      "url": "https://www.indiewire.com/news/general-news/joe-carnahan-bad-boy-5-ai-comments-gen-z-study-spark-debate-1235236545/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2024/06/DF-23377_r-H-2024.webp?w=650",
+      "publishedAt": "2026-12-15T17:53:16.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-9uLTEyMzUyMzU5MzMv",
+      "title": "He Wanted to Use AI to Bring James Dean Back to the Movies — Then His World Fell Apart",
+      "description": "How a controversial film featuring a digital version of a movie icon collapsed due to public blowback, the Russia-Ukraine War, and COVID.",
+      "url": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2024/04/MSDREWI_EC026_b1e718.jpg?w=650",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
       "id": "indiewire-bS0xMjM1MjM2NTIzLw",
-      "title": "‘Avengers: Doomsday’ Mixed First Reactions: Downey is a ‘Home Run’ in ‘Darker’ MCU Epic, But Others Slam Movie as ‘Bad Filmmaking’",
+      "title": "‘Avengers: Doomsday’ Mixed First Reactions: Downey Is a ‘Home Run’ in ‘Darker’ MCU Epic, but Others Slam Movie as ‘Bad Filmmaking’",
       "description": "Opinion is divided over whether the superhero sequel is \"awesome\" and an \"emotional roller coaster\" or \"feels like someone asked AI to make a new version of 'Infinity War.'\" Let the debate rage!",
       "url": "https://www.indiewire.com/news/breaking-news/avengers-doomsday-first-reactions-downey-praised-darker-marvel-film-1235236523/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-6.56.28-AM.png?w=650",
@@ -66,7 +102,7 @@
     {
       "id": "guardian-2VlLWV2ZXJ5dGhpbmc",
       "title": "Best films of 2026 in the UK: No 4 – You Can See Everything",
-      "description": "Nathan Fielder’s very meta smash hit about Elizabeth Holmes functions as a metaphor for the times we live in – it questions the very nature of truth itself The best films of 2026 in the UK More on the best culture of 2026 In a year of box office surprises, perhaps none has been more surprising, nor as closely scrutinised, as the run experienced by You Can See Everything , Lance Oppenheim and Nathan Fielder ’s twisty documentary on disgraced Theranos founder, Elizabeth Holmes. The colossal hype for the surprise A24 project, from rapturous reviews (including my own ) and ironclad spoiler warnings to record-breaking consumer interest – by the time this is published, the film will have certainly cleared $120m at the global box office, a stunning sum for a three-hour non-concert documentary – has at times nearly eclipsed the film itself. The buzz would be off-putting were You Can See Everything not such a worthy subject of attention and collective event-ising – a mind-bending consideration of performance, a formal triumph and a deeply rich text. Continue reading...",
+      "description": "Nathan Fielder’s very meta smash hit about Elizabeth Holmes functions as a metaphor for the times we live in – it questions the very nature of truth itself Share your top five films of the year​ on socials with our handy template The best films of 2026 in the UK More on the best culture of 2026 In a year of box office surprises, perhaps none has been more surprising, nor as closely scrutinised, as the run experienced by You Can See Everything , Lance Oppenheim and Nathan Fielder ’s twisty documentary on disgraced Theranos founder, Elizabeth Holmes. The colossal hype for the surprise A24 project, from rapturous reviews (including my own ) and ironclad spoiler warnings to record-breaking consumer interest – by the time this is published, the film will have certainly cleared $120m at the global box office, a stunning sum for a three-hour non-concert documentary – has at times nearly eclipsed the film itself. The buzz would be off-putting were You Can See Everything not such a worthy subject of attention and collective event-ising – a mind-bending consideration of performance, a formal triumph and a deeply rich text. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/15/best-films-of-2026-in-the-uk-no-4-you-can-see-everything",
       "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/245_0_2107_1686/master/2107.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2411d2d147efc028a349542d5a99c4c0",
       "publishedAt": "2026-12-15T06:00:13.000Z",
@@ -242,54 +278,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Classics"
-    },
-    {
-      "id": "indiewire-HMtMTIzNTIzNjE2My8",
-      "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Already Sold $100 Million in Advance Tickets at AMC. How Massive Will ‘Dunesday’ Be?",
-      "description": "The two blockbuster hopefuls are facing off in an epic box office battle.",
-      "url": "https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-7.10.45-PM.png?w=650",
-      "publishedAt": "2026-12-14T11:55:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Michael Sheen's theatre company has 'no money' to carry on without extra help",
-      "description": "Actor Michael Sheen says he has put \"life on hold\" for the company, but it cannot continue as it is.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/722e/live/c7cd8d30-f799-11f1-a11e-7d1d67700488.jpg",
-      "publishedAt": "2026-12-14T06:11:01.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
-      "description": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg",
-      "publishedAt": "2026-12-13T22:00:49.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM2MTMyLw",
-      "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Topples ‘Hunger Games’ with $14 Million Debut, Extending Angel Studios’ Hot Streak",
-      "description": "The company behind faith-based hits like \"Young Washington\" and \"Drummer Boy\" is having a comeback year.",
-      "url": "https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-8.47.59-AM.png?w=650",
-      "publishedAt": "2026-12-13T16:01:54.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
