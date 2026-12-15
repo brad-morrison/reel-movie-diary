@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:44:29.485Z",
+  "generatedAt": "2026-12-15T12:38:17.121Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,9 +16,45 @@
   },
   "articles": [
     {
+      "id": "indiewire-bS0xMjM1MjM2NTIzLw",
+      "title": "‘Avengers: Doomsday’ Mixed First Reactions: Downey is a ‘Home Run’ in ‘Darker’ MCU Epic, But Others Slam Movie as ‘Bad Filmmaking’",
+      "description": "Opinion is divided over whether the superhero sequel is \"awesome\" and an \"emotional roller coaster\" or \"feels like someone asked AI to make a new version of 'Infinity War.'\" Let the debate rage!",
+      "url": "https://www.indiewire.com/news/breaking-news/avengers-doomsday-first-reactions-downey-praised-darker-marvel-film-1235236523/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-6.56.28-AM.png?w=650",
+      "publishedAt": "2026-12-15T12:05:09.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-aXN0bWFzLW1vdmllcw",
+      "title": "Bah humbug! Why are there no great Christmas films any more?",
+      "description": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home Alone, are hard to find A quick scroll through the charts provided by the major streaming services reveals exactly what you’d expect in the month of December: Christmas movies everywhere. What’s most striking, though, is the relatively narrow release window that dominates these charts. Some outlying classics reach back to the late 80s and early 90s (Home Alone; Christmas Vacation), and a few newer productions sneak in (like the recent Dwayne Johnson/Chris Evans caper Red One). But most of the perennials hail specifically from the mid-2000s – movies like The Polar Express, The Holiday, The Family Stone, the live-action version of How the Grinch Stole Christmas, Elf, Bad Santa and Love Actually. Those last three actually all came out within weeks of each other in 2003, probably the most impressive Christmas movie bumper crop since the subgenre’s 1940s heyday (which saw the release of mega-replayed titles like It’s a Wonderful Life and Miracle on 34th Street, as well as near-perfect Christmas romcoms like Christmas in Connecticut and The Shop Around the Corner). More contemporary Christmas output certainly isn’t hurting for volume; Hallmark has a sometimes-literal cottage industry dedicated to cranking out holiday-themed, movie-shaped objects and splashier Christmas movies have started to make it back into multiplexes after a pandemic-era absence. But the ubiquity of cheap straight-to-cable-or-streaming movies combined with the occasional presence of a swole-Santa movie like Red One or The Man with the Bag really drives home the question of why new Christmas classics are so few and far between these days. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
+      "image": "https://i.guim.co.uk/img/media/05a3a5994c9783bbb777b18855f2ebca26f0ebc4/385_0_2230_1784/master/2230.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=f0a2fb2dfd05c258c95a354fa236c804",
+      "publishedAt": "2026-12-15T10:00:19.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
+    {
+      "id": "guardian-C1jYW1lcm9uLWRpYXo",
+      "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
+      "description": "Nancy Meyers’ cosy seasonal romance is about new beginnings, the thrill of escape and the possibility of change. We speak to the real-life Kate Winslets and Cameron Diazs who threw caution to the wind Twenty years ago, two lonely, dissatisfied women stumbled into a clunky, early 00s online chatroom and spontaneously agreed to trade homes for the Christmas holidays. Nancy Meyers’ romance film The Holiday may look a little dated today, but the fantasy at its core – of escape, of throwing caution to the wind and spending time walking around in someone else’s shoes (and on someone else’s floorboards) – is still just as inspiring as it was two decades ago. After all, what Brit would say no to a few nights in a palatial gadget-ridden oasis like Amanda’s Los Angeles mansion? And what American wouldn’t want to spend a cosy Christmas in Iris’s crumbling, quaint Surrey cottage? Especially if a twinkly Jude Law were thrown in as part of the deal? In the 20 years since The Holiday first landed in cinemas, the home exchange industry has boomed. “The number of members tripled on the platform within a year of the film,” says Emmanuel Arnaud, co-founder and co-CEO of HomeExchange, the company featured in the film. “It really helped the company grow – to this day it helps the company grow.” There were only a few thousand homes on the website in 2006 when the film was released. Now there are more than 500,000. “Last year, 2.3 million people travelled thanks to us,” he says. A new generation of intrepid travellers have also been inspired by the film and begun using social media platforms such as TikTok to find their perfect home-swap match. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
+      "image": "https://i.guim.co.uk/img/media/3ec06b0ec77a87e7d996cde950d573b28a0dac94/521_0_3574_2858/master/3574.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=07a1406ca562b82e08b35f19eb367760",
+      "publishedAt": "2026-12-15T07:00:15.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
       "id": "guardian-Y2hyaXN0LXJldmlldw",
-      "title": "Zero AD: The Birth of Christ review – more life in your child’s nativity play than in this New Testament origins story",
-      "description": "Solemn biblical drama from the faith-based studio behind Sound of Freedom features Jim Caviezel as a panto-villain Herod and Ben Mendelsohn as the devil A random infant-school nativity play is likely to offer more dynamic performances of Joseph and Mary than this solemn biblical drama, whose musical soundtrack keeps giving us a keening Middle Eastern variation on the carol O Come, O Come, Emmanuel. The film is about the birth of Christ and King Herod’s Massacre of the Innocents; it is directed and co-written by Alejandro Monteverde for the faith-oriented production and distribution company Angel, which also released Monteverde’s child-trafficking thriller Sound of Freedom . Mary is torpidly played by Deva Cassel, the daughter of Monica Bellucci and Vincent Cassel, and Australian actor Jamie Ward is a dull Joseph. Gael García Bernal phones in a cameo as Mary’s father Joachim. The couple realise that Mary has become pregnant without benefit of clergy or sexual congress, and Mary tremulously explains to her intended that she has had a divine visitation (not shown on screen) explaining why this is. Continue reading...",
+      "title": "Zero AD: The Birth of Christ review – more life in a child’s nativity play than in this New Testament origins story",
+      "description": "Solemn biblical drama from the faith-based studio behind Sound of Freedom features Jim Caviezel as a panto-villain Herod and Ben Mendelsohn as the devil The nativity play of any infant school in the land is likely to offer more dynamic performances of Joseph and Mary than this solemn biblical drama, whose musical soundtrack keeps giving us a keening Middle Eastern variation on the carol O Come, O Come, Emmanuel. The film is about the birth of Christ and King Herod’s Massacre of the Innocents; it is directed and co-written by Alejandro Monteverde for the faith-oriented production and distribution company Angel, which also released Monteverde’s child-trafficking thriller Sound of Freedom . Mary is torpidly played by Deva Cassel, the daughter of Monica Bellucci and Vincent Cassel, and Australian actor Jamie Ward is a dull Joseph. Gael García Bernal phones in a cameo as Mary’s father Joachim. The couple realise that Mary has become pregnant without benefit of clergy or sexual congress, and Mary tremulously explains to her intended that she has had a divine visitation (not shown on screen) explaining why this is. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
       "image": "https://i.guim.co.uk/img/media/b58c828de8d0b8c6738be38cb9d3790703e5fb9e/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=fc3c6bd38e28961a76db511022b61ad8",
       "publishedAt": "2026-12-15T06:30:13.000Z",
@@ -220,33 +256,9 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-ZlZWxnb29kLW1vdmll",
-      "title": "‘The exact energy I put on to reset’: why Working Girl is my feelgood movie",
-      "description": "Latest in our series of writers calling attention to their go-to comfort picks is a pleasurable trip back to 80s New York If I’ve only got a few minutes, just the opening credits of Working Girl will do. The first woman on our screen is made of copper. The camera then pulls back from the Statue of Liberty and circles until the Manhattan skyline glides into view, the gospel-flecked sweep of Carly Simon’s Let the River Run heralding New York as the “new Jerusalem” of American possibility. As the unbroken two-minute helicopter shot closes in on the yellow ferry below and settles on Melanie Griffith making a wish over a cupcake on her 30th birthday, I’m already feeling a lot. What has happened, exactly? A woman is on her way to work. Am I OK? Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/working-girl-my-feelgood-movie",
-      "image": "https://i.guim.co.uk/img/media/2c18bc7133772e0af82a07ec6a982ebd7d698f55/238_0_2408_1926/master/2408.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc0e607532bafa62b75eed23a8bb6abc",
-      "publishedAt": "2026-12-14T10:00:30.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "guardian-mFuZ2Vycy1yZXZpZXc",
-      "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
-      "description": "Two stories from Yoshiharu Tsuge are put together to make a delicately layered yet perhaps too metatextual piece of film-making Sho Miyake’s film is an elegant reverie, presented in a quietist style – a kind of distant, watercolorist representation of complex human situations. Winner of the Golden Leopard at the Locarno film festival in 2025, this is clearly the work of a very intelligent film-maker; it is an intriguing experience, laying out for us an intricate interplay of sympathies. But I felt the metatextual dual structure in some ways deflects or obstructs emotional engagement with the film. It is an adaptation of two separate manga stories: Yoshiharu Tsuge’s A View of the Seaside and Mr Ben and His Igloo. We begin with a Korean screenwriter in Japan; this is Lee (Shim Eun-kyung). She is thoughtfully writing a script about a young man and woman who meet at the beach at a summer resort (the “two strangers” of the first season, evidently) and go swimming together in the rain – though the romantic and erotic dimensions of the experience are clouded by what seems to be a disaster. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
-      "image": "https://i.guim.co.uk/img/media/db2e6156287414a597e4963a024738af8312238a/526_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=dea8aec998bf0058432dcbd531d8e018",
-      "publishedAt": "2026-12-14T07:00:28.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Michael Sheen's theatre company has 'no money' to carry on without extra help",
-      "description": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
+      "description": "Actor Michael Sheen says he has put \"life on hold\" for the company, but it cannot continue as it is.",
       "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/722e/live/c7cd8d30-f799-11f1-a11e-7d1d67700488.jpg",
       "publishedAt": "2026-12-14T06:11:01.000Z",
@@ -274,18 +286,6 @@
       "url": "https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-8.47.59-AM.png?w=650",
       "publishedAt": "2026-12-13T16:01:54.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-dlLTEyMzUyMzYxNDMv",
-      "title": "Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average",
-      "description": "Jesse Eisenberg's salute to community theater opened stronger than \"Uncut Gems\" and just behind \"Marty Supreme.\" Can it keep up the momentum?",
-      "url": "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/THE-DEBUT_01-1-e1795810582815.jpg?w=650",
-      "publishedAt": "2026-12-13T15:45:59.000Z",
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
