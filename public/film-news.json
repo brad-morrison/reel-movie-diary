@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:34:28.380Z",
+  "generatedAt": "2026-12-15T00:50:46.363Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-mEtMTIzNTIzNTYyMi8",
+      "title": "Netflix’s Box Office Test Run Still Has a Lot to Prove in Its Commitment to Theaters",
+      "description": "\"La Bola Negra\" and \"Cliff Booth\" have had solid results, while \"Ink\" and \"The Mosquito Bowl\" have left much to be desired.",
+      "url": "https://www.indiewire.com/news/box-office/netflix-box-office-test-run-analysis-la-bola-negra-1235235622/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/INK_05484_R.jpg?w=650",
+      "publishedAt": "2026-12-14T21:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-dy0xMjM1MjM2MTc0Lw",
+      "title": "How Martin McDonagh Seeks Human Moments, from ‘Six Shooter’ to Oscar Contender ‘Wild Horse Nine’",
+      "description": "Known for his often violent and transgressive dark comedies, McDonagh explains to IndieWire how the emotional beats make his heart sing.",
+      "url": "https://www.indiewire.com/awards/consider-this/martin-mcdonagh-wild-horse-nine-interview-1235236174/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108WGUY.jpg?w=650",
+      "publishedAt": "2026-12-14T20:32:21.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VzLTEyMzUyMzU2Mjcv",
+      "title": "2026 Critics Survey: The Best Movies of the Year, According to 94 Critics from Around the World",
+      "description": "Our quorum of experts hails from five continents, and they saw everything .",
+      "url": "https://www.indiewire.com/features/best-of/best-movies-of-2026-critics-poll-best-films-performances-1235235627/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/you-can-see.webp?w=650",
+      "publishedAt": "2026-12-14T19:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-XgtMTIzNTIzNjIwOC8",
+      "title": "Even Before ‘The Iron Giant’ and ‘The Incredibles,’ Brad Bird Dreamed of Making ‘Ray Gunn’",
+      "description": "The two-time Oscar winner once expected his retro-futurist detective noir story to be his first feature film. The filmmaker tells IndieWire how, almost thirty years later, the out-of-this-world adventure has finally arrived.",
+      "url": "https://www.indiewire.com/features/interviews/brad-bird-making-ray-gunn-before-iron-giant-the-incredibles-netflix-1235236208/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDRAGU_ZX018.jpg?w=650",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "indiewire-ZC0xMjM1MjM2MTI5Lw",
       "title": "‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World?",
@@ -214,54 +262,6 @@
       "url": "https://www.indiewire.com/awards/consider-this/luca-guadagnino-artificial-premiere-oscar-chances-1235235967/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/EC1_0200_XzuFFOVe.jpg?w=650",
       "publishedAt": "2026-12-11T21:49:04.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-GstMTIzNTIzNTYwMS8",
-      "title": "IndieWire’s Awards Experts Debate the Globes and the State of the Race — Watch",
-      "description": "\"Screen Talk\" hosts Anne Thompson and Ryan Lattanzio, along with Awards Editor Marcus Jones, break down the snubs, surprises, and also-rans of the Golden Globes nominations and what they mean for the months ahead.",
-      "url": "https://www.indiewire.com/features/podcast/golden-globes-nominations-screen-talk-1235235601/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/TheDebut_Still02R.jpg?w=650",
-      "publishedAt": "2026-12-11T20:45:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-dy0xMjM1MjM1NjU4Lw",
-      "title": "Ludwig Göransson Put Up Walls Inside ‘The Odyssey’ Score So It Would Sound Like Something We’ve Never Heard Before",
-      "description": "The composer tells IndieWire about going on his own musical odyssey to find ancient, resonant sounds.",
-      "url": "https://www.indiewire.com/features/craft/ludwig-goransson-the-odyssey-score-interview-1235235658/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDODYS_UV032-1.jpg?w=650",
-      "publishedAt": "2026-12-11T20:35:33.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-mUtMTIzNTIzMjk3Ni8",
-      "title": "‘Behemoth’: Why Tony Gilroy First Shoots and Edits His Films on an iPhone",
-      "description": "\"I don’t want to make a movie that you can look at your phone,\" Gilroy said on IndieWire's Filmmaker Toolkit podcast, referring to potentially losing audiences by weaving backward and forward in time.",
-      "url": "https://www.indiewire.com/features/podcast/behemoth-tony-gilroy-first-shoots-iphone-1235232976/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/BHMTH_14378_v1.jpg?w=650",
-      "publishedAt": "2026-12-11T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cC0xMjM1MjM1ODIxLw",
-      "title": "Lily Tomlin and George Schlatter on the Legacy of ‘Laugh-In,’ ‘SNL,’ and Donald Trump",
-      "description": "\"Sock It to Me\" explores a sketch comedy show that revolutionized comedy.",
-      "url": "https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-2.32.51-PM.png?w=650",
-      "publishedAt": "2026-12-11T20:05:54.000Z",
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
