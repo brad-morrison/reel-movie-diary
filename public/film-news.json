@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:50:46.363Z",
+  "generatedAt": "2026-12-15T06:44:29.485Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-Y2hyaXN0LXJldmlldw",
+      "title": "Zero AD: The Birth of Christ review – more life in your child’s nativity play than in this New Testament origins story",
+      "description": "Solemn biblical drama from the faith-based studio behind Sound of Freedom features Jim Caviezel as a panto-villain Herod and Ben Mendelsohn as the devil A random infant-school nativity play is likely to offer more dynamic performances of Joseph and Mary than this solemn biblical drama, whose musical soundtrack keeps giving us a keening Middle Eastern variation on the carol O Come, O Come, Emmanuel. The film is about the birth of Christ and King Herod’s Massacre of the Innocents; it is directed and co-written by Alejandro Monteverde for the faith-oriented production and distribution company Angel, which also released Monteverde’s child-trafficking thriller Sound of Freedom . Mary is torpidly played by Deva Cassel, the daughter of Monica Bellucci and Vincent Cassel, and Australian actor Jamie Ward is a dull Joseph. Gael García Bernal phones in a cameo as Mary’s father Joachim. The couple realise that Mary has become pregnant without benefit of clergy or sexual congress, and Mary tremulously explains to her intended that she has had a divine visitation (not shown on screen) explaining why this is. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
+      "image": "https://i.guim.co.uk/img/media/b58c828de8d0b8c6738be38cb9d3790703e5fb9e/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=fc3c6bd38e28961a76db511022b61ad8",
+      "publishedAt": "2026-12-15T06:30:13.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-2VlLWV2ZXJ5dGhpbmc",
+      "title": "Best films of 2026 in the UK: No 4 – You Can See Everything",
+      "description": "Nathan Fielder’s very meta smash hit about Elizabeth Holmes functions as a metaphor for the times we live in – it questions the very nature of truth itself The best films of 2026 in the UK More on the best culture of 2026 In a year of box office surprises, perhaps none has been more surprising, nor as closely scrutinised, as the run experienced by You Can See Everything , Lance Oppenheim and Nathan Fielder ’s twisty documentary on disgraced Theranos founder, Elizabeth Holmes. The colossal hype for the surprise A24 project, from rapturous reviews (including my own ) and ironclad spoiler warnings to record-breaking consumer interest – by the time this is published, the film will have certainly cleared $120m at the global box office, a stunning sum for a three-hour non-concert documentary – has at times nearly eclipsed the film itself. The buzz would be off-putting were You Can See Everything not such a worthy subject of attention and collective event-ising – a mind-bending consideration of performance, a formal triumph and a deeply rich text. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/15/best-films-of-2026-in-the-uk-no-4-you-can-see-everything",
+      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/245_0_2107_1686/master/2107.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2411d2d147efc028a349542d5a99c4c0",
+      "publishedAt": "2026-12-15T06:00:13.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM2NTE2Lw",
+      "title": "How ‘Project Hail Mary’ Found Rocky’s ‘Sonic Soul’ — Watch",
+      "description": "At our Craft Roundtables, sound designer and supervising sound editor Erik Aadahl explained how he used music to create the voice for one of 2026's most iconic characters.",
+      "url": "https://www.indiewire.com/features/craft/project-hail-mary-sound-craft-roundtables-1235236516/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7509.jpg?w=650",
+      "publishedAt": "2026-12-15T02:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XMtMTIzNTIzNjQ5OC8",
+      "title": "How ‘Tuner’ Used Sound Design to Give Viewers the Experience of Hyperacusis — Watch",
+      "description": "At IndieWire's Craft Roundtables, Johnnie Burn explained how the film introduced its protagonist's condition as a \"superpower\" before gradually revealing the toll it takes on him.",
+      "url": "https://www.indiewire.com/features/craft/tuner-sound-design-craft-roundtables-1235236498/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7606.jpg?w=650",
+      "publishedAt": "2026-12-15T02:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-mEtMTIzNTIzNTYyMi8",
       "title": "Netflix’s Box Office Test Run Still Has a Lot to Prove in Its Commitment to Theaters",
@@ -76,6 +124,18 @@
       "category": "Movies"
     },
     {
+      "id": "guardian-1tb3ZpZS10cmFpbGVy",
+      "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+      "description": "Jamie Dornan, Kate Winslet, Anya Taylor-Joy and Ian McKellen star in the Andy Serkis-directed adventure taking place before Peter Jackson’s original trilogy The Lord of the Rings is further down the path toward a big-screen return as Warner Bros has released the first teaser for next year’s The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis . Serkis, of course, played Gollum, the indelibly sniveling former possessor of Sauron’s ring, in Peter Jackson’s film trilogy. The new trailer , released on Monday, sees Serkis reprise his role alongside Ian McKellen as Gandalf, Elijah Wood as Frodo, and Lee Pace as Thranduil. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+      "image": "https://i.guim.co.uk/img/media/5a0a300de63c1db44a676ae773f259c667191508/941_0_2142_1716/master/2142.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f2b3cd9da52f6c3fb1c64714575b5c8c",
+      "publishedAt": "2026-12-14T18:18:35.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Trailers"
+    },
+    {
       "id": "indiewire-cy0xMjM1MjM2MjI3Lw",
       "title": "‘The Hunt for Gollum’ Trailer: Andy Serkis Directs Kate Winslet and Anya Taylor-Joy in the Latest ‘Lord of the Rings’ Movie",
       "description": "The missing episode, of sorts, inside \"The Lord of the Rings\" will soon storm into theaters with wise hobbit Kate Winslet and elf warrior Anya Taylor-Joy.",
@@ -97,6 +157,18 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-cy1hcnRzLWNlbnRyZQ",
+      "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+      "description": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&A with its director, Yousef Alhelou A UK arts charity has apologised for cancelling the screening of a documentary about life in Gaza earlier this year. The Midlands Arts Centre (Mac) was due to screen The Phoenix of Gaza, a documentary by the Palestinian film-maker Yousef Alhelou, in April 2026. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+      "image": "https://i.guim.co.uk/img/media/db63a903dba39ba32d7bf08142f48ad5e81623b2/765_0_3584_2870/master/3584.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5255eeb8a5aaf8be857859c5e6045a68",
+      "publishedAt": "2026-12-14T16:13:50.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -184,30 +256,6 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-XBvc3NpYmxlLWxvdmU",
-      "title": "Best films of 2026 in the UK: No 5 – Possible Love",
-      "description": "Lee Chang-dong’s seventh feature is an eclectic exploration of what happens when people are both let down by the world and encounter its understated delights Share your top five films of the year​ on socials with our handy template The best films of 2026 in the UK More on the best culture of 2026 Midway through Possible Love, a woman describes the thrill of participating in a worker’s strike with a fervour immediately familiar to anyone who has been pulled into a movement larger than themselves. She recalls the heartfelt solidarity and feeling of equality; the party-like atmosphere; the collective joy which held glimmers of utopia. Everyone really did believe, she recalls, that “a better world was coming soon”. It did not come: minutes later, we see newsreel-style footage of the tragic end, as riot police storm the grounds. The euphoria of the strike was followed by a painful year of mass layoffs, suicides, broken friendships, betrayals and recriminations. This sad protracted aftermath has piqued the interest of one of Possible Love’s protagonists, a director who is making a documentary about the state of labour in South Korea today. She comes from a wealthy background; her subjects do not. As she and her husband grow close to a couple dealing with the fallout of redundancy, Lee uses these two couples to tell a story about worker’s rights, inequality and the love we share in unstable times, nested in a meta-query about the ethics of capturing the pain of others. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/best-films-of-2026-in-the-uk-no-5-possible-love",
-      "image": "https://i.guim.co.uk/img/media/d586d66f95cba042b513cae8df52d24ccb423585/787_0_2594_2076/master/2594.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2b8162328f4c33330f6e7670785453b",
-      "publishedAt": "2026-12-14T06:00:26.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-C13ZWFwb24tZmlsbXM",
-      "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
-      "description": "Often appearing as a henchman, Leong garnered the nickname ‘most killed man in Hollywood’ for roles in 80s and 90s action blockbusters The actor, stuntman and martial artist Al Leong, whose credits include Lethal Weapon, Die Hard, Bill & Ted’s Excellent Adventure and Big Trouble in Little China, has died aged 74. Leong died at a medical facility in Burbank, California of complications from a recent stroke, according to a family spokesperson who confirmed his death to the Hollywood Reporter . Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
-      "image": "https://i.guim.co.uk/img/media/ef6f7d472648f8f0e22e61d2bcea8410aa95d2a5/0_0_2636_2107/master/2636.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b670b65ab017ad0d0aed43011b4b4e8",
-      "publishedAt": "2026-12-14T01:48:59.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
       "description": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
@@ -244,30 +292,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-eS0xMjM1MjM2MDA0Lw",
-      "title": "‘My Body Had to Do Some Unthinkable Things’: Aaron Taylor-Johnson on the Hypothermia, Full-Frontal Nudity, and Starvation Required to Make ‘Werwulf’",
-      "description": "When even Robert Eggers warns you that his script might be too dark for you, it's a sign that you're getting into something serious.",
-      "url": "https://www.indiewire.com/features/interviews/aaron-taylor-johnson-interview-werwulf-nudity-1235236004/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC008.jpg?w=650",
-      "publishedAt": "2026-12-12T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VzLTEyMzUyMzU5Njcv",
-      "title": "Is ‘Artificial’ More Nail-Biting Thriller Than Sam Altman Biopic? Los Angeles Premiere Leaves Audiences Unsettled",
-      "description": "Luca Guadagnino's portrait of the AI bubble's origins couldn't be more timely. Reactions at the LA premiere were surprising.",
-      "url": "https://www.indiewire.com/awards/consider-this/luca-guadagnino-artificial-premiere-oscar-chances-1235235967/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/EC1_0200_XzuFFOVe.jpg?w=650",
-      "publishedAt": "2026-12-11T21:49:04.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
       "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
       "description": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to come Imagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like. Actually, you don’t have to imagine too much, because this is essentially the position the studio finds itself in this week following a heartfelt appeal by the directors of the upcoming Avengers: Doomsday, Joe and Anthony Russo, for fans not to spoil the movie . Fair enough, you might think; it is never fun to discover your favourite movie character has been killed off before it starts. The problem here is that Marvel seems determined to throw us as many spoilers as possible. The Russos have a track record with this stuff: they didn’t want anyone to spoil the fact that Robert Downey Jr’s Iron Man got killed off in Avengers: Endgame. Quentin Tarantino issued an open letter asking audiences at Cannes to keep the plot of 2019’s Once Upon a Time … in Hollywood to themselves. In fact, the history of directors telling us not to ruin the film for everyone else goes back at least as far as Psycho in 1960, for which Alfred Hitchcock made it part of the publicity campaign itself. “Please don’t give away the ending,” he implored audiences. “It’s the only one we have.” Continue reading...",
@@ -298,30 +322,6 @@
       "url": "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video",
       "image": "https://i.guim.co.uk/img/media/677dbb910c550b758bbd3adfcf08b9e61e00f5d2/188_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=35edb5e6142c01094b4d9c309c56ea98",
       "publishedAt": "2026-12-10T14:22:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-VuZS1wYXJ0LXRocmVl",
-      "title": "‘I don’t quite understand what’s happening to me’: Robert Pattinson talks about Bond in public for first time",
-      "description": "Asked about the the role at the premiere for Dune: Part Three, the actor discussed the whirlwind of segueing from Batman to 007 – and only keeping it a secret for 20 minutes Robert Pattinson has spoken to the media for the first time about being cast as 007, saying: “It’s so beyond my imagination.” Pattinson was responding to reporters’ questions before the UK premiere of Dune: Part Three, in which he plays villainous shape-shifter Scytale. Pattinson told the BBC that “it doesn’t really feel real yet” as he is still working on the sequel to the hit superhero film The Batman, which is now in production in the UK. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three",
-      "image": "https://i.guim.co.uk/img/media/677dbb910c550b758bbd3adfcf08b9e61e00f5d2/299_66_1130_904/master/1130.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=714ac1cae485ba8233bf27e628d96a35",
-      "publishedAt": "2026-12-10T14:20:49.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-2UtMjAyNy1saW5ldXA",
-      "title": "Keira Knightley, Connor Storrie and Amanda Seyfried lead 2027 Sundance lineup",
-      "description": "Festival moves to Boulder, Colorado, featuring 107 films including actors such as Melissa McCarthy and Daniel Radcliffe World premieres of films including Keira Knightley, Connor Storrie and Amanda Seyfried will head up next year’s Sundance film festival . The long-running celebration of independent cinema will be moving to Boulder, Colorado , for the first edition outside Utah. A total of 107 films will premiere representing 42 countries. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup",
-      "image": "https://i.guim.co.uk/img/media/34f0f8ab74e9c2711693efffab44ea2c58d30a5e/0_620_4525_3617/master/4525.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01b43be37a47213c46b2f6acc4a03f15",
-      "publishedAt": "2026-12-09T17:00:04.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
