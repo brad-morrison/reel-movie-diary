@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:35:41.154Z",
+  "generatedAt": "2026-12-16T00:43:23.104Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 1
+      "articles": 2
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,150 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-XMtMTIzNTIzNjcyOS8",
+      "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic",
+      "description": "At IndieWire's recent Craft Roundtables, Willie Burton illustrated how nothing worth doing is ever easy.",
+      "url": "https://www.indiewire.com/features/craft/the-odyssey-sound-mixing-craft-roundtables-1235236729/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7391.jpg?w=650",
+      "publishedAt": "2026-12-15T23:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-ci1kb2N0b3ItZG9vbQ",
+      "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+      "description": "Ridiculous plot lurches and borderline gibberish storylines means that the new Avengers saga is a hollow, MacGuffin-stuffed misfire They’re back … for another risk-free, zero-jeopardy spectacular in a massive Marvel megamovie, a weightless, frictionless epic on the theme of parental angst. It is also a projected box office cash-bonanza for which we can only paraphrase the apocryphal words of digital entrepreneur Sean Parker: “A billion dollars isn’t cool; you know what’s cool? More than a billion dollars.” Seven years after the dizzying and undoubtedly energising superherofest Avengers: Endgame , a film that summoned its own momentum and made its delirious destruction-climax plausible on its own crazy terms (because deadpan silliness has always been the key Marvel superpower), everyone has simply returned (or reassembled) for what the recent Spider-Man film called a brand new day. Yet the title has another ending vibe. Perhaps the next one will be called Avengers: This Really Is It and the one after that Avengers: Seriously, Finito. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+      "image": "https://i.guim.co.uk/img/media/9fb758d17d3b4121147a3104b0e4aaee99a0b137/1177_168_1440_1153/master/1440.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=f80a7dc953781e80688d30a988d5d08e",
+      "publishedAt": "2026-12-15T23:00:21.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-dy0xMjM1MjM2NjEzLw",
+      "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+      "description": "The MCU hits rock bottom with a hideous and dramatically incoherent movie that begins the difficult process of trying to correct for the mega-franchise's streaming era.",
+      "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-6.01.41-PM.png?w=650",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-XItMTIzNTIyOTc4My8",
+      "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters",
+      "description": "Director Steph Green tells IndieWire about the holistic approach that can make directing young actors so rewarding.",
+      "url": "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/NUP_207480_00165.jpg?w=650",
+      "publishedAt": "2026-12-15T22:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-WwtMTIzNTIzNjYyMi8",
+      "title": "‘It’s All About Finding the Movie That’s in the Director’s Head’ — Watch IndieWire’s 2026 Film Editing Roundtable",
+      "description": "Editors from seven of 2026's best films broke down the invisible work of assembling what we see on the big screen.",
+      "url": "https://www.indiewire.com/features/craft/craft-roundtables-watch-full-editing-panel-1235236622/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8587.jpg?w=650",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-J5LTEyMzUyMzY1NTMv",
+      "title": "‘Hook’ Turns 35: A Lost Boys Oral History on the Tumultuous Making of Steven Spielberg’s Classic Film",
+      "description": "The cast of the fantasy adventure details its chaotic production, working with Robin Williams and Dustin Hoffman, and why the movie had an unlikely second life.",
+      "url": "https://www.indiewire.com/features/interviews/steven-spielberg-hook-turns-35-lost-boys-oral-history-1235236553/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/MSDHOOK_TR011.jpg?w=650",
+      "publishedAt": "2026-12-15T21:02:20.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Classics"
+    },
+    {
+      "id": "indiewire-5lLTEyMzUyMzY2OTIv",
+      "title": "The Oscar Shortlists Dig New Roads Through the Craft Race",
+      "description": "\"The Odyssey\" shot an arrow through all seven shortlist categories it was eligible for, but \"Digger,\" \"Project Hail Mary,\" and \"Wild Horse Nine\" follow close behind.",
+      "url": "https://www.indiewire.com/awards/predictions/oscar-shortlists-digger-the-odyssey-wild-horse-nine-1235236692/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDDIGG_WB026.jpg?w=650",
+      "publishedAt": "2026-12-15T20:53:52.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-xpeC1kb2N1c2VyaWVz",
+      "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+      "description": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . Emmy-nominated documentarian Allen Hughes will helm the as-yet-untitled project, which will include sit-down interviews with Depp as well as access to his personal archive, including journals, sketches, art and music. Netflix will retain final cut over the series, the outlet reported, citing a knowledgable source. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+      "image": "https://i.guim.co.uk/img/media/8fae26a2b431ec6c2ff4bab8c5d3fe1d0d7d60e6/491_0_4891_3915/master/4891.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0bb146b9cb219ec771b36897ed50910b",
+      "publishedAt": "2026-12-15T20:48:36.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzNjYxNi8",
+      "title": "Oscar Shortlists Reveal Contenders’ Strengths and Weaknesses as ‘The Odyssey’ Dominates with 7 Mentions",
+      "description": "“You Can See Everything” lands on the documentary shortlist of 15, while Germany's critics' fave \"Everytime\" misses the international list of 15.",
+      "url": "https://www.indiewire.com/awards/consider-this/2027-oscar-shortlists-the-odyssey-dominates-7-mentions-1235236616/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDODYS_UV008.jpg?w=650",
+      "publishedAt": "2026-12-15T20:18:10.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM2NTY2Lw",
+      "title": "Oscars Shortlists 2027 Revealed: International Films, Docs, and Crafts Races Advance",
+      "description": "Contenders across 12 categories — from Best International Feature Film to Original Song, Cinematography, Casting, and more — all move forward to the next round of voting, which begins January 11.",
+      "url": "https://www.indiewire.com/awards/results/oscars-shortlists-2027-revealed-international-docs-1235236566/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDODYS_UV019.jpg?w=650",
+      "publishedAt": "2026-12-15T19:06:51.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+      "description": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2bb9/live/4a319ff0-edd1-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-12-15T18:51:50.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-ZS0xMjM1MjM2MDkyLw",
+      "title": "Inside the Stadium-Sized ‘Avengers: Doomsday’ Premiere, Packed with as Many Brands as Superheroes",
+      "description": "3,500+ people gathered at the Intuit Dome in Inglewood, CA to watch the latest Marvel movie on a 100-foot screen inside a basketball arena.",
+      "url": "https://www.indiewire.com/features/general/inside-the-stadium-sized-avengers-doomsday-premiere-1235236092/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2309947168.jpg?w=650",
+      "publishedAt": "2026-12-15T18:35:50.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
@@ -112,90 +256,6 @@
       "category": "Reviews"
     },
     {
-      "id": "indiewire-cy0xMjM1MjM2NTE2Lw",
-      "title": "How ‘Project Hail Mary’ Found Rocky’s ‘Sonic Soul’ — Watch",
-      "description": "At our Craft Roundtables, sound designer and supervising sound editor Erik Aadahl explained how he used music to create the voice for one of 2026's most iconic characters.",
-      "url": "https://www.indiewire.com/features/craft/project-hail-mary-sound-craft-roundtables-1235236516/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7509.jpg?w=650",
-      "publishedAt": "2026-12-15T02:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XMtMTIzNTIzNjQ5OC8",
-      "title": "How ‘Tuner’ Used Sound Design to Give Viewers the Experience of Hyperacusis — Watch",
-      "description": "At IndieWire's Craft Roundtables, Johnnie Burn explained how the film introduced its protagonist's condition as a \"superpower\" before gradually revealing the toll it takes on him.",
-      "url": "https://www.indiewire.com/features/craft/tuner-sound-design-craft-roundtables-1235236498/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7606.jpg?w=650",
-      "publishedAt": "2026-12-15T02:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-mEtMTIzNTIzNTYyMi8",
-      "title": "Netflix’s Box Office Test Run Still Has a Lot to Prove in Its Commitment to Theaters",
-      "description": "\"La Bola Negra\" and \"Cliff Booth\" have had solid results, while \"Ink\" and \"The Mosquito Bowl\" have left much to be desired.",
-      "url": "https://www.indiewire.com/news/box-office/netflix-box-office-test-run-analysis-la-bola-negra-1235235622/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/INK_05484_R.jpg?w=650",
-      "publishedAt": "2026-12-14T21:45:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-dy0xMjM1MjM2MTc0Lw",
-      "title": "How Martin McDonagh Seeks Human Moments, from ‘Six Shooter’ to Oscar Contender ‘Wild Horse Nine’",
-      "description": "Known for his often violent and transgressive dark comedies, McDonagh explains to IndieWire how the emotional beats make his heart sing.",
-      "url": "https://www.indiewire.com/awards/consider-this/martin-mcdonagh-wild-horse-nine-interview-1235236174/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108WGUY.jpg?w=650",
-      "publishedAt": "2026-12-14T20:32:21.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VzLTEyMzUyMzU2Mjcv",
-      "title": "2026 Critics Survey: The Best Movies of the Year, According to 94 Critics from Around the World",
-      "description": "Our quorum of experts hails from five continents, and they saw everything .",
-      "url": "https://www.indiewire.com/features/best-of/best-movies-of-2026-critics-poll-best-films-performances-1235235627/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/you-can-see.webp?w=650",
-      "publishedAt": "2026-12-14T19:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-XgtMTIzNTIzNjIwOC8",
-      "title": "Even Before ‘The Iron Giant’ and ‘The Incredibles,’ Brad Bird Dreamed of Making ‘Ray Gunn’",
-      "description": "The two-time Oscar winner once expected his retro-futurist detective noir story to be his first feature film. The filmmaker tells IndieWire how, almost thirty years later, the out-of-this-world adventure has finally arrived.",
-      "url": "https://www.indiewire.com/features/interviews/brad-bird-making-ray-gunn-before-iron-giant-the-incredibles-netflix-1235236208/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDRAGU_ZX018.jpg?w=650",
-      "publishedAt": "2026-12-14T19:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-ZC0xMjM1MjM2MTI5Lw",
-      "title": "‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World?",
-      "description": "The unquenchable appetite audiences once had for comic book movies is a post-9/11 phenomenon, but after COVID, they may no longer meet the moment.",
-      "url": "https://www.indiewire.com/news/analysis/avengers-doomsday-may-box-office-do-superheroes-matter-covid-1235236129/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-6.01.41-PM.png?w=650",
-      "publishedAt": "2026-12-14T18:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-1tb3ZpZS10cmFpbGVy",
       "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
       "description": "Jamie Dornan, Kate Winslet, Anya Taylor-Joy and Ian McKellen star in the Andy Serkis-directed adventure taking place before Peter Jackson’s original trilogy The Lord of the Rings is further down the path toward a big-screen return as Warner Bros has released the first teaser for next year’s The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis . Serkis, of course, played Gollum, the indelibly sniveling former possessor of Sauron’s ring, in Peter Jackson’s film trilogy. The new trailer , released on Monday, sees Serkis reprise his role alongside Ian McKellen as Gandalf, Elijah Wood as Frodo, and Lee Pace as Thranduil. Continue reading...",
@@ -206,30 +266,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Trailers"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM2MjI3Lw",
-      "title": "‘The Hunt for Gollum’ Trailer: Andy Serkis Directs Kate Winslet and Anya Taylor-Joy in the Latest ‘Lord of the Rings’ Movie",
-      "description": "The missing episode, of sorts, inside \"The Lord of the Rings\" will soon storm into theaters with wise hobbit Kate Winslet and elf warrior Anya Taylor-Joy.",
-      "url": "https://www.indiewire.com/news/trailers/the-hunt-for-gollum-trailer-andy-serkis-lord-of-the-rings-1235236227/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/THFG-T1-0047.jpg?w=650",
-      "publishedAt": "2026-12-14T18:02:13.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM2MjA5Lw",
-      "title": "Slamdance Unveils 2027 Lineup; Half of Films from Female and LGBTQ+ Directors",
-      "description": "The festival takes place in Los Angeles in February and will feature films that include an \"It\" cast reunion and movies featuring Michael Shannon, Veronika Slowikowska, and more.",
-      "url": "https://www.indiewire.com/news/festivals/slamdance-2027-lineup-films-female-lgbtq-directors-1235236209/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/02/Slamdance-2025-Audience-Award-Winners-Grand-Jury-Award-Winners-Festival-Wide-Award-Winners-and-Honorable-Mentions-.jpg?w=650",
-      "publishedAt": "2026-12-14T16:42:24.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "guardian-cy1hcnRzLWNlbnRyZQ",
@@ -268,16 +304,16 @@
       "category": "Classics"
     },
     {
-      "id": "guardian-LWNvbmFuLW9icmllbg",
-      "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
-      "description": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports , there was no argument between them and his younger brother Nick, who is set to go on trial for their murder in 2027. In an interview with NBC , Reiner said, referring to the day his parents’ bodies were discovered: “The first day of my new life happened on December 14th, 2025.” Reiner and Singer Reiner had attended a Christmas party with Nick Reiner at Conan O’Brien’s house on the evening of 13 December, where it was suggested Nick’s “erratic” behaviour had resulted in a “heated argument” between him and his father. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
-      "image": "https://i.guim.co.uk/img/media/95e34384afe0c0a139607d0223c434a9d7ca241d/93_0_2679_2142/master/2679.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=46f8982eaa56b460f3263d51dd8ac6ae",
-      "publishedAt": "2026-12-14T12:25:52.000Z",
+      "id": "guardian-C13ZWFwb24tZmlsbXM",
+      "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+      "description": "Often appearing as a henchman, Leong garnered the nickname ‘most killed man in Hollywood’ for roles in 80s and 90s action blockbusters The actor, stuntman and martial artist Al Leong, whose credits include Lethal Weapon, Die Hard, Bill & Ted’s Excellent Adventure and Big Trouble in Little China, has died aged 74. Leong died at a medical facility in Burbank, California of complications from a recent stroke, according to a family spokesperson who confirmed his death to the Hollywood Reporter . Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+      "image": "https://i.guim.co.uk/img/media/ef6f7d472648f8f0e22e61d2bcea8410aa95d2a5/0_0_2636_2107/master/2636.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b670b65ab017ad0d0aed43011b4b4e8",
+      "publishedAt": "2026-12-14T01:48:59.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Classics"
+      "category": "Movies"
     },
     {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
@@ -290,30 +326,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Trailers"
-    },
-    {
-      "id": "guardian-HJleS1nb2xpZ2h0bHk",
-      "title": "Two new rival films reflect enduring fascination with Audrey Hepburn",
-      "description": "Feature dramas – one in post-production and the other in development – tell ‘completely different stories’ about Hollywood star Two rival feature films about Audrey Hepburn are being made by some of the industry’s foremost film-makers more than 30 years after the screen idol’s death. Ashok Amritraj, the Indian-American former tennis player who became one of Hollywood’s biggest producers, is now in post-production on Dinner with Audrey, in which the star is portrayed by Thomasin McKenzie, the New Zealand actor whose performances have been described as subtle yet soulful. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/11/new-rival-audrey-hepburn-films-dinner-with-audrey-golightly",
-      "image": "https://i.guim.co.uk/img/media/b06c14510c50f8d1f5a629a0dbfc4bb887e59080/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6c1ec45aea7ee3a4b4ac233cc5ad33e7",
-      "publishedAt": "2026-12-11T12:41:39.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-C1yZXZlYWwtdmlkZW8",
-      "title": "'I didn't take that many!': Robert Pattinson reacts to job theft memes after Bond reveal – video",
-      "description": "The actor laughed off social media posts that joked he was being cast in every big Hollywood project and taking other actors' work, as he promoted Dune: Part Three at the London premiere. Pattinson told reporters he had yet to process being cast as the next James Bond, saying the decision was 'beyond [his] imagination'. He was announced in November as the latest actor to take the role of the British secret agent, succeeding Daniel Craig Continue reading...",
-      "url": "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video",
-      "image": "https://i.guim.co.uk/img/media/677dbb910c550b758bbd3adfcf08b9e61e00f5d2/188_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=35edb5e6142c01094b4d9c309c56ea98",
-      "publishedAt": "2026-12-10T14:22:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-y1ibGFjay1jaW5lbWE",
