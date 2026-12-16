@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:43:23.104Z",
+  "generatedAt": "2026-12-16T06:33:26.888Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-by1wcm9zZWN1dG9ycw",
+      "title": "Best films of 2026 in the UK: No 3 – Two Prosecutors",
+      "description": "Tone and mood are constantly at odds in the Ukrainian director’s Stalin-era drama, making for a movie that is harrowing and hilarious, often at the same time The best films of 2026 in the UK More on the best culture of 2026 The tone of a film and its mood are not necessarily the same. In Sergei Loznitsa’s deliciously dissonant masterpiece Two Prosecutors , the two are consistently at odds, like misaligned magnets. The Ukrainian director’s Soviet-era drama starts seriously down in the dumps, plunging us into the middle of the darkest night of the human soul – but also brimming with hope that change will come. It ends full of songs and jokes, with a smile on its face – and in no uncertain terms that everything is doomed. In 1937, at the height of the Stalinist terror, young district prosecutor Kornyev (Aleksandr Kuznetsøv), inspects a prison facility in Bryansk. He is here because he has received a mysterious letter, written in blood on a piece of misshapen cardboard. Authored by one Stepniak, a former senior party member now high-security prisoner, it alleges that the Soviet Union’s secret police, NKVD, is using the legal system to torture and murder an entire generation of party faithfuls like him. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/best-films-of-2026-in-the-uk-no-3-two-prosecutors",
+      "image": "https://i.guim.co.uk/img/media/97ce38214f1868e7b782441430764a71a861b7dd/45_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=67d87d458e39d9990165af3d3ec51d3b",
+      "publishedAt": "2026-12-16T06:00:31.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-XMtMTIzNTIzNjcyOS8",
       "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic",
@@ -290,18 +302,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-C1ibG9ja2J1c3Rlci0",
-      "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
-      "description": "‘K3G’ is one of India’s biggest ever blockbusters and retains a devoted audience. Director Karan Johar reflects on a different era of Indian cinema, and a story of fathers and sons he regrets is still relevant Karan Johar has not seen Kabhi Khushi Kabhie Gham for 25 years. The star-studded Bollywood film debuted at No 3 in the UK in December 2001 (behind Harry Potter and The Lord of the Rings) and has acquired nothing short of juggernaut status since. While visiting London to celebrate the film’s 25th anniversary, Johar confesses that he never watches his films and now plans to finally revisit “K3G” (as true fans know it, or Sometimes Happy Sometimes Sad in translation) for the first time since its release. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
-      "image": "https://i.guim.co.uk/img/media/15952184590f592c9e42ab546365484f1ef89792/130_0_2170_1736/master/2170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fed69fba45c94bcf1a64642c36a00648",
-      "publishedAt": "2026-12-14T12:36:45.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "guardian-C13ZWFwb24tZmlsbXM",
