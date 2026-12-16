@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:33:26.888Z",
+  "generatedAt": "2026-12-16T12:30:53.080Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,16 +16,40 @@
   },
   "articles": [
     {
-      "id": "guardian-by1wcm9zZWN1dG9ycw",
-      "title": "Best films of 2026 in the UK: No 3 – Two Prosecutors",
-      "description": "Tone and mood are constantly at odds in the Ukrainian director’s Stalin-era drama, making for a movie that is harrowing and hilarious, often at the same time The best films of 2026 in the UK More on the best culture of 2026 The tone of a film and its mood are not necessarily the same. In Sergei Loznitsa’s deliciously dissonant masterpiece Two Prosecutors , the two are consistently at odds, like misaligned magnets. The Ukrainian director’s Soviet-era drama starts seriously down in the dumps, plunging us into the middle of the darkest night of the human soul – but also brimming with hope that change will come. It ends full of songs and jokes, with a smile on its face – and in no uncertain terms that everything is doomed. In 1937, at the height of the Stalinist terror, young district prosecutor Kornyev (Aleksandr Kuznetsøv), inspects a prison facility in Bryansk. He is here because he has received a mysterious letter, written in blood on a piece of misshapen cardboard. Authored by one Stepniak, a former senior party member now high-security prisoner, it alleges that the Soviet Union’s secret police, NKVD, is using the legal system to torture and murder an entire generation of party faithfuls like him. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/16/best-films-of-2026-in-the-uk-no-3-two-prosecutors",
-      "image": "https://i.guim.co.uk/img/media/97ce38214f1868e7b782441430764a71a861b7dd/45_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=67d87d458e39d9990165af3d3ec51d3b",
-      "publishedAt": "2026-12-16T06:00:31.000Z",
+      "id": "guardian-8tMy10aGUtaW52aXRl",
+      "title": "Best movies of 2026 in the US: No 3 – The Invite",
+      "description": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best movies of 2026 in the US More on the best culture of 2026 It’s been a year of splashy Imax spectacle (the super-sized format has broken box office records) but it’s also been one of notable, mostly one-location chamber pieces. In either adapting plays or emulating their sense of intimacy, film-makers have long been plagued with accusations of their work being too “stagey” and, admittedly, some have felt lazy and airless enough to warrant it. But this year we enjoyed Ian McKellen and Michaela Coel sparring in Steven Soderbergh’s wonderful art world comedy The Christophers ; Allison Janney and Andrew Rannells tackling grief with rare texture in Miss You, Love You ; and Helen Mirren nearly tearing chunks off Alden Ehrenreich in the almost thriller A Talent for Murder . The greatest example, though, came right at the start of the year, premiering to one of the most electric reactions I’ve ever experienced at a festival – a buzz of audible approval that’s continued right through to the Oscar race. That’s not something actor turned director Olivia Wilde has recently been used to – the gorgeously made yet awfully stupid thriller Don’t Worry Darling quickly became a laughing stock not long after its Venice unveiling – but she went from toast of Sundance to queen of Hollywood with her follow-up, the sharply funny and exquisitely observed couples-night-gone-wrong comedy The Invite. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
+      "image": "https://i.guim.co.uk/img/media/9f11a7de08c874cffcbd3ae6730722c4f03de2ac/756_0_3589_2873/master/3589.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=976958bb1223dbb0b391b8ff90f75c49",
+      "publishedAt": "2026-12-16T12:00:38.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
+    },
+    {
+      "id": "guardian-cy1oaXMtZGVzdGlueQ",
+      "title": "Sergei Loznitsa: ‘Did Navalny believe dying in prison was his destiny?’",
+      "description": "Two Prosecutors, the latest drama by Sergei Loznitsa, is our No 3 film of the year . The Ukrainian director discusses Stalinism, Putin’s Russia and Navalny’s return from exile The best films of 2026 in the UK More on the best culture of 2026 Two Prosecutors is set in the middle of the Great Terror, when Stalin’s regime arrested more than 1.5 million people and executed hundreds of thousands. Why is that moment in history still relevant today? What happened in the Soviet Union in 1937 is still relevant in 2026 because nothing has happened in Russia to change the system that was put in place then. On the contrary: the same system continues to be recreated and rebuilt. Today, people are still arrested and sentenced by Russian courts for no reason other than that they have stated truthful facts. Russian TV this year saw the premiere of a new series that portrayed Stalin as a hero and a great leader. In spite of all the historical information about Stalin’s cruel rule, Russians have not managed to develop an alternative system of government. Everything keeps coming back. It may not be fascism, but it’s headed in a similar direction. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/sergei-loznitsa-did-navalny-believe-dying-in-prison-was-his-destiny",
+      "image": "https://i.guim.co.uk/img/media/9aa2abb1d8af4098dfe1a9c51e9c57ac09dc23bc/177_0_3096_2477/master/3096.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1eab20f8dbc5b4854bca92247cdd99e0",
+      "publishedAt": "2026-12-16T07:19:32.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+      "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-16T04:54:22.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Reviews"
     },
     {
       "id": "indiewire-XMtMTIzNTIzNjcyOS8",
@@ -172,18 +196,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-      "description": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
-      "url": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/118c/live/47b3ce00-f8ae-11f1-a177-cdd300155b36.jpg",
-      "publishedAt": "2026-12-15T18:00:45.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-ZS0xMjM1MjM2NTQ1Lw",
       "title": "The Only Acceptable Amount of AI in Scriptwriting Is Zero",
       "description": "A new study makes it clear that Gen Z finds \"brainstorming\" and \"research\" work with AI just as unacceptable as having an LLM spit out a script.",
@@ -304,16 +316,28 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-C13ZWFwb24tZmlsbXM",
-      "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
-      "description": "Often appearing as a henchman, Leong garnered the nickname ‘most killed man in Hollywood’ for roles in 80s and 90s action blockbusters The actor, stuntman and martial artist Al Leong, whose credits include Lethal Weapon, Die Hard, Bill & Ted’s Excellent Adventure and Big Trouble in Little China, has died aged 74. Leong died at a medical facility in Burbank, California of complications from a recent stroke, according to a family spokesperson who confirmed his death to the Hollywood Reporter . Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
-      "image": "https://i.guim.co.uk/img/media/ef6f7d472648f8f0e22e61d2bcea8410aa95d2a5/0_0_2636_2107/master/2636.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b670b65ab017ad0d0aed43011b4b4e8",
-      "publishedAt": "2026-12-14T01:48:59.000Z",
+      "id": "guardian-C1ibG9ja2J1c3Rlci0",
+      "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
+      "description": "‘K3G’ is one of India’s biggest ever blockbusters and retains a devoted audience. Director Karan Johar reflects on a different era of Indian cinema, and a story of fathers and sons he regrets is still relevant Karan Johar has not seen Kabhi Khushi Kabhie Gham for 25 years. The star-studded Bollywood film debuted at No 3 in the UK in December 2001 (behind Harry Potter and The Lord of the Rings) and has acquired nothing short of juggernaut status since. While visiting London to celebrate the film’s 25th anniversary, Johar confesses that he never watches his films and now plans to finally revisit “K3G” (as true fans know it, or Sometimes Happy Sometimes Sad in translation) for the first time since its release. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
+      "image": "https://i.guim.co.uk/img/media/15952184590f592c9e42ab546365484f1ef89792/130_0_2170_1736/master/2170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fed69fba45c94bcf1a64642c36a00648",
+      "publishedAt": "2026-12-14T12:36:45.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
+      "category": "Classics"
+    },
+    {
+      "id": "guardian-LWNvbmFuLW9icmllbg",
+      "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+      "description": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports , there was no argument between them and his younger brother Nick, who is set to go on trial for their murder in 2027. In an interview with NBC , Reiner said, referring to the day his parents’ bodies were discovered: “The first day of my new life happened on December 14th, 2025.” Reiner and Singer Reiner had attended a Christmas party with Nick Reiner at Conan O’Brien’s house on the evening of 13 December, where it was suggested Nick’s “erratic” behaviour had resulted in a “heated argument” between him and his father. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+      "image": "https://i.guim.co.uk/img/media/95e34384afe0c0a139607d0223c434a9d7ca241d/93_0_2679_2142/master/2679.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=46f8982eaa56b460f3263d51dd8ac6ae",
+      "publishedAt": "2026-12-14T12:25:52.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
     },
     {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
@@ -386,30 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-dXQtcmVkLWNhcnBldA",
-      "title": "‘Zendaya knows I can be a little unhinged’: super-stylist Law Roach on fame, burnout and his best red-carpet moments",
-      "description": "Roach dressed the biggest A-listers in Hollywood, from Ariana Grande to Céline Dion. Then he became a star in his own right. He talks about the pain and pleasure of his ‘service job’ and why he tried and failed to retire ‘Being a stylist is sometimes a thankless business,” says Law Roach. The self-proclaimed “image architect” is on a mission to redistribute power in fashion. At Monday’s Fashion Awards where he presented the award for model of the year, he had stuffed the table he curated for the fashion retailer Asos with not just celebrities but stylists too. “I wanted to use this opportunity to highlight them,” he says. “Because one, I am a stylist; and two, I know how much work goes into a big carpet.” Of course “stylist” is a misnomer. True, Roach is currently “ stylist in residence ” for the retailer Asos, and rose to fame dressing A-listers such as Zendaya, Céline Dion, Anne Hathaway, Ariana Grande and Jennifer Hudson. He’s put archive pieces centre stage and popularised so-called method dressing, in which actors channel their film roles in their looks – see Zendaya in tennis-ball heels while promoting Challengers in 2024. According to Launchmetrics , a platform that measures “media impact value”, Zendaya’s appearance in a Schiaparelli couture dress for the London premiere of The Odyssey, which Roach styled, generated $21.9m for the fashion label in one week. But at some point this decade – he can’t say when “because it’s so crazy” – Roach became the talent himself. Continue reading...",
-      "url": "https://www.theguardian.com/fashion/2026/dec/02/zendaya-unhinged-stylist-law-roach-fame-burnout-red-carpet",
-      "image": "https://i.guim.co.uk/img/media/61b342260a3d980c8d4ce221a73c7acb5cc1cf38/2176_3269_6403_5122/master/6403.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=463b435b848ac83fc885aa555015b586",
-      "publishedAt": "2026-12-02T10:00:28.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-ZS1tb3ZpZS1icmFuZA",
-      "title": "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
-      "description": "One of the shooting stars of Britain’s swinging 60s, the Alfie star, who has died aged 93, was an actor with unmatched charm and an utterly distinctive vocal delivery • ‘I spent 90 minutes with Michael Caine three years ago. It taught me a lot about love’ • A life in pictures – gallery • Latest updates Michael Caine was an icon of British and Hollywood cinema: his face, voice and style formed a Warhol print of pure celebrity, an unmistakable movie legend brand name. What Jean Gabin did for the French, what Humphrey Bogart did for America, Michael Caine did for England. Caine was a hardworking actor who had come up through repertory theatre, a working-class Londoner who throughout his life had to endure condescending and inaccurate newspaper profiles calling him a “cockney”. Caine never quite lost the suspicion that there were snobs in the UK movie and media world who would never accept him and often recalled that his big break, in the movie Zulu , came about because the American film-maker Cy Endfield asked him if he could do a posh officer-type and he said yes; a British director, Caine would say, would never have let him play against type. Amusingly, one of Caine’s last great cameos was in the thriller Tenet by Christopher Nolan, in which he played a drawling establishment type who meets John David Washington for lunch at the Reform club; Washington complains that the Brits think they have a monopoly on snobbery and Caine purrs: “No, more of a controlling interest.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
-      "image": "https://i.guim.co.uk/img/media/6286c6d14884130678f64687608ba16d4005caba/0_0_2461_1477/master/2461.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=39cf340a2cdcd0f34eeb0b053afb91b6",
-      "publishedAt": "2026-12-01T17:17:29.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "guardian-cm9vZ2UtZGlja2Vucw",
