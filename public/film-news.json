@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:30:53.080Z",
+  "generatedAt": "2026-12-16T18:27:28.811Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,12 +16,108 @@
   },
   "articles": [
     {
-      "id": "guardian-8tMy10aGUtaW52aXRl",
-      "title": "Best movies of 2026 in the US: No 3 – The Invite",
-      "description": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best movies of 2026 in the US More on the best culture of 2026 It’s been a year of splashy Imax spectacle (the super-sized format has broken box office records) but it’s also been one of notable, mostly one-location chamber pieces. In either adapting plays or emulating their sense of intimacy, film-makers have long been plagued with accusations of their work being too “stagey” and, admittedly, some have felt lazy and airless enough to warrant it. But this year we enjoyed Ian McKellen and Michaela Coel sparring in Steven Soderbergh’s wonderful art world comedy The Christophers ; Allison Janney and Andrew Rannells tackling grief with rare texture in Miss You, Love You ; and Helen Mirren nearly tearing chunks off Alden Ehrenreich in the almost thriller A Talent for Murder . The greatest example, though, came right at the start of the year, premiering to one of the most electric reactions I’ve ever experienced at a festival – a buzz of audible approval that’s continued right through to the Oscar race. That’s not something actor turned director Olivia Wilde has recently been used to – the gorgeously made yet awfully stupid thriller Don’t Worry Darling quickly became a laughing stock not long after its Venice unveiling – but she went from toast of Sundance to queen of Hollywood with her follow-up, the sharply funny and exquisitely observed couples-night-gone-wrong comedy The Invite. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
-      "image": "https://i.guim.co.uk/img/media/9f11a7de08c874cffcbd3ae6730722c4f03de2ac/756_0_3589_2873/master/3589.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=976958bb1223dbb0b391b8ff90f75c49",
-      "publishedAt": "2026-12-16T12:00:38.000Z",
+      "id": "indiewire-cy0xMjM1MjMwOTQ1Lw",
+      "title": "Frederick Wiseman’s Complete Filmography to Be Streamed on Criterion Channel",
+      "description": "His films ranging from \"Titicut Follies\" in 1967 through \"State Legislature\" in 2007 have all been restored in 4K by Zipporah Films.",
+      "url": "https://www.indiewire.com/news/general-news/frederick-wiseman-complete-works-distributed-janus-films-1235230945/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2025/01/PBDFRWI_EC003_cbf0a7.jpg?w=650",
+      "publishedAt": "2026-12-16T18:19:58.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Classics"
+    },
+    {
+      "id": "indiewire-XItMTIzNTIyOTYxNy8",
+      "title": "Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You’d Think",
+      "description": "Exclusive: Watch the trailer for \"First Date New York,\" starring Elsie Fisher and Max Isaacs, as director Andrew Wonder shares the unique process behind the first Meta-glasses-shot feature to be distributed theatrically.",
+      "url": "https://www.indiewire.com/features/interviews/first-date-new-york-meta-glasses-trailer-1235229617/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/FDNY_-4.jpeg?w=650",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzNjg3NS8",
+      "title": "‘La Bola Negra’ and ‘The Debut’ Lead 2027 SCL Awards Nominations",
+      "description": "The 2027 SCL Awards will be held on February 4, 2027, in Los Angeles, California.",
+      "url": "https://www.indiewire.com/awards/results/the-odyssey-la-bola-negra-scl-awards-nominations-1235236875/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Guitarricadelafuente.jpg?w=650",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-F5LTEyMzUyMzY2NTUv",
+      "title": "Forget ‘Avengers: Doomsday’ — Did Comic Book Movies Peak with ‘Catwoman’?",
+      "description": "In the latest installment of \"The Correct Opinion,\" we look at the unjustly maligned 2004 Halle Berry vehicle and ask: isn't it better than most of what has come since?",
+      "url": "https://www.indiewire.com/features/commentary/catwoman-halle-berry-better-than-avengers-doomsday-1235236655/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2021/12/catwoman.png?w=650",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-HMtMTIzNTIzNjg2Ni8",
+      "title": "The Golden Globes Is Getting Its Own Restaurant Week in the Lead Up to 2027 Awards Show",
+      "description": "The first annual Golden Globes Restaurant Week will take place from Monday, January 4, 2027, through Sunday, January 10, 2027 in Beverly Hills.",
+      "url": "https://www.indiewire.com/awards/industry/golden-globes-restaurant-week-2027-awards-1235236866/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P103LL0I.jpg?w=650",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-Zy0xMjM1MjM2ODQwLw",
+      "title": "2027 Casting Awards Reveal Nominations for ‘Wild Horse Nine,’ ‘The Debut,’ ‘Club Kid’",
+      "description": "Bob the Drag Queen, Jeff Hiller, and Nick Mohammed will host the Casting Society of America's awards ceremony on February 18th.",
+      "url": "https://www.indiewire.com/awards/results/2027-artios-awards-nominations-casting-1235236840/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDDEBU_EC034.jpg?w=650",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-lzLTEyMzUyMzY1OTkv",
+      "title": "‘Dao’ Trailer: Alain Gomis’ West African Family Epic Is Already One of Next Year’s Most Acclaimed Movies",
+      "description": "Exclusive: Janus Films opens the Berlinale and NYFF festival favorite — a metafiction hybrid set around a wedding and a memorial — in theaters starting February 19.",
+      "url": "https://www.indiewire.com/news/trailers/dao-trailer-alain-gomis-1235236599/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/35867id__0000_Layer-1_w1600.jpg?w=650",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-ZC10aGUtd2FyZG9iZQ",
+      "title": "The lion, the witch and the Woodbine: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+      "description": "The three-time Oscar winner seemed superb casting for Narnia’s supreme monarch in Greta Gerwig’s The Magician’s Nephew. And then the trailer was released To look at Greta Gerwig’s forthcoming adaptation of The Magician’s Nephew is to see one potential pitfall after another. It is based on a book that has never been adapted for screen before, partly because everyone stops caring about Narnia around the time of The Voyage of the Dawn Treader and partly because the whole thing is a heavy-handed religious allegory. It contains a plot about an amateur magician desperately wanting to have sex with a genocidal interdimensional entity. The book’s big climax – and do look away if you want to avoid spoilers – is a small boy trying to decide whether to steal a piece of fruit or not. However, what The Magician’s Nephew does have, its one big plus that makes it even slightly familiar to fans of The Lion, The Witch and The Wardrobe, is Aslan. And better yet, Gerwig has cast Meryl Streep as Aslan’s voice. This is a no-brainer, the sort of move that should make Netflix executives breathe a sigh of relief. After all, if you’ve got the best actor in the world playing literature’s pre-eminent Jesus lion, you know that you’re in safe hands. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+      "image": "https://i.guim.co.uk/img/media/146640e128bff19624c2bf689b1bf07828e6e70b/0_0_1440_1152/master/1440.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=809b4a5437ecfec6cdc60e9a55ca6c26",
+      "publishedAt": "2026-12-16T15:05:22.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-94LW9mZmljZS1oaXRz",
+      "title": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
+      "description": "While The Odyssey and Spider-Man might have ruled up top, Hollywood’s huge comeback year also saw a wide variety of record-breaking hits As Hollywood kept hoping and praying for the box office to truly return post-pandemic, it had seemed like the strategy was to mindlessly throw money at the problem. More sequels! Bigger explosions! Nostalgia to the rescue! It paid off now and then, with Spider-Man: No Way Home and Top Gun: Maverick the first two $1bn hits after 2020, but it was an expensive and limited way of thinking and greenlighting – and it wasn’t enough to entirely energise an audience less naturally predisposed to consider going to the cinema on a regular basis. But then 2026 happened. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits",
+      "image": "https://i.guim.co.uk/img/media/9d87559a9bc164a0e6b52f2b2c85e2710228bada/354_0_3543_2835/master/3543.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=175508338c29904c6c01c4f8d37c1c7d",
+      "publishedAt": "2026-12-16T14:13:04.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
@@ -124,21 +220,9 @@
       "category": "Classics"
     },
     {
-      "id": "indiewire-5lLTEyMzUyMzY2OTIv",
-      "title": "The Oscar Shortlists Dig New Roads Through the Craft Race",
-      "description": "\"The Odyssey\" shot an arrow through all seven shortlist categories it was eligible for, but \"Digger,\" \"Project Hail Mary,\" and \"Wild Horse Nine\" follow close behind.",
-      "url": "https://www.indiewire.com/awards/predictions/oscar-shortlists-digger-the-odyssey-wild-horse-nine-1235236692/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDDIGG_WB026.jpg?w=650",
-      "publishedAt": "2026-12-15T20:53:52.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-xpeC1kb2N1c2VyaWVz",
       "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
-      "description": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . Emmy-nominated documentarian Allen Hughes will helm the as-yet-untitled project, which will include sit-down interviews with Depp as well as access to his personal archive, including journals, sketches, art and music. Netflix will retain final cut over the series, the outlet reported, citing a knowledgable source. Continue reading...",
+      "description": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . The Emmy-nominated documentarian Allen Hughes will helm the as-yet-untitled project, which will include sit-down interviews with Depp as well as access to his personal archive, including journals, sketches, art and music. Netflix will retain final cut over the series, the outlet reported, citing a knowledgable source. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
       "image": "https://i.guim.co.uk/img/media/8fae26a2b431ec6c2ff4bab8c5d3fe1d0d7d60e6/491_0_4891_3915/master/4891.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0bb146b9cb219ec771b36897ed50910b",
       "publishedAt": "2026-12-15T20:48:36.000Z",
@@ -146,30 +230,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzNjYxNi8",
-      "title": "Oscar Shortlists Reveal Contenders’ Strengths and Weaknesses as ‘The Odyssey’ Dominates with 7 Mentions",
-      "description": "“You Can See Everything” lands on the documentary shortlist of 15, while Germany's critics' fave \"Everytime\" misses the international list of 15.",
-      "url": "https://www.indiewire.com/awards/consider-this/2027-oscar-shortlists-the-odyssey-dominates-7-mentions-1235236616/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDODYS_UV008.jpg?w=650",
-      "publishedAt": "2026-12-15T20:18:10.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM2NTY2Lw",
-      "title": "Oscars Shortlists 2027 Revealed: International Films, Docs, and Crafts Races Advance",
-      "description": "Contenders across 12 categories — from Best International Feature Film to Original Song, Cinematography, Casting, and more — all move forward to the next round of voting, which begins January 11.",
-      "url": "https://www.indiewire.com/awards/results/oscars-shortlists-2027-revealed-international-docs-1235236566/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDODYS_UV019.jpg?w=650",
-      "publishedAt": "2026-12-15T19:06:51.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -181,54 +241,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjM2MDkyLw",
-      "title": "Inside the Stadium-Sized ‘Avengers: Doomsday’ Premiere, Packed with as Many Brands as Superheroes",
-      "description": "3,500+ people gathered at the Intuit Dome in Inglewood, CA to watch the latest Marvel movie on a 100-foot screen inside a basketball arena.",
-      "url": "https://www.indiewire.com/features/general/inside-the-stadium-sized-avengers-doomsday-premiere-1235236092/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2309947168.jpg?w=650",
-      "publishedAt": "2026-12-15T18:35:50.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjM2NTQ1Lw",
-      "title": "The Only Acceptable Amount of AI in Scriptwriting Is Zero",
-      "description": "A new study makes it clear that Gen Z finds \"brainstorming\" and \"research\" work with AI just as unacceptable as having an LLM spit out a script.",
-      "url": "https://www.indiewire.com/news/general-news/joe-carnahan-bad-boy-5-ai-comments-gen-z-study-spark-debate-1235236545/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2024/06/DF-23377_r-H-2024.webp?w=650",
-      "publishedAt": "2026-12-15T17:53:16.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-9uLTEyMzUyMzU5MzMv",
-      "title": "He Wanted to Use AI to Bring James Dean Back to the Movies — Then His World Fell Apart",
-      "description": "How a controversial film featuring a digital version of a movie icon collapsed due to public blowback, the Russia-Ukraine War, and COVID.",
-      "url": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2024/04/MSDREWI_EC026_b1e718.jpg?w=650",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-bS0xMjM1MjM2NTIzLw",
-      "title": "‘Avengers: Doomsday’ Mixed First Reactions: Downey Is a ‘Home Run’ in ‘Darker’ MCU Epic, but Others Slam Movie as ‘Bad Filmmaking’",
-      "description": "Opinion is divided over whether the superhero sequel is \"awesome\" and an \"emotional roller coaster\" or \"feels like someone asked AI to make a new version of 'Infinity War.'\" Let the debate rage!",
-      "url": "https://www.indiewire.com/news/breaking-news/avengers-doomsday-first-reactions-downey-praised-darker-marvel-film-1235236523/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-6.56.28-AM.png?w=650",
-      "publishedAt": "2026-12-15T12:05:09.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -254,18 +266,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-Y2hyaXN0LXJldmlldw",
-      "title": "Zero AD: The Birth of Christ review – more life in a child’s nativity play than in this New Testament origins story",
-      "description": "Solemn biblical drama from the faith-based studio behind Sound of Freedom features Jim Caviezel as a panto-villain Herod and Ben Mendelsohn as the devil The nativity play of any infant school in the land is likely to offer more dynamic performances of Joseph and Mary than this solemn biblical drama, whose musical soundtrack keeps giving us a keening Middle Eastern variation on the carol O Come, O Come, Emmanuel. The film is about the birth of Christ and King Herod’s Massacre of the Innocents; it is directed and co-written by Alejandro Monteverde for the faith-oriented production and distribution company Angel, which also released Monteverde’s child-trafficking thriller Sound of Freedom . Mary is torpidly played by Deva Cassel, the daughter of Monica Bellucci and Vincent Cassel, and Australian actor Jamie Ward is a dull Joseph. Gael García Bernal phones in a cameo as Mary’s father Joachim. The couple realise that Mary has become pregnant without benefit of clergy or sexual congress, and Mary tremulously explains to her intended that she has had a divine visitation (not shown on screen) explaining why this is. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
-      "image": "https://i.guim.co.uk/img/media/b58c828de8d0b8c6738be38cb9d3790703e5fb9e/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=fc3c6bd38e28961a76db511022b61ad8",
-      "publishedAt": "2026-12-15T06:30:13.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "guardian-2VlLWV2ZXJ5dGhpbmc",
