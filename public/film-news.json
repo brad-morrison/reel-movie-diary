@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:27:28.811Z",
+  "generatedAt": "2026-12-17T00:40:44.061Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 2
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-nMtMTIzNTIzNDYzOS8",
+      "title": "Hollywood Is Trying to Bring Movies Back to LA. Why Is It Still Failing the Indie Filmmakers Who Never Left?",
+      "description": "Two local filmmakers had to pay nearly $45,000 getting permission to document a high school baseball team displaced by the Palisades Fire — almost as much as their crew payroll. IndieWire asked why.",
+      "url": "https://www.indiewire.com/features/interviews/los-angeles-film-permits-high-costs-indie-filmmakers-1235234639/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/1.jpg?w=650",
+      "publishedAt": "2026-12-16T23:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-XktMTIzNTIzNjc1My8",
+      "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
+      "description": "The certification for screenings of \"Avengers: Doomsday\" has been a boon for theaters who need extra support and branding for their PLF screens.",
+      "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-6.56.28-AM.png?w=650",
+      "publishedAt": "2026-12-16T21:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+      "publishedAt": "2026-12-16T21:27:42.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-jgtMTIzNTIzNzA3OC8",
+      "title": "‘Jimmy Kimmel Live!’ Renewed Through May 2028 After ABC Wins Legal Victory Against Trump’s FCC",
+      "description": "The show's one-year extension comes after extensive contract talks with the network and an existential mood around late-night.",
+      "url": "https://www.indiewire.com/news/business/jimmy-kimmel-live-extends-may-2028-1235237078/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2025/06/171623_0420-e1758150269159.jpg?w=650",
+      "publishedAt": "2026-12-16T21:01:34.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "indiewire-cy0xMjM1MjMwOTQ1Lw",
       "title": "Frederick Wiseman’s Complete Filmography to Be Streamed on Criterion Channel",
@@ -26,6 +74,18 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Classics"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "description": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+      "publishedAt": "2026-12-16T18:10:29.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
     },
     {
       "id": "indiewire-XItMTIzNTIyOTYxNy8",
@@ -184,42 +244,6 @@
       "category": "Reviews"
     },
     {
-      "id": "indiewire-XItMTIzNTIyOTc4My8",
-      "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters",
-      "description": "Director Steph Green tells IndieWire about the holistic approach that can make directing young actors so rewarding.",
-      "url": "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/NUP_207480_00165.jpg?w=650",
-      "publishedAt": "2026-12-15T22:45:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-WwtMTIzNTIzNjYyMi8",
-      "title": "‘It’s All About Finding the Movie That’s in the Director’s Head’ — Watch IndieWire’s 2026 Film Editing Roundtable",
-      "description": "Editors from seven of 2026's best films broke down the invisible work of assembling what we see on the big screen.",
-      "url": "https://www.indiewire.com/features/craft/craft-roundtables-watch-full-editing-panel-1235236622/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8587.jpg?w=650",
-      "publishedAt": "2026-12-15T22:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-J5LTEyMzUyMzY1NTMv",
-      "title": "‘Hook’ Turns 35: A Lost Boys Oral History on the Tumultuous Making of Steven Spielberg’s Classic Film",
-      "description": "The cast of the fantasy adventure details its chaotic production, working with Robin Williams and Dustin Hoffman, and why the movie had an unlikely second life.",
-      "url": "https://www.indiewire.com/features/interviews/steven-spielberg-hook-turns-35-lost-boys-oral-history-1235236553/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/MSDHOOK_TR011.jpg?w=650",
-      "publishedAt": "2026-12-15T21:02:20.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Classics"
-    },
-    {
       "id": "guardian-xpeC1kb2N1c2VyaWVz",
       "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
       "description": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . The Emmy-nominated documentarian Allen Hughes will helm the as-yet-untitled project, which will include sit-down interviews with Depp as well as access to his personal archive, including journals, sketches, art and music. Netflix will retain final cut over the series, the outlet reported, citing a knowledgable source. Continue reading...",
@@ -230,18 +254,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
-      "description": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2bb9/live/4a319ff0-edd1-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-15T18:51:50.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
     },
     {
       "id": "guardian-aXN0bWFzLW1vdmllcw",
