@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:40:44.061Z",
+  "generatedAt": "2026-12-17T06:34:19.583Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 4
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-y0yLXRoZS1pbnZpdGU",
+      "title": "Best films of 2026 in the UK: No 2 – The Invite",
+      "description": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best films of 2026 in the UK More on the best culture of 2026 It’s been a year of splashy Imax spectacle (the super-sized format has broken box office records) but it’s also been one of notable, mostly one-location chamber pieces. In either adapting plays or emulating their sense of intimacy, film-makers have long been plagued with accusations of their work being too “stagey” and, admittedly, some have felt lazy and airless enough to warrant it. But this year we enjoyed Ian McKellen and Michaela Coel sparring in Steven Soderbergh’s wonderful art world comedy The Christophers ; Allison Janney and Andrew Rannells tackling grief with rare texture in Miss You, Love You ; and Helen Mirren nearly tearing chunks off Alden Ehrenreich in the almost thriller A Talent for Murder . The greatest example, though, came right at the start of the year, premiering to one of the most electric reactions I’ve ever experienced at a festival – a buzz of audible approval that’s continued right through to the Oscar race. That’s not something actor turned director Olivia Wilde has recently been used to – the gorgeously made yet awfully stupid thriller Don’t Worry Darling quickly became a laughing stock not long after its Venice unveiling – but she went from toast of Sundance to queen of Hollywood with her follow-up, the sharply funny and exquisitely observed couples-night-gone-wrong comedy The Invite. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
+      "image": "https://i.guim.co.uk/img/media/da41eaf649a37e55a95895b0c333b685694df850/618_0_2698_2160/master/2698.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=113226eedc7364c15132c12b51145b95",
+      "publishedAt": "2026-12-17T06:00:05.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-FpLTEyMzUyMzcxNzYv",
+      "title": "‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film",
+      "description": "Toho Co. is releasing the movie in Japanese theaters in 2027, with a North American rollout from Crunchyroll in the works.",
+      "url": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P114OD0H.jpg?w=650",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "indiewire-XMtMTIzNTIzNzI5OC8",
+      "title": "How ‘Behemoth!’ Used Sound Design to Make Its Audiences Lean Forward — Watch",
+      "description": "At IndieWire's Craft Roundtables, ADR supervisor and supervising sound editor Margit Pfeiffer also explained how the film's integration of music reversed the traditional post-production process.",
+      "url": "https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7458.jpg?w=650",
+      "publishedAt": "2026-12-17T02:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Robert Pattinson will be 'a rock star James Bond', director says",
+      "description": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c5d8/live/96b01b40-e7fa-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-17T01:07:04.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-nMtMTIzNTIzNDYzOS8",
       "title": "Hollywood Is Trying to Bring Movies Back to LA. Why Is It Still Failing the Indie Filmmakers Who Never Left?",
@@ -208,18 +256,6 @@
       "category": "Reviews"
     },
     {
-      "id": "indiewire-XMtMTIzNTIzNjcyOS8",
-      "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic",
-      "description": "At IndieWire's recent Craft Roundtables, Willie Burton illustrated how nothing worth doing is ever easy.",
-      "url": "https://www.indiewire.com/features/craft/the-odyssey-sound-mixing-craft-roundtables-1235236729/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7391.jpg?w=650",
-      "publishedAt": "2026-12-15T23:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-ci1kb2N0b3ItZG9vbQ",
       "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
       "description": "Ridiculous plot lurches and borderline gibberish storylines means that the new Avengers saga is a hollow, MacGuffin-stuffed misfire They’re back … for another risk-free, zero-jeopardy spectacular in a massive Marvel megamovie, a weightless, frictionless epic on the theme of parental angst. It is also a projected box office cash-bonanza for which we can only paraphrase the apocryphal words of digital entrepreneur Sean Parker: “A billion dollars isn’t cool; you know what’s cool? More than a billion dollars.” Seven years after the dizzying and undoubtedly energising superherofest Avengers: Endgame , a film that summoned its own momentum and made its delirious destruction-climax plausible on its own crazy terms (because deadpan silliness has always been the key Marvel superpower), everyone has simply returned (or reassembled) for what the recent Spider-Man film called a brand new day. Yet the title has another ending vibe. Perhaps the next one will be called Avengers: This Really Is It and the one after that Avengers: Seriously, Finito. Continue reading...",
@@ -229,18 +265,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-dy0xMjM1MjM2NjEzLw",
-      "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-      "description": "The MCU hits rock bottom with a hideous and dramatically incoherent movie that begins the difficult process of trying to correct for the mega-franchise's streaming era.",
-      "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-6.01.41-PM.png?w=650",
-      "publishedAt": "2026-12-15T23:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Reviews"
     },
     {
@@ -278,18 +302,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-2VlLWV2ZXJ5dGhpbmc",
-      "title": "Best films of 2026 in the UK: No 4 – You Can See Everything",
-      "description": "Nathan Fielder’s very meta smash hit about Elizabeth Holmes functions as a metaphor for the times we live in – it questions the very nature of truth itself Share your top five films of the year​ on socials with our handy template The best films of 2026 in the UK More on the best culture of 2026 In a year of box office surprises, perhaps none has been more surprising, nor as closely scrutinised, as the run experienced by You Can See Everything , Lance Oppenheim and Nathan Fielder ’s twisty documentary on disgraced Theranos founder, Elizabeth Holmes. The colossal hype for the surprise A24 project, from rapturous reviews (including my own ) and ironclad spoiler warnings to record-breaking consumer interest – by the time this is published, the film will have certainly cleared $120m at the global box office, a stunning sum for a three-hour non-concert documentary – has at times nearly eclipsed the film itself. The buzz would be off-putting were You Can See Everything not such a worthy subject of attention and collective event-ising – a mind-bending consideration of performance, a formal triumph and a deeply rich text. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/15/best-films-of-2026-in-the-uk-no-4-you-can-see-everything",
-      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/245_0_2107_1686/master/2107.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2411d2d147efc028a349542d5a99c4c0",
-      "publishedAt": "2026-12-15T06:00:13.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "guardian-1tb3ZpZS10cmFpbGVy",
