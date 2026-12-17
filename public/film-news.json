@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:30:11.152Z",
+  "generatedAt": "2026-12-17T18:27:59.666Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 5
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -16,11 +16,83 @@
   },
   "articles": [
     {
+      "id": "indiewire-cy0xMjM1MjM2NzQ4Lw",
+      "title": "‘Quiztopia’ Review: Netflix’s Dystopian Thriller Mimics ‘Squid Game’ Without Matching It",
+      "description": "Based on a 1993 manga, the Japanese-language series is set in an alternate reality where a government-run game show offers winners anything they want. But losers are sentenced to decades of forced labor, and a small group of rebels are scheming to end the game for good.",
+      "url": "https://www.indiewire.com/criticism/shows/quiztopia-review-netflix-new-squid-game-japanese-series-1235236748/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Quiztopia-Netflix-series-Japanese-Squid-Game.jpg?w=650",
+      "publishedAt": "2026-12-17T17:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-m4tMTIzNTIzNzQyMS8",
+      "title": "Sundance Is Bringing Back Its Closing Night Premiere Slot with Greg Kwedar’s ‘Saturn Return’",
+      "description": "The festival will conclude its first-ever Boulder edition with the Netflix film, starring Rachel Brosnahan, Charles Melton, and Will Poulter.",
+      "url": "https://www.indiewire.com/news/festivals/sundance-closing-night-greg-kwedar-saturn-return-1235237421/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Saturn_Return-Still_1-1.jpg?w=650",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzNzAxOC8",
+      "title": "Jack O’Connell on the Embarrassing Research He Did to Play a Sleazy Tabloid Editor in ‘Ink,’ and Getting in Shape for ‘A Quiet Place III’",
+      "description": "The actor gives a career-best performance as the instrument of Rupert Murdoch's revenge on the British class system.",
+      "url": "https://www.indiewire.com/features/interviews/jack-oconnell-ink-a-quiet-place-3-interview-1235237018/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108QRQ6.jpg?w=650",
+      "publishedAt": "2026-12-17T14:09:08.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+      "description": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6e2/live/a38c45f0-f9fc-11f1-8fa1-a54610e984de.jpg",
+      "publishedAt": "2026-12-17T13:22:47.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-5pcy12aWxsZW5ldXZl",
+      "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+      "description": "The director added that his favourite Bond film is Sean Connery’s Thunderball and that Pattinson ‘will have that inner darkness but also the hint of humour in his eyes’ Robert Pattinson will be a “rock star” James Bond says Denis Villeneuve, the director who cast Pattinson in the role for the next film in the 007 series. Villeneuve was speaking on BBC Radio 4’s This Cultural Life on Thursday to promote his current film, Dune: Part Three, and said that Pattinson was “going to be more of the rock’n’roll star [type of Bond]”. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+      "image": "https://i.guim.co.uk/img/media/b4696b9252899a6e91a60ae73d977ac322443d2d/241_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=50059c53bf90fb33b948b1ef2c945f8d",
+      "publishedAt": "2026-12-17T13:08:11.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-ZS0xMjM1MjM2MjIxLw",
+      "title": "‘Unaccustomed Earth’ Review: Netflix’s Cozy Cancer Romance Courts Everyone and No One at Once",
+      "description": "Showrunner Madhuri Shekar remixes Jhumpa Lahiri's 2008 short story collection into one serialized narrative about Indian American families torn apart — and brought back together? — by a dire diagnosis.",
+      "url": "https://www.indiewire.com/criticism/shows/unaccustomed-earth-review-netflix-series-cancer-romance-1235236221/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Unaccustomed-Earth-Netflix-series-Freida-Pinto-as-Parul-and-Sarayu-Blue-as-Ruma.jpg?w=650",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
       "description": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
       "url": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e5f/live/ec92b600-fa0e-11f1-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/20d3/live/f4caca90-fa29-11f1-83aa-1be806eb3ef7.jpg",
       "publishedAt": "2026-12-17T12:17:37.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
@@ -38,18 +110,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
-      "description": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6e2/live/a38c45f0-f9fc-11f1-8fa1-a54610e984de.jpg",
-      "publishedAt": "2026-12-17T10:52:03.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
     },
     {
       "id": "guardian-i1maWxtLW9mLTIwMjY",
@@ -172,18 +232,6 @@
       "category": "Classics"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "description": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
-      "publishedAt": "2026-12-16T18:10:29.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
-    },
-    {
       "id": "indiewire-XItMTIzNTIyOTYxNy8",
       "title": "Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You’d Think",
       "description": "Exclusive: Watch the trailer for \"First Date New York,\" starring Elsie Fisher and Max Isaacs, as director Andrew Wonder shares the unique process behind the first Meta-glasses-shot feature to be distributed theatrically.",
@@ -206,54 +254,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-F5LTEyMzUyMzY2NTUv",
-      "title": "Forget ‘Avengers: Doomsday’ — Did Comic Book Movies Peak with ‘Catwoman’?",
-      "description": "In the latest installment of \"The Correct Opinion,\" we look at the unjustly maligned 2004 Halle Berry vehicle and ask: isn't it better than most of what has come since?",
-      "url": "https://www.indiewire.com/features/commentary/catwoman-halle-berry-better-than-avengers-doomsday-1235236655/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2021/12/catwoman.png?w=650",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-HMtMTIzNTIzNjg2Ni8",
-      "title": "The Golden Globes Is Getting Its Own Restaurant Week in the Lead Up to 2027 Awards Show",
-      "description": "The first annual Golden Globes Restaurant Week will take place from Monday, January 4, 2027, through Sunday, January 10, 2027 in Beverly Hills.",
-      "url": "https://www.indiewire.com/awards/industry/golden-globes-restaurant-week-2027-awards-1235236866/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P103LL0I.jpg?w=650",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-Zy0xMjM1MjM2ODQwLw",
-      "title": "2027 Casting Awards Reveal Nominations for ‘Wild Horse Nine,’ ‘The Debut,’ ‘Club Kid’",
-      "description": "Bob the Drag Queen, Jeff Hiller, and Nick Mohammed will host the Casting Society of America's awards ceremony on February 18th.",
-      "url": "https://www.indiewire.com/awards/results/2027-artios-awards-nominations-casting-1235236840/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDDEBU_EC034.jpg?w=650",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-lzLTEyMzUyMzY1OTkv",
-      "title": "‘Dao’ Trailer: Alain Gomis’ West African Family Epic Is Already One of Next Year’s Most Acclaimed Movies",
-      "description": "Exclusive: Janus Films opens the Berlinale and NYFF festival favorite — a metafiction hybrid set around a wedding and a memorial — in theaters starting February 19.",
-      "url": "https://www.indiewire.com/news/trailers/dao-trailer-alain-gomis-1235236599/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/35867id__0000_Layer-1_w1600.jpg?w=650",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
     },
     {
       "id": "guardian-ZC10aGUtd2FyZG9iZQ",
@@ -290,30 +290,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-      "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-16T04:54:22.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-ci1kb2N0b3ItZG9vbQ",
-      "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-      "description": "Ridiculous plot lurches and borderline gibberish storylines means that the new Avengers saga is a hollow, MacGuffin-stuffed misfire They’re back … for another risk-free, zero-jeopardy spectacular in a massive Marvel megamovie, a weightless, frictionless epic on the theme of parental angst. It is also a projected box office cash-bonanza for which we can only paraphrase the apocryphal words of digital entrepreneur Sean Parker: “A billion dollars isn’t cool; you know what’s cool? More than a billion dollars.” Seven years after the dizzying and undoubtedly energising superherofest Avengers: Endgame , a film that summoned its own momentum and made its delirious destruction-climax plausible on its own crazy terms (because deadpan silliness has always been the key Marvel superpower), everyone has simply returned (or reassembled) for what the recent Spider-Man film called a brand new day. Yet the title has another ending vibe. Perhaps the next one will be called Avengers: This Really Is It and the one after that Avengers: Seriously, Finito. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-      "image": "https://i.guim.co.uk/img/media/9fb758d17d3b4121147a3104b0e4aaee99a0b137/1177_168_1440_1153/master/1440.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=f80a7dc953781e80688d30a988d5d08e",
-      "publishedAt": "2026-12-15T23:00:21.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "guardian-xpeC1kb2N1c2VyaWVz",
