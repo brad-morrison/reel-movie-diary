@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:34:19.583Z",
+  "generatedAt": "2026-12-17T12:30:11.152Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 5
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+      "description": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+      "url": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e5f/live/ec92b600-fa0e-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-17T12:17:37.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-luZS1taWNyb2RyYW1h",
+      "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+      "description": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers. According to Entertainment Weekly , Gable, who died in 1960 aged 59, will appear in a short-form story The King of Hollywood alongside the licensed image of Bettie Page, the celebrated 1950s model, on the Shortical platform. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+      "image": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d011994d4f3eb470cb63345afef7cd30",
+      "publishedAt": "2026-12-17T12:02:40.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+      "description": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6e2/live/a38c45f0-f9fc-11f1-8fa1-a54610e984de.jpg",
+      "publishedAt": "2026-12-17T10:52:03.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-i1maWxtLW9mLTIwMjY",
+      "title": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
+      "description": "The actor-director of the dinner-party comedy talks about audience appetite for risk, taking inspiration from Steven Spielberg’s Jaws and receiving seven Golden Globe nominations We’re speaking on the day The Invite has received seven Golden Globe nominations. How has the acclaim changed your sense of the film? The Invite was a project nobody thought would be anything. So it continues to give me this extraordinary sense of accomplishment and excitement. It feels like the greatest piece of evidence to support the idea that if you focus on the process rather than the result, you will understand what the definition of success is – which goes so far beyond any kind of accolade. It’s the kind of lesson that people try to tell you your whole career. But it’s the first time I’ve really understood what it means. Is that kind of process-driven logic anathema in the industry ? It is. This industry makes it very difficult to experiment, because in order to make anything there seems to have to be this sort of guarantee. For the most part, in order to get the money, you usually have to have pre-sold some sort of guarantee that means that you can’t really be&nbsp;creatively free. You are making it for a result because in order to [make it], you’ve had to have promised something. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
+      "image": "https://i.guim.co.uk/img/media/4efe0d29af5a85b4164287d7d08e15b2c0ee28df/442_0_4509_3607/master/4509.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc6596cb53f1f7e09a4f5520ca96dca9",
+      "publishedAt": "2026-12-17T06:50:16.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "guardian-y0yLXRoZS1pbnZpdGU",
       "title": "Best films of 2026 in the UK: No 2 – The Invite",
@@ -56,7 +104,7 @@
       "title": "Robert Pattinson will be 'a rock star James Bond', director says",
       "description": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
       "url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c5d8/live/96b01b40-e7fa-11f1-a094-5fdc692f3e33.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ddba/live/06d10500-fa08-11f1-83aa-1be806eb3ef7.jpg",
       "publishedAt": "2026-12-17T01:07:04.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
@@ -88,18 +136,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
-      "publishedAt": "2026-12-16T21:27:42.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-jgtMTIzNTIzNzA3OC8",
       "title": "‘Jimmy Kimmel Live!’ Renewed Through May 2028 After ABC Wins Legal Victory Against Trump’s FCC",
       "description": "The show's one-year extension comes after extensive contract talks with the network and an existential mood around late-night.",
@@ -109,6 +145,18 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-GVuc2t5eS1iaW9waWM",
+      "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+      "description": "Actor will reunite with I, Tonya director Craig Gillespie for fourth time to portray Ukrainian president Volodymyr Zelenskyy is getting the Hollywood biopic treatment, with Sebastian Stan set to star in an upcoming film on the Ukrainian president. The project, first revealed by the Hollywood Reporter , reunites the Supergirl director Craig Gillespie with Stan, who just two years ago played Zelenskyy’s rival Donald Trump in the 2024 drama The Apprentice. Gillespie and Stan previously worked together on the 2017 Tonya Harding biopic I, Tonya , the 2022 limited series Pam & Tommy , in which Stan played rocker Tommy Lee, and the 2023 GameStop feature Dumb Money. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+      "image": "https://i.guim.co.uk/img/media/e86add1a22f807700a59f3f2d15beea5bdf12eb0/0_0_1500_1200/master/1500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=274e80b9346b04c61eab9f76c8ccdfef",
+      "publishedAt": "2026-12-16T20:21:28.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
       "category": "TV"
     },
     {
@@ -209,7 +257,7 @@
     },
     {
       "id": "guardian-ZC10aGUtd2FyZG9iZQ",
-      "title": "The lion, the witch and the Woodbine: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+      "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
       "description": "The three-time Oscar winner seemed superb casting for Narnia’s supreme monarch in Greta Gerwig’s The Magician’s Nephew. And then the trailer was released To look at Greta Gerwig’s forthcoming adaptation of The Magician’s Nephew is to see one potential pitfall after another. It is based on a book that has never been adapted for screen before, partly because everyone stops caring about Narnia around the time of The Voyage of the Dawn Treader and partly because the whole thing is a heavy-handed religious allegory. It contains a plot about an amateur magician desperately wanting to have sex with a genocidal interdimensional entity. The book’s big climax – and do look away if you want to avoid spoilers – is a small boy trying to decide whether to steal a piece of fruit or not. However, what The Magician’s Nephew does have, its one big plus that makes it even slightly familiar to fans of The Lion, The Witch and The Wardrobe, is Aslan. And better yet, Gerwig has cast Meryl Streep as Aslan’s voice. This is a no-brainer, the sort of move that should make Netflix executives breathe a sigh of relief. After all, if you’ve got the best actor in the world playing literature’s pre-eminent Jesus lion, you know that you’re in safe hands. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
       "image": "https://i.guim.co.uk/img/media/146640e128bff19624c2bf689b1bf07828e6e70b/0_0_1440_1152/master/1440.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=809b4a5437ecfec6cdc60e9a55ca6c26",
@@ -280,30 +328,6 @@
       "category": "TV"
     },
     {
-      "id": "guardian-aXN0bWFzLW1vdmllcw",
-      "title": "Bah humbug! Why are there no great Christmas films any more?",
-      "description": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home Alone, are hard to find A quick scroll through the charts provided by the major streaming services reveals exactly what you’d expect in the month of December: Christmas movies everywhere. What’s most striking, though, is the relatively narrow release window that dominates these charts. Some outlying classics reach back to the late 80s and early 90s (Home Alone; Christmas Vacation), and a few newer productions sneak in (like the recent Dwayne Johnson/Chris Evans caper Red One). But most of the perennials hail specifically from the mid-2000s – movies like The Polar Express, The Holiday, The Family Stone, the live-action version of How the Grinch Stole Christmas, Elf, Bad Santa and Love Actually. Those last three actually all came out within weeks of each other in 2003, probably the most impressive Christmas movie bumper crop since the subgenre’s 1940s heyday (which saw the release of mega-replayed titles like It’s a Wonderful Life and Miracle on 34th Street, as well as near-perfect Christmas romcoms like Christmas in Connecticut and The Shop Around the Corner). More contemporary Christmas output certainly isn’t hurting for volume; Hallmark has a sometimes-literal cottage industry dedicated to cranking out holiday-themed, movie-shaped objects and splashier Christmas movies have started to make it back into multiplexes after a pandemic-era absence. But the ubiquity of cheap straight-to-cable-or-streaming movies combined with the occasional presence of a swole-Santa movie like Red One or The Man with the Bag really drives home the question of why new Christmas classics are so few and far between these days. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
-      "image": "https://i.guim.co.uk/img/media/05a3a5994c9783bbb777b18855f2ebca26f0ebc4/385_0_2230_1784/master/2230.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=f0a2fb2dfd05c258c95a354fa236c804",
-      "publishedAt": "2026-12-15T10:00:19.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
-    },
-    {
-      "id": "guardian-C1jYW1lcm9uLWRpYXo",
-      "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
-      "description": "Nancy Meyers’ cosy seasonal romance is about new beginnings, the thrill of escape and the possibility of change. We speak to the real-life Kate Winslets and Cameron Diazs who threw caution to the wind Twenty years ago, two lonely, dissatisfied women stumbled into a clunky, early 00s online chatroom and spontaneously agreed to trade homes for the Christmas holidays. Nancy Meyers’ romance film The Holiday may look a little dated today, but the fantasy at its core – of escape, of throwing caution to the wind and spending time walking around in someone else’s shoes (and on someone else’s floorboards) – is still just as inspiring as it was two decades ago. After all, what Brit would say no to a few nights in a palatial gadget-ridden oasis like Amanda’s Los Angeles mansion? And what American wouldn’t want to spend a cosy Christmas in Iris’s crumbling, quaint Surrey cottage? Especially if a twinkly Jude Law were thrown in as part of the deal? In the 20 years since The Holiday first landed in cinemas, the home exchange industry has boomed. “The number of members tripled on the platform within a year of the film,” says Emmanuel Arnaud, co-founder and co-CEO of HomeExchange, the company featured in the film. “It really helped the company grow – to this day it helps the company grow.” There were only a few thousand homes on the website in 2006 when the film was released. Now there are more than 500,000. “Last year, 2.3 million people travelled thanks to us,” he says. A new generation of intrepid travellers have also been inspired by the film and begun using social media platforms such as TikTok to find their perfect home-swap match. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
-      "image": "https://i.guim.co.uk/img/media/3ec06b0ec77a87e7d996cde950d573b28a0dac94/521_0_3574_2858/master/3574.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=07a1406ca562b82e08b35f19eb367760",
-      "publishedAt": "2026-12-15T07:00:15.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-1tb3ZpZS10cmFpbGVy",
       "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
       "description": "Jamie Dornan, Kate Winslet, Anya Taylor-Joy and Ian McKellen star in the Andy Serkis-directed adventure taking place before Peter Jackson’s original trilogy The Lord of the Rings is further down the path toward a big-screen return as Warner Bros has released the first teaser for next year’s The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis . Serkis, of course, played Gollum, the indelibly sniveling former possessor of Sauron’s ring, in Peter Jackson’s film trilogy. The new trailer , released on Monday, sees Serkis reprise his role alongside Ian McKellen as Gandalf, Elijah Wood as Frodo, and Lee Pace as Thranduil. Continue reading...",
@@ -346,18 +370,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
       "image": "https://i.guim.co.uk/img/media/15952184590f592c9e42ab546365484f1ef89792/130_0_2170_1736/master/2170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fed69fba45c94bcf1a64642c36a00648",
       "publishedAt": "2026-12-14T12:36:45.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
-    },
-    {
-      "id": "guardian-LWNvbmFuLW9icmllbg",
-      "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
-      "description": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer Reiner, their son Jake has said, contrary to initial reports , there was no argument between them and his younger brother Nick, who is set to go on trial for their murder in 2027. In an interview with NBC , Reiner said, referring to the day his parents’ bodies were discovered: “The first day of my new life happened on December 14th, 2025.” Reiner and Singer Reiner had attended a Christmas party with Nick Reiner at Conan O’Brien’s house on the evening of 13 December, where it was suggested Nick’s “erratic” behaviour had resulted in a “heated argument” between him and his father. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
-      "image": "https://i.guim.co.uk/img/media/95e34384afe0c0a139607d0223c434a9d7ca241d/93_0_2679_2142/master/2679.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=46f8982eaa56b460f3263d51dd8ac6ae",
-      "publishedAt": "2026-12-14T12:25:52.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
