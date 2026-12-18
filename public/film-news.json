@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:34:18.637Z",
+  "generatedAt": "2026-12-18T12:31:29.656Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 4
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-dGhlLXllYXItMjAyNg",
+      "title": "And the 2026 Braddies go to … Peter Bradshaw’s film picks of the year",
+      "description": "Now that the Guardian’s film team have revealed their favourite flick of 2026 , here are our chief critic’s musings and personal preferences – in no particular order • More on the best culture of 2026 • Read more about the best films of 2026 Once again, I offer my personal awards, the “Braddies”, in a series of Top 10 category lists – the individual entries appearing in no significant order – for films that had UK theatrical releases in this calendar year. These personal choices are quite distinct from Guardian Film’s best-of-year countdowns. They are for best film, director, actor and supporting actor, actress and supporting actress, directorial debut, cinematographer, screenplay and the film most likely to be overlooked by the boomer mainstream media (or MSM). The biggest (or, at least, brashest) films news this year was Jeff Bezos’s Amazon MGM finally – finally – choosing its James Bond just at (or beyond) the point when we had all stopped caring. It is to be the very estimable and interesting British star Robert Pattinson who, at the age of 40, now dons the tux and the Rolex. Nearer 50, he will re-enter a post-007 world of darkly comic character roles – the sort of roles, in fact, that he’s been doing recently. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
+      "image": "https://i.guim.co.uk/img/media/7d3ad0f60f34706c28ef0aba12efcbfd3dee0092/149_64_2191_1752/master/2191.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=152af80280b9f2302e1ea23717b98694",
+      "publishedAt": "2026-12-18T10:00:05.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
     {
       "id": "guardian-1uby0xLW1pbm90YXVy",
       "title": "Best films of 2026 in the UK: No 1 – Minotaur",
@@ -44,7 +56,7 @@
       "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
       "description": "The Colombian-American actor rode the zeitgeist in 2026, starring in Christopher Nolan’s smash hit and the record-breaking GTA VI. He discusses partying hard, fighting for Latin representation and coming to blows with Patrick Swayze One man connects the two biggest pop-culture smashes of 2026 – and even he can’t quite believe it. “It’s so incongruous that I’m in The Odyssey and Grand Theft Auto VI ,” says John Leguizamo, sipping tea in the bar of a London hotel and wearing a black leather jacket half-zipped over a grey turtleneck. The 66-year-old actor, born in Bogotá, Colombia, and raised in Queens, New York City, has his son to thank for persuading him to take a role in the video game, which made $3.8bn on its first day . “They don’t pay you well. But he said: ‘Dad, it’s the coolest thing ever!’” Leguizamo, who is more of a Tetris man himself, supplies the voice of a phone-in radio agony uncle. “I&nbsp;give out relationship advice while you drive the car and kill people,” he says helpfully. His son might have steered him toward the GTA universe, but Leguizamo didn’t need any convincing to play Eumaeus, the devoted servant and dog-sitter pining for his master, Odysseus (Matt Damon), in Christopher Nolan’s Homeric blockbuster, which has grossed $1.8bn and counting. “I think Eumaeus is the most important role of my life,” he says. “He’s the most loyal character in western literature. For Chris to see the depth of my humanity and vulnerability is beautiful, because I’m usually playing either the killer or the cool guy or the jerk.” Or all three in the case of his lapel-grabbing turn as Benny Blanco, the motor-mouthed whippersnapper in Brian De Palma’s 1993 gangster classic Carlito’s Way. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
-      "image": "https://i.guim.co.uk/img/media/077ad37046a474740c6ff407a20ffca0d9c9eede/0_905_5464_4369/master/5464.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7e581ccb54d6cdd378d3225559249f8d",
+      "image": "https://i.guim.co.uk/img/media/077ad37046a474740c6ff407a20ffca0d9c9eede/0_712_5044_4037/master/5044.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5029c030f14e68aeaeecf99090a70766",
       "publishedAt": "2026-12-18T05:00:02.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
@@ -85,6 +97,18 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
+      "publishedAt": "2026-12-18T00:42:47.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -250,18 +274,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
       "image": "https://i.guim.co.uk/img/media/4efe0d29af5a85b4164287d7d08e15b2c0ee28df/442_0_4509_3607/master/4509.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc6596cb53f1f7e09a4f5520ca96dca9",
       "publishedAt": "2026-12-17T06:50:16.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-y0yLXRoZS1pbnZpdGU",
-      "title": "Best films of 2026 in the UK: No 2 – The Invite",
-      "description": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best films of 2026 in the UK More on the best culture of 2026 It’s been a year of splashy Imax spectacle (the super-sized format has broken box office records) but it’s also been one of notable, mostly one-location chamber pieces. In either adapting plays or emulating their sense of intimacy, film-makers have long been plagued with accusations of their work being too “stagey” and, admittedly, some have felt lazy and airless enough to warrant it. But this year we enjoyed Ian McKellen and Michaela Coel sparring in Steven Soderbergh’s wonderful art world comedy The Christophers ; Allison Janney and Andrew Rannells tackling grief with rare texture in Miss You, Love You ; and Helen Mirren nearly tearing chunks off Alden Ehrenreich in the almost thriller A Talent for Murder . The greatest example, though, came right at the start of the year, premiering to one of the most electric reactions I’ve ever experienced at a festival – a buzz of audible approval that’s continued right through to the Oscar race. That’s not something actor turned director Olivia Wilde has recently been used to – the gorgeously made yet awfully stupid thriller Don’t Worry Darling quickly became a laughing stock not long after its Venice unveiling – but she went from toast of Sundance to queen of Hollywood with her follow-up, the sharply funny and exquisitely observed couples-night-gone-wrong comedy The Invite. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
-      "image": "https://i.guim.co.uk/img/media/da41eaf649a37e55a95895b0c333b685694df850/618_0_2698_2160/master/2698.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=113226eedc7364c15132c12b51145b95",
-      "publishedAt": "2026-12-17T06:00:05.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
