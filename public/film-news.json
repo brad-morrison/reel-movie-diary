@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:31:29.656Z",
+  "generatedAt": "2026-12-18T18:29:08.034Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 6
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,114 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-TMtMTIzNTIzODA2Ny8",
+      "title": "Box Office: ‘Avengers: Doomsday’ Earns Record-Breaking $75 Million in Previews",
+      "description": "\"Dune: Part Three\" grosses $20 million in previews and early screenings as cinemas brace for a busy weekend.",
+      "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD042-1.jpg?w=650",
+      "publishedAt": "2026-12-18T16:39:27.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-bHl3b29kLW1hcnZlbA",
+      "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
+      "description": "You need a degree in Marvel studies to enjoy its latest superhero outing – but charming sci-fi Project Hail Mary and the refreshingly simple Star Wars: Starfighter are beacons of hope for next year What did we learn about Hollywood and geek cinema in 2026? Among other things, that the perfect Star Wars movie can be sold to audiences with no prior knowledge of Star Wars, while the ultimate Avengers movie demands a postgraduate degree in Marvel studies. That audiences are so terrified of unfamiliar characters that Hollywood needs to bring back Gollum, despite one of the biggest science fiction hits of the year, Project Hail Mary, finding a story new to cinema. And that after years of searching for somebody who knew what to do with Superman, the sensible approach was, apparently, to give him the sack. The curious thing about the lessons of the past year is that no two studios seem to have learned the same ones. Take Marvel, which is now selling superhero movies on the very things that were supposed to be putting people off them. With Avengers: Doomsday , the studio has swallowed great chunks of another cinematic universe, bringing back the original big-screen X-Men to fight alongside Earth’s mightiest heroes. Historians of the Marvel Cinematic Universe may one day conclude that the most consequential event in the history of the multiverse was not Thanos getting his hands on the Infinity Stones, but Disney getting its mitts on 21st Century Fox. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+      "image": "https://i.guim.co.uk/img/media/a74fea17deda08793d7a5edf111e01f1ae8c6841/237_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=744fe04f94d8360b112041883ddede98",
+      "publishedAt": "2026-12-18T15:50:11.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzNTQ2Ny8",
+      "title": "Emmanuel Lubezki Braved Freezing Cold and Remote Locations to Shoot ‘The Revenant’ — but ‘Digger’ Was Even Harder",
+      "description": "The director of photography tells IndieWire about reuniting with his \"Birdman\" and \"Revenant\" director Alejandro G. Iñárritu for their VistaVision epic.",
+      "url": "https://www.indiewire.com/features/craft/emmanuel-lubezki-digger-inarritu-interview-1235235467/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-9.02.20-AM.png?w=650",
+      "publishedAt": "2026-12-18T14:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-F9jYW1wYWlnbj1yc3M",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-18T14:21:37.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-3QtMTIzNTIzNzkxOS8",
+      "title": "Costume Design Guild Award 2027 Nominees Include ‘Project Hail Mary’ Spacesuits and ‘The Odyssey’ Armor",
+      "description": "Nominees in nine film and television categories include \"I Love Boosters,\" \"Wicker,\" \"Widow's Bay,\" and \"The Gilded Age.\"",
+      "url": "https://www.indiewire.com/awards/results/costume-design-guild-awards-nominees-2027-full-list-1235237919/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/06/Benny-Safdie-and-Matt-Damon-in-The-Odyssey.webp?w=650",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-2RheS1yZWFjdGlvbnM",
+      "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+      "description": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie theaters in the US, the multiplex’s 25 screens will be playing as many as 40 different movies. The Empire’s offerings typically encompass wide-release mainstream movies, limited-release indies both high and low-brow, foreign-language films that won’t play anywhere else in New York, and revivals of past favorites. But on Thursday, 17 December after 2pm, 24 out of the 25 screens are playing one of two movies: Avengers: Doomsday or Dune: Part Three . ( The Hunger Games: Sunrise on the Reaping occupies the lone non-Dunesday screen in the five-floor complex, and its main evening show is nearly sold out, in large part because it only has 40 seats.) In an unusual display of big-ticket competition, two sci-fi/fantasy blockbusters-to-be are sharing a prime release date usually reserved for a single megahit like a Star Wars or Avatar movie. Dunesday has arrived. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+      "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/742_0_2612_2092/master/2612.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a6fb6aa97e2730b719dce1d267a2cf37",
+      "publishedAt": "2026-12-18T13:36:46.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM3MzgwLw",
+      "title": "‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs",
+      "description": "In an official spinoff of \"Tulsa King\" and an unofficial continuation of \"Taylor Sheridan Complains About City Folk,\" Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.",
+      "url": "https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Frisco-King-Samuel-L-Jackson-series.jpg?w=650",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-18T12:49:23.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-9vbXNkYXktZHVuZS0z",
+      "title": "‘They’re going to duke it out’: Dunesday on track for huge box office returns",
+      "description": "Early reports suggest excitement is backed up by returns as the latest Marvel movie, Avengers: Doomsday, and the final instalment of the sci-fi epic Dune are released Box office expectations are sky high this weekend as two of the year’s biggest films, Avengers: Doomsday and Dune: Part Three are released near-simultaneously in cinemas, the commercial hype bolstered by the portmanteau-style meme “Dunesday” which, like “Barbenheimer” in 2023, is encouraging moviegoers to embrace both films. Cinemas are hoping that the arrival of the two highly anticipated films will result in the most successful single weekend at the North American box office – a record set in August this year when the release of the hugely popular Spider-Man: Brand New Day overlapped with The Odyssey’s impressive cinema run. Robert Mitchell, director of theatrical insights at box office analysts Gower Street, says he anticipates the rivalry will be friendly and that the two films won’t wreck each other’s prospects. “When you get a big event like this, it expands the market. It becomes kind of a cultural moment that mean: this is the weekend to go to the cinema.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-huge-box-office-returns-avengers-doomsday-dune-3",
+      "image": "https://i.guim.co.uk/img/media/04115da3d0f8f3324f2b91b2510cd91a0ac9d8a0/527_0_4598_3679/master/4598.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=355328213d8aee5b26007e858069af1c",
+      "publishedAt": "2026-12-18T12:12:00.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "guardian-dGhlLXllYXItMjAyNg",
       "title": "And the 2026 Braddies go to … Peter Bradshaw’s film picks of the year",
@@ -90,7 +198,7 @@
     {
       "id": "indiewire-cy0xMjM1MjM3Njk1Lw",
       "title": "The ‘Michael’ Editor Explains How He Kept Audiences Engaged After Losing Half the Movie — Watch",
-      "description": "At IndieWire's recent Craft Roundtables, John Ottoman recalled the legal problems that dramatically changed the movie he thought he was cutting.",
+      "description": "At IndieWire's recent Craft Roundtables, John Ottman recalled the legal problems that dramatically changed the movie he thought he was cutting.",
       "url": "https://www.indiewire.com/features/craft/michael-editor-craft-roundtables-1235237695/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8568.jpg?w=650",
       "publishedAt": "2026-12-18T01:00:00.000Z",
@@ -170,54 +278,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Reviews"
-    },
-    {
-      "id": "indiewire-h0LTEyMzUyMzY4NjQv",
-      "title": "‘Primetime’ Star Skyler Gisondo Didn’t Think It Could Be Like This",
-      "description": "The actor has worked for most of his life, but his supporting turn in the Robert Pattinson-starring hit has earned him a new level of Hollywood attention. He tells IndieWire all about his process, what he learned from Pattinson, and how he's handling everything that's coming next.",
-      "url": "https://www.indiewire.com/awards/consider-this/primetime-star-skyler-gisondo-awards-robert-pattinson-next-1235236864/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDPRIM_EC093-e1797443401261.jpg?w=650",
-      "publishedAt": "2026-12-17T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-aS0xMjM1MjM3NTM3Lw",
-      "title": "‘Dune 3’ Director Denis Villeneuve on Finding His Bond on Arrakis, Anya Taylor-Joy’s ‘Psychotic’ Role, and Frank Herbert’s AI Prescience",
-      "description": "The filmmaker tells IndieWire why \"Dune: Part Three\" was Villeneuve’s most significant adaptation of the books, and why he hopes it's his \"OK Computer.\"",
-      "url": "https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB132.jpg?w=650",
-      "publishedAt": "2026-12-17T19:57:01.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM3NTk4Lw",
-      "title": "Recent Oscar Winner to Launch Best in Short, a Festival Where All 45 Shortlisted Shorts Are Invited",
-      "description": "Exclusive: Producers Sam Rosati and David Breschel (a recent Oscar winner for \"The Singers\") are launching the Best in Short film festival in Ojai, inviting all 45 short films shortlisted for the 2027 Oscars.",
-      "url": "https://www.indiewire.com/news/festivals/best-in-short-2027-invite-45-oscar-shortlisted-shorts-1235237598/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/2266715334.jpg?w=650",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XMtMTIzNTIzNzE5MS8",
-      "title": "How the New Steven Soderbergh 4K Box Set Makes 8 of His Most Daring Films Look and Sound Better Than Ever",
-      "description": "Soderbergh's longtime sound editor, re-recording mixer, and archivist Larry Blake discusses his work remastering seven — with an asterisk — of the director's best movies for the superb new \"Soderbergh's 7*\" 4K UHD boxed set.",
-      "url": "https://www.indiewire.com/features/interviews/steven-soderbergh-4k-box-set-remastered-movies-1235237191/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Schizopolis_Still_01.06.15.15-1.png?w=650",
-      "publishedAt": "2026-12-17T18:52:43.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -316,30 +376,6 @@
       "category": "TV"
     },
     {
-      "id": "guardian-1tb3ZpZS10cmFpbGVy",
-      "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-      "description": "Jamie Dornan, Kate Winslet, Anya Taylor-Joy and Ian McKellen star in the Andy Serkis-directed adventure taking place before Peter Jackson’s original trilogy The Lord of the Rings is further down the path toward a big-screen return as Warner Bros has released the first teaser for next year’s The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis . Serkis, of course, played Gollum, the indelibly sniveling former possessor of Sauron’s ring, in Peter Jackson’s film trilogy. The new trailer , released on Monday, sees Serkis reprise his role alongside Ian McKellen as Gandalf, Elijah Wood as Frodo, and Lee Pace as Thranduil. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
-      "image": "https://i.guim.co.uk/img/media/5a0a300de63c1db44a676ae773f259c667191508/941_0_2142_1716/master/2142.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f2b3cd9da52f6c3fb1c64714575b5c8c",
-      "publishedAt": "2026-12-14T18:18:35.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Trailers"
-    },
-    {
-      "id": "guardian-cy1hcnRzLWNlbnRyZQ",
-      "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
-      "description": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&A with its director, Yousef Alhelou A UK arts charity has apologised for cancelling the screening of a documentary about life in Gaza earlier this year. The Midlands Arts Centre (Mac) was due to screen The Phoenix of Gaza, a documentary by the Palestinian film-maker Yousef Alhelou, in April 2026. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
-      "image": "https://i.guim.co.uk/img/media/db63a903dba39ba32d7bf08142f48ad5e81623b2/765_0_3584_2870/master/3584.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5255eeb8a5aaf8be857859c5e6045a68",
-      "publishedAt": "2026-12-14T16:13:50.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-XN0LWphbWVzLWJvbmQ",
       "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond? | Stuart Heritage",
       "description": "According to Christina Ricci, Pattinson is not sexist. Which is great, but could be a disaster for fans, since James Bond loves chauvinism almost as much as he loves guns Those of us with long enough memories will remember the outcry when Daniel Craig was first named as James Bond in 2005. The cause of the outcry was twofold; first, he had blond hair. Second, a week after his unveiling, Craig gave an interview that led to the Evening Standard running the headline “New Bond: I hate guns.” This was bad, of course, because James Bond absolutely bloody loves guns. He loves guns so much that he literally went to the trouble of obtaining a licence to murder people with them. In every James Bond film, how does James Bond say hello to the audience? That’s right, by shooting them in the face with a gun. But James Bond liking guns and the actor playing James Bond not liking guns caused some cognitive dissonance among fans, which stuck around until the release of Casino Royale. Continue reading...",
@@ -422,18 +458,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Trailers"
-    },
-    {
-      "id": "guardian-dGljcy1mb3ItdGhhdA",
-      "title": "Toby Stephens: ‘I told mum I’d got Coriolanus. She said: “Do you go on antibiotics for that?”’",
-      "description": "The actor on growing up with famous parents, upsetting Lord Snowdon, being a redhead – and what Clint Eastwood said to him on set Having played them, would it be more to your taste to be a spy, a pirate or an astronaut? Mazzini I’d probably prefer to be a pirate. I don’t really fancy being a spy – seems quite grubby. As for an astronaut, I like being on Earth, if not necessarily terra firma. I like being on the planet. Piracy is a rough life, but at least it’s egalitarian and democratic. Before David Tennant became the 10th Doctor , I emailed the BBC suggesting you! Would you have taken the role? bunfacey Yeah, sure. It’s one of those totemic parts. I’d have given it a crack. I’m not sure just emailing the BBC naming who you think should be Doctor Who is always going to work. But thanks for trying. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/03/toby-stephens-i-told-mum-id-got-coriolanus-she-said-do-you-go-on-antibiotics-for-that",
-      "image": "https://i.guim.co.uk/img/media/c1a55873e0908e2df39c0248c3f517ca32283a25/862_220_2972_2377/master/2972.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=944d40c47aa2bea2730abb73c984ead8",
-      "publishedAt": "2026-12-03T15:00:18.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-cm9vZ2UtZGlja2Vucw",
