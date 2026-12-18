@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:27:59.666Z",
+  "generatedAt": "2026-12-18T00:40:20.354Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,6 +16,138 @@
   },
   "articles": [
     {
+      "id": "indiewire-VzLTEyMzUyMzc2NTMv",
+      "title": "How ‘Digger’ Used Sound to Separate Its Two Worlds — Watch",
+      "description": "At IndieWire's recent Craft Roundtables, supervising sound editor Richard King explained the imaginary line between the play-within-a-film and the tactile world that surrounded it.",
+      "url": "https://www.indiewire.com/features/craft/digger-sound-editor-craft-roundtables-1235237653/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7300.jpg?w=650",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dy0xMjM1MjM3NzA0Lw",
+      "title": "The Producers Behind ‘Elsinore’ and ‘A Talent for Murder’ Are Always Ready to Take a Gamble",
+      "description": "The heads of LD Entertainment, led by Mickey Liddell and Pete Shilaimon, have collected Tonys and Oscars. They tell IndieWire how.",
+      "url": "https://www.indiewire.com/awards/industry/producers-elsinore-a-talent-for-murder-oscars-interview-1235237704/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDELSI_UC011.jpg?w=650",
+      "publishedAt": "2026-12-17T22:19:26.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-FkLTEyMzUyMzc1Nzgv",
+      "title": "I Watched 12 Free Episodes of Horrible AI Clark Gable So You Don’t Have to",
+      "description": "Digital Bettie Page asks the King of Hollywood if he gets his news from Reddit in a Christmas microdrama that would like your credit card information.",
+      "url": "https://www.indiewire.com/features/commentary/ai-clark-gable-bettie-page-microdrama-bad-1235237578/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/king-of-hollywood-microdrama.png?w=650",
+      "publishedAt": "2026-12-17T21:11:40.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-jYtMTIzNTIzNzc0MS8",
+      "title": "IndieWire’s ‘Screen Talk’ Podcast Hosts Reveal Their Top 10 Films of 2026",
+      "description": "On the newest episode, co-hosts Anne Thompson and Ryan Lattanzio are unusually aligned about \"Dune: Part Three.\" They also dig into the strikingly \"Digger\"-centric 2027 Academy Awards shortlists.",
+      "url": "https://www.indiewire.com/features/podcast/screen-talk-podcast-top-10-films-2026-1235237741/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/top-10-films.png?w=650",
+      "publishedAt": "2026-12-17T21:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-bi0xMjM1MTk1NDc3Lw",
+      "title": "‘La Gradiva’ Review: Cannes Critics’ Week Winner Is a Wholly Transporting Story of Youth",
+      "description": "Mercifully free of typical high school movie tropes, the teenagers at the heart of Marine Atlan’s film are fully realized people, allowing this stunning work to reach toward the sublime.",
+      "url": "https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/La-Gravida-Courtesy-of-Cannes-Critics-Week.webp?w=650",
+      "publishedAt": "2026-12-17T20:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-h0LTEyMzUyMzY4NjQv",
+      "title": "‘Primetime’ Star Skyler Gisondo Didn’t Think It Could Be Like This",
+      "description": "The actor has worked for most of his life, but his supporting turn in the Robert Pattinson-starring hit has earned him a new level of Hollywood attention. He tells IndieWire all about his process, what he learned from Pattinson, and how he's handling everything that's coming next.",
+      "url": "https://www.indiewire.com/awards/consider-this/primetime-star-skyler-gisondo-awards-robert-pattinson-next-1235236864/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDPRIM_EC093-e1797443401261.jpg?w=650",
+      "publishedAt": "2026-12-17T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-aS0xMjM1MjM3NTM3Lw",
+      "title": "‘Dune 3’ Director Denis Villeneuve on Finding His Bond on Arrakis, Anya Taylor-Joy’s ‘Psychotic’ Role, and Frank Herbert’s AI Prescience",
+      "description": "The filmmaker tells IndieWire why \"Dune: Part Three\" was Villeneuve’s most significant adaptation of the books, and why he hopes it's his \"OK Computer.\"",
+      "url": "https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB132.jpg?w=650",
+      "publishedAt": "2026-12-17T19:57:01.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM3NTk4Lw",
+      "title": "Recent Oscar Winner to Launch Best in Short, a Festival Where All 45 Shortlisted Shorts Are Invited",
+      "description": "Exclusive: Producers Sam Rosati and David Breschel (a recent Oscar winner for \"The Singers\") are launching the Best in Short film festival in Ojai, inviting all 45 short films shortlisted for the 2027 Oscars.",
+      "url": "https://www.indiewire.com/news/festivals/best-in-short-2027-invite-45-oscar-shortlisted-shorts-1235237598/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/2266715334.jpg?w=650",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XMtMTIzNTIzNzE5MS8",
+      "title": "How the New Steven Soderbergh 4K Box Set Makes 8 of His Most Daring Films Look and Sound Better Than Ever",
+      "description": "Soderbergh's longtime sound editor, re-recording mixer, and archivist Larry Blake discusses his work remastering seven — with an asterisk — of the director's best movies for the superb new \"Soderbergh's 7*\" 4K UHD boxed set.",
+      "url": "https://www.indiewire.com/features/interviews/steven-soderbergh-4k-box-set-remastered-movies-1235237191/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Schizopolis_Still_01.06.15.15-1.png?w=650",
+      "publishedAt": "2026-12-17T18:52:43.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-9tLTEyMzUyMzc2Mzcv",
+      "title": "Matthew McConaughey Is the U.S. President in Love with Rosamund Pike as the British PM in Netflix Rom Com",
+      "description": "\"Affairs of State\" will be directed by Emma Holly Jones and is written by former Obama staffer Pat Cunnane.",
+      "url": "https://www.indiewire.com/news/general-news/matthew-mcconaughey-rosamund-pike-netflix-rom-com-1235237637/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Matthew-McConaughey-Rosamund-Pike.jpg?w=650",
+      "publishedAt": "2026-12-17T18:48:13.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-VyLTEyMzUyMzc1NjEv",
+      "title": "Luca Guadagnino to Present 11 Double Bills in NYC: Demme, Hitchcock, Romero, and More to Play Lincoln Center in January",
+      "description": "Exclusive: \"Artificial\" director Guadagnino curates 22 films playing at the Walter Reade Theater, January 8-14, and will appear in person for select screenings.",
+      "url": "https://www.indiewire.com/news/general-news/luca-guadagnino-double-bills-lincoln-center-1235237561/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1091RUO.jpg?w=650",
+      "publishedAt": "2026-12-17T18:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
       "id": "indiewire-cy0xMjM1MjM2NzQ4Lw",
       "title": "‘Quiztopia’ Review: Netflix’s Dystopian Thriller Mimics ‘Squid Game’ Without Matching It",
       "description": "Based on a 1993 manga, the Japanese-language series is set in an alternate reality where a government-run game show offers winners anything they want. But losers are sentenced to decades of forced labor, and a small group of rebels are scheming to end the game for good.",
@@ -26,30 +158,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Reviews"
-    },
-    {
-      "id": "indiewire-m4tMTIzNTIzNzQyMS8",
-      "title": "Sundance Is Bringing Back Its Closing Night Premiere Slot with Greg Kwedar’s ‘Saturn Return’",
-      "description": "The festival will conclude its first-ever Boulder edition with the Netflix film, starring Rachel Brosnahan, Charles Melton, and Will Poulter.",
-      "url": "https://www.indiewire.com/news/festivals/sundance-closing-night-greg-kwedar-saturn-return-1235237421/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Saturn_Return-Still_1-1.jpg?w=650",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-XctMTIzNTIzNzAxOC8",
-      "title": "Jack O’Connell on the Embarrassing Research He Did to Play a Sleazy Tabloid Editor in ‘Ink,’ and Getting in Shape for ‘A Quiet Place III’",
-      "description": "The actor gives a career-best performance as the instrument of Rupert Murdoch's revenge on the British class system.",
-      "url": "https://www.indiewire.com/features/interviews/jack-oconnell-ink-a-quiet-place-3-interview-1235237018/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108QRQ6.jpg?w=650",
-      "publishedAt": "2026-12-17T14:09:08.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -74,18 +182,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjM2MjIxLw",
-      "title": "‘Unaccustomed Earth’ Review: Netflix’s Cozy Cancer Romance Courts Everyone and No One at Once",
-      "description": "Showrunner Madhuri Shekar remixes Jhumpa Lahiri's 2008 short story collection into one serialized narrative about Indian American families torn apart — and brought back together? — by a dire diagnosis.",
-      "url": "https://www.indiewire.com/criticism/shows/unaccustomed-earth-review-netflix-series-cancer-romance-1235236221/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Unaccustomed-Earth-Netflix-series-Freida-Pinto-as-Parul-and-Sarayu-Blue-as-Ruma.jpg?w=650",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -136,30 +232,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-FpLTEyMzUyMzcxNzYv",
-      "title": "‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film",
-      "description": "Toho Co. is releasing the movie in Japanese theaters in 2027, with a North American rollout from Crunchyroll in the works.",
-      "url": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P114OD0H.jpg?w=650",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
-    },
-    {
-      "id": "indiewire-XMtMTIzNTIzNzI5OC8",
-      "title": "How ‘Behemoth!’ Used Sound Design to Make Its Audiences Lean Forward — Watch",
-      "description": "At IndieWire's Craft Roundtables, ADR supervisor and supervising sound editor Margit Pfeiffer also explained how the film's integration of music reversed the traditional post-production process.",
-      "url": "https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7458.jpg?w=650",
-      "publishedAt": "2026-12-17T02:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Robert Pattinson will be 'a rock star James Bond', director says",
       "description": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
@@ -172,42 +244,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-nMtMTIzNTIzNDYzOS8",
-      "title": "Hollywood Is Trying to Bring Movies Back to LA. Why Is It Still Failing the Indie Filmmakers Who Never Left?",
-      "description": "Two local filmmakers had to pay nearly $45,000 getting permission to document a high school baseball team displaced by the Palisades Fire — almost as much as their crew payroll. IndieWire asked why.",
-      "url": "https://www.indiewire.com/features/interviews/los-angeles-film-permits-high-costs-indie-filmmakers-1235234639/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/1.jpg?w=650",
-      "publishedAt": "2026-12-16T23:45:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-XktMTIzNTIzNjc1My8",
-      "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
-      "description": "The certification for screenings of \"Avengers: Doomsday\" has been a boon for theaters who need extra support and branding for their PLF screens.",
-      "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-6.56.28-AM.png?w=650",
-      "publishedAt": "2026-12-16T21:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-jgtMTIzNTIzNzA3OC8",
-      "title": "‘Jimmy Kimmel Live!’ Renewed Through May 2028 After ABC Wins Legal Victory Against Trump’s FCC",
-      "description": "The show's one-year extension comes after extensive contract talks with the network and an existential mood around late-night.",
-      "url": "https://www.indiewire.com/news/business/jimmy-kimmel-live-extends-may-2028-1235237078/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/06/171623_0420-e1758150269159.jpg?w=650",
-      "publishedAt": "2026-12-16T21:01:34.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "guardian-GVuc2t5eS1iaW9waWM",
       "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
       "description": "Actor will reunite with I, Tonya director Craig Gillespie for fourth time to portray Ukrainian president Volodymyr Zelenskyy is getting the Hollywood biopic treatment, with Sebastian Stan set to star in an upcoming film on the Ukrainian president. The project, first revealed by the Hollywood Reporter , reunites the Supergirl director Craig Gillespie with Stan, who just two years ago played Zelenskyy’s rival Donald Trump in the 2024 drama The Apprentice. Gillespie and Stan previously worked together on the 2017 Tonya Harding biopic I, Tonya , the 2022 limited series Pam & Tommy , in which Stan played rocker Tommy Lee, and the 2023 GameStop feature Dumb Money. Continue reading...",
@@ -217,42 +253,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjMwOTQ1Lw",
-      "title": "Frederick Wiseman’s Complete Filmography to Be Streamed on Criterion Channel",
-      "description": "His films ranging from \"Titicut Follies\" in 1967 through \"State Legislature\" in 2007 have all been restored in 4K by Zipporah Films.",
-      "url": "https://www.indiewire.com/news/general-news/frederick-wiseman-complete-works-distributed-janus-films-1235230945/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/01/PBDFRWI_EC003_cbf0a7.jpg?w=650",
-      "publishedAt": "2026-12-16T18:19:58.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Classics"
-    },
-    {
-      "id": "indiewire-XItMTIzNTIyOTYxNy8",
-      "title": "Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You’d Think",
-      "description": "Exclusive: Watch the trailer for \"First Date New York,\" starring Elsie Fisher and Max Isaacs, as director Andrew Wonder shares the unique process behind the first Meta-glasses-shot feature to be distributed theatrically.",
-      "url": "https://www.indiewire.com/features/interviews/first-date-new-york-meta-glasses-trailer-1235229617/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/FDNY_-4.jpeg?w=650",
-      "publishedAt": "2026-12-16T18:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Trailers"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzNjg3NS8",
-      "title": "‘La Bola Negra’ and ‘The Debut’ Lead 2027 SCL Awards Nominations",
-      "description": "The 2027 SCL Awards will be held on February 4, 2027, in Los Angeles, California.",
-      "url": "https://www.indiewire.com/awards/results/the-odyssey-la-bola-negra-scl-awards-nominations-1235236875/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Guitarricadelafuente.jpg?w=650",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "TV"
     },
     {
