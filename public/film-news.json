@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:29:18.678Z",
+  "generatedAt": "2026-12-19T18:27:22.934Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,12 +16,24 @@
   },
   "articles": [
     {
+      "id": "indiewire-1tLTEyMzUyMzgyODIv",
+      "title": "Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm?",
+      "description": "Without Infinity Vision to guide us, we were left to test the formats ourselves.",
+      "url": "https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB098.jpg?w=650",
+      "publishedAt": "2026-12-19T16:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "publishedAt": "2026-12-19T11:55:10.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+      "publishedAt": "2026-12-19T12:37:58.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
@@ -313,18 +325,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VzLTEyMzUyMzc2NTMv",
-      "title": "How ‘Digger’ Used Sound to Separate Its Two Worlds — Watch",
-      "description": "At IndieWire's recent Craft Roundtables, supervising sound editor Richard King explained the imaginary line between the play-within-a-film and the tactile world that surrounded it.",
-      "url": "https://www.indiewire.com/features/craft/digger-sound-editor-craft-roundtables-1235237653/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7300.jpg?w=650",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
