@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:32:05.965Z",
+  "generatedAt": "2026-12-19T12:29:18.678Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 6
+      "articles": 7
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,42 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "publishedAt": "2026-12-19T11:55:10.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-2VlLWV2ZXJ5dGhpbmc",
+      "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+      "description": "Documentaries can powerfully drive real world change. The Theranos founder is hoping that a return to the spotlight and new evidence will help vacate her fraud conviction One of the greatest testaments to the power of film is the potential for documentaries to send reverberations back out into the real world, with nonfiction subjects informing film or TV projects, which in turn shift the course of the reality they’re attempting to reflect. While some fiction films have certainly changed the world in big ways and small, it’s rare that, say, a fictionalized biopic of a musician will alter a legal case or even inspire a statue to be erected; mostly, they just goose music sales and maybe encourage some Halloween costumes. Surely plenty of people went as the disgraced and jailed tech founder Elizabeth Holmes for Halloween this year, following the massive and surprise success of the documentary You Can See Everything , which catches up with Holmes following her fraud conviction and into her prison term. But the other Holmes media – the fictional streaming series The Dropout; the books written about her – don’t come from her directly, so it’s natural, if more than a little discomfiting, that she’d seek other paths to benefit from the newfound attention, however unofficially. It’s hard not to assume that the recent spotlight cast on her has encouraged a recent filing from her attorneys, who are seeking to vacate her fraud conviction on the basis of unidentified evidence that they allege was concealed by prosecutors. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+      "image": "https://i.guim.co.uk/img/media/07b8b2e84495078857af18c23c2ca1640fd2e06f/179_32_2245_1797/master/2245.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=70fd5a1cbb73ac0955951107270d797c",
+      "publishedAt": "2026-12-19T10:00:33.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-13aXRoLXNwb2lsZXJz",
+      "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+      "description": "Now you’ve seen Marvel’s latest blockbuster, it’s time to unpack the Steve Rogers situation, Magneto’s moral dilemma and the bonkers set up for Secret Wars This article contains spoilers for Avengers: Doomsday Seven years on from Avengers: Endgame , Marvel finds itself in the curious position of having to look backwards in order to move forwards. There are moments in Avengers: Doomsday when it feels as if the Russo brothers have tipped the contents of several decades’ worth of Marvel toy boxes on to the living room carpet. The sheer weight of superhero history bearing down on this movie would probably be enough to give the Hulk a hernia. Yet if Doomsday is not quite the triumphant return to form the studio might have hoped for, there’s little doubt that it delivers a level of fan service and comic-book excess that hasn’t been seen since Iron Man was still alive. It is also the first part of a double-header that will continue with Avengers: Secret Wars next year, so leaves us with plenty to chew over. Here are some of the more pressing questions. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+      "image": "https://i.guim.co.uk/img/media/d1b843e4135dd65d6188b7883d8518ae4682f910/279_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6525db0f0ade96b484aaa3081beb3c7f",
+      "publishedAt": "2026-12-19T07:00:29.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "guardian-ZS1wYXBlci10aWdlcg",
       "title": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
@@ -148,18 +184,6 @@
       "category": "TV"
     },
     {
-      "id": "guardian-2RheS1yZWFjdGlvbnM",
-      "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
-      "description": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie theaters in the US, the multiplex’s 25 screens will be playing as many as 40 different movies. The Empire’s offerings typically encompass wide-release mainstream movies, limited-release indies both high and low-brow, foreign-language films that won’t play anywhere else in New York, and revivals of past favorites. But on Thursday, 17 December after 2pm, 24 out of the 25 screens are playing one of two movies: Avengers: Doomsday or Dune: Part Three . ( The Hunger Games: Sunrise on the Reaping occupies the lone non-Dunesday screen in the five-floor complex, and its main evening show is nearly sold out, in large part because it only has 40 seats.) In an unusual display of big-ticket competition, two sci-fi/fantasy blockbusters-to-be are sharing a prime release date usually reserved for a single megahit like a Star Wars or Avatar movie. Dunesday has arrived. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
-      "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/742_0_2612_2092/master/2612.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a6fb6aa97e2730b719dce1d267a2cf37",
-      "publishedAt": "2026-12-18T13:36:46.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-cy0xMjM1MjM3MzgwLw",
       "title": "‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs",
       "description": "In an official spinoff of \"Tulsa King\" and an unofficial continuation of \"Taylor Sheridan Complains About City Folk,\" Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.",
@@ -230,6 +254,18 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
+    },
+    {
+      "id": "guardian-ZWUtZXZlcnl0aGluZw",
+      "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+      "description": "The Colombian-American actor rode the zeitgeist in 2026, starring in Christopher Nolan’s smash hit and the record-breaking GTA VI. He discusses partying hard, fighting for Latin representation and coming to blows with Patrick Swayze One man connects the two biggest pop-culture smashes of 2026 – and even he can’t quite believe it. “It’s so incongruous that I’m in The Odyssey and Grand Theft Auto VI ,” says John Leguizamo, sipping tea in the bar of a London hotel and wearing a black leather jacket half-zipped over a grey turtleneck. The 66-year-old actor, born in Bogotá, Colombia, and raised in Queens, New York City, has his son to thank for persuading him to take a role in the video game, which made $3.8bn on its first day . “They don’t pay you well. But he said: ‘Dad, it’s the coolest thing ever!’” Leguizamo, who is more of a Tetris man himself, supplies the voice of a phone-in radio agony uncle. “I&nbsp;give out relationship advice while you drive the car and kill people,” he says helpfully. His son might have steered him toward the GTA universe, but Leguizamo didn’t need any convincing to play Eumaeus, the devoted servant and dog-sitter pining for his master, Odysseus (Matt Damon), in Christopher Nolan’s Homeric blockbuster, which has grossed $1.8bn and counting. “I think Eumaeus is the most important role of my life,” he says. “He’s the most loyal character in western literature. For Chris to see the depth of my humanity and vulnerability is beautiful, because I’m usually playing either the killer or the cool guy or the jerk.” Or all three in the case of his lapel-grabbing turn as Benny Blanco, the motor-mouthed whippersnapper in Brian De Palma’s 1993 gangster classic Carlito’s Way. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+      "image": "https://i.guim.co.uk/img/media/077ad37046a474740c6ff407a20ffca0d9c9eede/0_712_5044_4037/master/5044.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5029c030f14e68aeaeecf99090a70766",
+      "publishedAt": "2026-12-18T05:00:02.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
     },
     {
       "id": "indiewire-VzLTEyMzUyMzc4NDkv",
@@ -412,18 +448,6 @@
       "category": "Trailers"
     },
     {
-      "id": "guardian-y1ibGFjay1jaW5lbWE",
-      "title": "‘The boys’ club does exist. Women have to fight and I have no qualms about that’: Mo Abudu on championing Black cinema",
-      "description": "The Secret Lives of Baba Segi’s Wives will premiere at EbonyLife Place, the Nigerian media mogul’s latest project, part of her mission to do for the movies what Afrobeats has for music It’s a busy afternoon in Lagos, says Mo Abudu, over the phone, mid makeup appointment. The Nigerian media mogul is preparing to shoot promotional content for new comedy-drama The Secret Lives of Baba Segi’s Wives, a film based on the acclaimed 2010 book by Nigerian author Lola Shoneyin. Following its release in Africa’s most populated country, the film will premiere in the UK on 11 December. Distribution will be in Odeon cinemas across the country, but in a first for a major African film, it will also be shown at the newly established EbonyLife Place in London. Founded by Abudu, the cinema serves as a dedicated space to showcase Black and African films, and is the first of her chain of cinemas to open outside Africa. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/09/the-boys-club-does-exist-women-have-to-fight-and-i-have-no-qualms-about-that-mo-abudu-on-championing-black-cinema",
-      "image": "https://i.guim.co.uk/img/media/76c1ef9ba14f249cc201aae3e6147bdda192d533/0_513_5504_4403/master/5504.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=51e8e84404c849fa5b7b09b8817bc723",
-      "publishedAt": "2026-12-09T12:52:05.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-LWdsb2Jlcy1zdXJnZQ",
       "title": "Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge",
       "description": "Nine nominations put the epic in pole position, while Olivia Wilde’s The Invite also enjoys a strong showing The Odyssey leads the pack with nine as Digger scores a surprise pair Full list of nominations The starting gun for movie awards season has been fired … and it’s perhaps a disconcerting moment for fans of You Can See Everything , the teasing, sensationally unpredictable documentary about fraudster Elizabeth Holmes, which has been the talk of the cinema and media worlds, but as a documentary is largely ineligible for most of the Golden Globes. It has got a single nomination, in the slippery cinematic and box office achievement category, a nebulous subheading for films regarded as somehow too successful to ignore. (YCSE shares this with the celebratory Michael Jackson early-years biopic Michael and the brilliant concept horror Backrooms ; also single-noms.) Perhaps the poor showing for You Can See Everything was to be expected. But everyone concerned with the mighty trilogy closer Dune: Part Three could well be miffed with their single nom, for Hans Zimmer’s music. Otherwise it looks like another mighty tidal wave for Christopher Nolan and his massive adaptation of The Odyssey , which is in the lead with nine nominations. It seems as if the awards voters have responded – understandably enough – to the pure, exhilarating ambition of Nolan’s film and his conviction that cinema on a grand scale, experienced communally in movie theatres, is important and uplifting, and that a grand narrative from classical literature about PTSD can be perceived as relevant to today’s war-torn world. Continue reading...",
@@ -434,18 +458,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Classics"
-    },
-    {
-      "id": "guardian-cta2luZy1jaGFybGVz",
-      "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
-      "description": "He might be one of TV’s ultimate action men, but age is finally catching up with the Luther star. He talks about his new folk music, money worries and how it feels to start getting cast as ‘grandads and judges’ Eve Elba is sitting regally at the snack table, watching her son pose for photos with a child’s bike. Yes, Idris Elba has brought his mum to an interview (they have lunch plans this afternoon). “Would you like a sweetie? Have a sweetie!” she says when I introduce myself. Fifteen minutes later, Elba climbs the spiral staircase to the mezzanine-level lounge where I’m waiting and crams his hulking frame into the smallest, least comfortable-looking chair in the room. “I’m very comfortable,” he assures me, flashing that familiar Hollywood smile. His mum remains downstairs, out of earshot. Continue reading...",
-      "url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
-      "image": "https://i.guim.co.uk/img/media/baaac8a0b90110df90dff1fc37e58530dc432eb1/0_1421_8131_6505/master/8131.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=292909ac736a6773515be4d5f77f2448",
-      "publishedAt": "2026-12-05T06:00:20.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-mVjdC1oYWlsLW1hcnk",
