@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:29:08.034Z",
+  "generatedAt": "2026-12-19T00:39:51.471Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,66 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-XItMTIzNTIzODE0NS8",
+      "title": "How Editor Joe Walker Wrangled the Massive ‘Dune: Part Three’ Into Submission",
+      "description": "The \"Dune\" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer.",
+      "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/DSC2561-c-Javier-Marcheselli.jpg?w=650",
+      "publishedAt": "2026-12-18T21:43:51.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-ZlLWJ1am9sZC1kZWFk",
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "description": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter . “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c7f62465e29fcb2092a57160e50fef8",
+      "publishedAt": "2026-12-18T20:48:02.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-HMtMTIzNTIzODA4NS8",
+      "title": "Read the Screenplay for ‘Your Mother Your Mother Your Mother,’ Which Leads This Year’s Indie Spirit Noms",
+      "description": "Exclusive: Read Bassam Tariq's screenplay for \"Your Mother Your Mother Your Mother,\" which was nominated for seven 2027 Independent Spirit Awards.",
+      "url": "https://www.indiewire.com/features/general/read-your-mother-your-mother-your-mother-screenplay-awards-1235238085/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/YMx3_FP_00046_R.jpg?w=650",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-NlLTEyMzUyMzc4NDIv",
+      "title": "How John Cassavetes Inspired ‘La Gradiva’ Director Marine Atlan’s Approach to Improvisation",
+      "description": "Director Marine Atlan tells IndieWire about helping her company of actors become a high school class, with the aid of some overlapping sound.",
+      "url": "https://www.indiewire.com/features/interviews/la-gradiva-director-marine-atlan-cassavetes-influence-1235237842/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDLAGR_EC054.jpg?w=650",
+      "publishedAt": "2026-12-18T19:20:20.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-bC0xMjM1MjM4MDc1Lw",
+      "title": "Luca Guadagnino on ‘Bigger Splash’ Director’s Cut, Why AI in Filmmaking Creates ‘a Missed Opportunity,’ and Surviving ‘After the Hunt’ Reviews",
+      "description": "Guadagnino sits down with IndieWire to talk about what he left out of \"Artificial,\" gay onscreen villains, his relationship with Amazon after they dropped the film, and more.",
+      "url": "https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1091RRL.jpg?w=650",
+      "publishedAt": "2026-12-18T18:46:33.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
     {
       "id": "indiewire-TMtMTIzNTIzODA2Ny8",
       "title": "Box Office: ‘Avengers: Doomsday’ Earns Record-Breaking $75 Million in Previews",
@@ -232,54 +292,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-dy0xMjM1MjM3NzA0Lw",
-      "title": "The Producers Behind ‘Elsinore’ and ‘A Talent for Murder’ Are Always Ready to Take a Gamble",
-      "description": "The heads of LD Entertainment, led by Mickey Liddell and Pete Shilaimon, have collected Tonys and Oscars. They tell IndieWire how.",
-      "url": "https://www.indiewire.com/awards/industry/producers-elsinore-a-talent-for-murder-oscars-interview-1235237704/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDELSI_UC011.jpg?w=650",
-      "publishedAt": "2026-12-17T22:19:26.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-FkLTEyMzUyMzc1Nzgv",
-      "title": "I Watched 12 Free Episodes of Horrible AI Clark Gable So You Don’t Have to",
-      "description": "Digital Bettie Page asks the King of Hollywood if he gets his news from Reddit in a Christmas microdrama that would like your credit card information.",
-      "url": "https://www.indiewire.com/features/commentary/ai-clark-gable-bettie-page-microdrama-bad-1235237578/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/king-of-hollywood-microdrama.png?w=650",
-      "publishedAt": "2026-12-17T21:11:40.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-jYtMTIzNTIzNzc0MS8",
-      "title": "IndieWire’s ‘Screen Talk’ Podcast Hosts Reveal Their Top 10 Films of 2026",
-      "description": "On the newest episode, co-hosts Anne Thompson and Ryan Lattanzio are unusually aligned about \"Dune: Part Three.\" They also dig into the strikingly \"Digger\"-centric 2027 Academy Awards shortlists.",
-      "url": "https://www.indiewire.com/features/podcast/screen-talk-podcast-top-10-films-2026-1235237741/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/top-10-films.png?w=650",
-      "publishedAt": "2026-12-17T21:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-bi0xMjM1MTk1NDc3Lw",
-      "title": "‘La Gradiva’ Review: Cannes Critics’ Week Winner Is a Wholly Transporting Story of Youth",
-      "description": "Mercifully free of typical high school movie tropes, the teenagers at the heart of Marine Atlan’s film are fully realized people, allowing this stunning work to reach toward the sublime.",
-      "url": "https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/La-Gravida-Courtesy-of-Cannes-Critics-Week.webp?w=650",
-      "publishedAt": "2026-12-17T20:45:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
       "description": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
@@ -358,18 +370,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
       "image": "https://i.guim.co.uk/img/media/e86add1a22f807700a59f3f2d15beea5bdf12eb0/0_0_1500_1200/master/1500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=274e80b9346b04c61eab9f76c8ccdfef",
       "publishedAt": "2026-12-16T20:21:28.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "guardian-xpeC1kb2N1c2VyaWVz",
-      "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
-      "description": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series on the enigmatic and embattled actor next year, according to the Hollywood Reporter . The Emmy-nominated documentarian Allen Hughes will helm the as-yet-untitled project, which will include sit-down interviews with Depp as well as access to his personal archive, including journals, sketches, art and music. Netflix will retain final cut over the series, the outlet reported, citing a knowledgable source. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
-      "image": "https://i.guim.co.uk/img/media/8fae26a2b431ec6c2ff4bab8c5d3fe1d0d7d60e6/491_0_4891_3915/master/4891.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0bb146b9cb219ec771b36897ed50910b",
-      "publishedAt": "2026-12-15T20:48:36.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
