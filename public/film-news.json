@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:30:30.245Z",
+  "generatedAt": "2026-12-20T18:29:37.293Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,42 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-NrLTEyMzUyMzgzNTEv",
+      "title": "Box Office: ‘Ebenezer’ Crosses $150 Million Globally, Cementing Johnny Depp’s Major Studio Comeback",
+      "description": "Produced for $38 million, the Christmas film will turn a nice profit for Paramount.",
+      "url": "https://www.indiewire.com/news/box-office/box-office-ebenezer-crosses-150-million-johnny-depp-comeback-1235238351/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2099/11/JohnnyDeppEbenezerPremiere.jpg?w=650",
+      "publishedAt": "2026-12-20T17:24:11.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XktMTIzNTIzODM0MC8",
+      "title": "‘Dunesday’ Smashes Records, Earning Astounding $1.16 Billion at Global Box Office",
+      "description": "The combined firepower of \"Dune: Part Three\" and \"Avengers: Doomsday\" led to a record-breaking weekend.",
+      "url": "https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/rev-1-DUN3-T2-0049_High_Res_JPEG-H-2026.webp?w=650",
+      "publishedAt": "2026-12-20T16:50:32.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-bS0xMjM1MjM4MzMxLw",
+      "title": "Box Office: ‘Avengers: Doomsday’ Shattered Records With Massive $975 Million Global Debut. But Did It Solve the MCU’s Problems or Expose Them?",
+      "description": "With a B CinemaScore, bruising reviews, and a skittish reaction on Wall Street, why does a box office phenomenon seem like a cause for concern as well as celebration?",
+      "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD010.jpg?w=650",
+      "publishedAt": "2026-12-20T16:24:14.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
     {
       "id": "guardian-UtbWFraW5nLWF0LTgw",
       "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
@@ -232,18 +268,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-cy0xMjM1MjM3MzgwLw",
-      "title": "‘Frisco King’ Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs",
-      "description": "In an official spinoff of \"Tulsa King\" and an unofficial continuation of \"Taylor Sheridan Complains About City Folk,\" Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.",
-      "url": "https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Frisco-King-Samuel-L-Jackson-series.jpg?w=650",
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Justin Timberlake tells documentary he was abused as a toddler",
       "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
@@ -302,30 +326,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Classics"
-    },
-    {
-      "id": "indiewire-VzLTEyMzUyMzc4NDkv",
-      "title": "‘Josephine’ Editing Leaned Into the Unscripted to Capture an 8-Year-Old’s Traumatized Descent — Watch",
-      "description": "Editor Anisha Acharya joined IndieWire's Craft Roundtables to talk about Beth de Araújo's haunting coming-of-age story.",
-      "url": "https://www.indiewire.com/features/craft/josephine-editor-craft-roundtables-1235237849/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8344.jpg?w=650",
-      "publishedAt": "2026-12-18T02:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XMtMTIzNTIzNzgzMC8",
-      "title": "Why the Editing in ‘La Bola Negra’ Couldn’t Be ‘Invisible’ Across the Film’s Three Timelines — Watch",
-      "description": "Alberto Gutiérrez talks about shaping Los Javis' massive epic during IndieWire's Craft Roundtables.",
-      "url": "https://www.indiewire.com/features/craft/la-bola-negra-editing-craft-roundtables-1235237830/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8435.jpg?w=650",
-      "publishedAt": "2026-12-18T01:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
