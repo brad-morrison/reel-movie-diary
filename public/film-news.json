@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:33:12.543Z",
+  "generatedAt": "2026-12-20T12:30:30.245Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 7
+      "articles": 8
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,42 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-UtbWFraW5nLWF0LTgw",
+      "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+      "description": "Surviving cast members from Frank Capra’s 1946 Christmas classic talk about the legacy of one of the greatest American films ever made “It’s a wonderful life,” begins the voicemail message on Karolyn Grimes’s mobile phone. “You’ve reached Karolyn. Zuzu.” When Grimes returns the Guardian’s call soon after, the 86-year-old takes little prompting to say her most famous line: “Every time a bell rings, an angel gets his wings.” She spoke those words as a six-year-old while hoisted on the left shoulder of James Stewart in the emotional grand finale of It’s a Wonderful Life, a film that defined Christmas in the American century just as Charles Dickens’s A Christmas Carol defined it for Victorian Britain. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+      "image": "https://i.guim.co.uk/img/media/e86cfa984d73ad21a22dfc788ff1f73ec01570b9/2_0_5117_4095/master/5117.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b211fd8b0e68f09a47f18ff09059c94",
+      "publishedAt": "2026-12-20T10:00:04.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
+      "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c9db/live/52c9ecf0-fad1-11f1-8681-e74b0f3b9c42.jpg",
+      "publishedAt": "2026-12-20T08:52:15.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-bC0xMjM1MjM4MzE1Lw",
+      "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’",
+      "description": "The \"Dune: Part Three\" star used his fourth time hosting \"Saturday Night Live\" to take aim at artificial intelligence.",
+      "url": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZDSO.jpg?w=650",
+      "publishedAt": "2026-12-20T07:17:12.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Chinese premiere of Dune: Part Three cancelled",
@@ -244,18 +280,6 @@
       "category": "TV"
     },
     {
-      "id": "guardian-1uby0xLW1pbm90YXVy",
-      "title": "Best films of 2026 in the UK: No 1 – Minotaur",
-      "description": "The ever-remarkable Andrey Zvyagintsev cuts deep with a superlative drama about a provincial, white-collar Russian couple whose lives have absorbed the grim violence and bad faith of the war effort The best films of 2026 in the UK More on the best culture of 2026 Russia’s war on Ukraine is now into its fifth year, with no end in sight: a military adventure resulting so far in around 460,000 Russian fatalities , a secret mass catastrophe whose effect on the nation’s soul might take decades to acknowledge. But Minotaur is a superlative film offering a diagnosis or a postmortem of the special military operation right now, in the form of a brilliant theme-variation on Chabrol’s 1969 noir drama La Femme Infidèle , with hints of Gogol’s Dead Souls and the sacrifices to the Minotaur. It’s a film that hints at what it all means for white-collar provincial Russians, grimly doing their part for the war effort and subsuming its violence and bad faith into their own lives, far from the Kremlin’s summitry and display. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur",
-      "image": "https://i.guim.co.uk/img/media/4e2de9fd752ce023c6ae5c9c8f6cb05cfab3bf3a/1692_0_3937_3150/master/3937.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c0d4e63a283c7f622dc0c83e61799a3e",
-      "publishedAt": "2026-12-18T06:00:04.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-c3NpYW4tdWtyYWluZQ",
       "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
       "description": "The Russian actor and breakout star of the Guardian’s No 1 film of 2026 on her role in Andrey Zvyagintsev’s remake of An Unfaithful Woman, moving to Dubai and the war in Ukraine The 50 best films of 2026 More on the best culture of 2026 Share your top five films of the year​ on socials Minotaur centres on a wealthy Russian couple at the outbreak of the Ukraine conflict. Husband Gleb (Dmitriy Mazurov) must find men from his company to send to the war. He discovers that his wife, Galina (Iris Lebedeva), is having an affair with photographer Anton (Yuriy Zavalnyouk), with violent consequences. Filmed in Latvia, the film won the Grand Prix at Cannes in May, where director Andrey Zvyagintsev demanded on stage that Vladimir Putin “ put an end to this carnage ”. It is a breakout role for 38-year-old Lebedeva. We caught up with her in Dubai, where she now lives. Congratulations Iris! How come you live in Dubai? I like Dubai. I often joke that Dubai has made me warmer. I also think moving here is the reason my life has changed. Continue reading...",
@@ -298,18 +322,6 @@
       "url": "https://www.indiewire.com/features/craft/la-bola-negra-editing-craft-roundtables-1235237830/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8435.jpg?w=650",
       "publishedAt": "2026-12-18T01:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM3Njk1Lw",
-      "title": "The ‘Michael’ Editor Explains How He Kept Audiences Engaged After Losing Half the Movie — Watch",
-      "description": "At IndieWire's recent Craft Roundtables, John Ottman recalled the legal problems that dramatically changed the movie he thought he was cutting.",
-      "url": "https://www.indiewire.com/features/craft/michael-editor-craft-roundtables-1235237695/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B8568.jpg?w=650",
-      "publishedAt": "2026-12-18T01:00:00.000Z",
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
