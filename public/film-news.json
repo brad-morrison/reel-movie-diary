@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:27:22.934Z",
+  "generatedAt": "2026-12-20T06:33:12.543Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,6 +16,18 @@
   },
   "articles": [
     {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+      "publishedAt": "2026-12-20T03:56:01.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
       "id": "indiewire-1tLTEyMzUyMzgyODIv",
       "title": "Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm?",
       "description": "Without Infinity Vision to guide us, we were left to test the formats ourselves.",
@@ -25,18 +37,6 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
-      "publishedAt": "2026-12-19T12:37:58.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
