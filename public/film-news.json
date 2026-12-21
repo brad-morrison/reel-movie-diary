@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:49:39.621Z",
+  "generatedAt": "2026-12-21T06:43:19.261Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-eWluZy1ldmVyeW9uZQ",
+      "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+      "description": "The hit horror movie grossed more than $500m on a $750,000 budget and made its lead a bona fide star. She discusses the career lull after filming it – and her upcoming Marvel role For anyone who saw the breakout horror hit Obsession this year, Inde Navarrette’s screams may still be lodged in your brain. The blackly comic drama, written and directed by Curry Barker, is about a young man (Bear, played by Michael Johnston) whose female friend (Nikki, played by Navarrette) becomes dangerously fixated on him. It features some of the most disturbing big-screen scenes of the year: pets in sandwiches and characters hitting each other’s faces with bricks to give just two examples. “Learning how to scream was the most challenging aspect of the film,” says Navarrette – and I’m surprised at how softly spoken she is in real life. “I don’t think your body’s supposed to scream like that – it makes you feel like something real is happening to you.” Her dedication to the role of Nikki – part girl next door, part nightmarish manifestation of Bear’s desires – paid off. Obsession has grossed more than $500m (£384m) on a $750,000 budget, making its gen Z director one of Hollywood’s most in-demand auteurs. A scary movie that also tapped into the struggles of modern dating, Obsession went viral – with TikTok clips and memes helping to slingshot 25-year-old Navarrette to instant, SNL-hosting , headline-grabbing fame. In August, it was even widely – if incorrectly – reported that she had turned down a role in Michael Mann’s Heat 2. “I’m not just getting handed things,” she says. “I still want to work really hard.” If Navarrette’s year has all the hallmarks of overnight success, it’s been a while in the making. Born Danielle Fabiola Navarrette (Inde is a family nickname, short for “independent”), in Tucson, Arizona, she moved around a lot as a child because of her father’s military career. Later, when her parents separated, she moved to California with her mother – a hairstylist from Australia – and two of her siblings. The family lived a few hours south of Los Angeles and her mum would take time off work to drive her to auditions as a teenager, singing in the car together on the journey. “She never let me see how much of a sacrifice it was, because she made it such a fun experience,” she says. “But as I’ve got older, I’ve been able to see what that would have entailed. I’ve always said thank you to my mother for believing in me first, and for helping me as much as she could.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+      "image": "https://i.guim.co.uk/img/media/d405a883cdf9dfe007ed806fd02d2a6badae62da/625_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=95cb753b3833959ce656ff6372759e61",
+      "publishedAt": "2026-12-21T05:00:27.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nQtMTIzNTIzODAxMi8",
+      "title": "‘The Gilded Age’ Showrunners Break Down the Season 4 Finale: From George’s Confrontation to Marian’s Revelation",
+      "description": "The Statue of Liberty gets christened as the HBO series ties up a lot of loose ends... and introduces Peter Gallagher's hunky widower. Loosen those corsets, ladies!",
+      "url": "https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/morgan-spector-neal-huff.jpg?w=650",
+      "publishedAt": "2026-12-21T03:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "'Dunesday' helps smash US box office record with $465m weekend",
@@ -280,18 +304,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-3QtMTIzNTIzNzkxOS8",
-      "title": "Costume Design Guild Award 2027 Nominees Include ‘Project Hail Mary’ Spacesuits and ‘The Odyssey’ Armor",
-      "description": "Nominees in nine film and television categories include \"I Love Boosters,\" \"Wicker,\" \"Widow's Bay,\" and \"The Gilded Age.\"",
-      "url": "https://www.indiewire.com/awards/results/costume-design-guild-awards-nominees-2027-full-list-1235237919/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/06/Benny-Safdie-and-Matt-Damon-in-The-Odyssey.webp?w=650",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Justin Timberlake tells documentary he was abused as a toddler",
       "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
@@ -314,18 +326,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-dGhlLXllYXItMjAyNg",
-      "title": "And the 2026 Braddies go to … Peter Bradshaw’s film picks of the year",
-      "description": "Now that the Guardian’s film team have revealed their favourite flick of 2026 , here are our chief critic’s musings and personal preferences – in no particular order • More on the best culture of 2026 • Read more about the best films of 2026 Once again, I offer my personal awards, the “Braddies”, in a series of Top 10 category lists – the individual entries appearing in no significant order – for films that had UK theatrical releases in this calendar year. These personal choices are quite distinct from Guardian Film’s best-of-year countdowns. They are for best film, director, actor and supporting actor, actress and supporting actress, directorial debut, cinematographer, screenplay and the film most likely to be overlooked by the boomer mainstream media (or MSM). The biggest (or, at least, brashest) films news this year was Jeff Bezos’s Amazon MGM finally – finally – choosing its James Bond just at (or beyond) the point when we had all stopped caring. It is to be the very estimable and interesting British star Robert Pattinson who, at the age of 40, now dons the tux and the Rolex. Nearer 50, he will re-enter a post-007 world of darkly comic character roles – the sort of roles, in fact, that he’s been doing recently. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
-      "image": "https://i.guim.co.uk/img/media/7d3ad0f60f34706c28ef0aba12efcbfd3dee0092/149_64_2191_1752/master/2191.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=152af80280b9f2302e1ea23717b98694",
-      "publishedAt": "2026-12-18T10:00:05.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-c3NpYW4tdWtyYWluZQ",
