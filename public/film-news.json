@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:29:37.293Z",
+  "generatedAt": "2026-12-21T00:49:39.621Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 8
+      "articles": 9
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+      "publishedAt": "2026-12-20T20:05:13.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Reviews"
+    },
     {
       "id": "indiewire-NrLTEyMzUyMzgzNTEv",
       "title": "Box Office: ‘Ebenezer’ Crosses $150 Million Globally, Cementing Johnny Depp’s Major Studio Comeback",
@@ -25,6 +37,18 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-am9sZC1vYml0dWFyeQ",
+      "title": "Geneviève Bujold obituary",
+      "description": "Canadian actor best known for her roles in the films Anne of the Thousand Days and Dead Ringers Geneviève Bujold, who has died aged 84, gave a spirited performance as Anne Boleyn opposite Richard Burton as Henry VIII in Anne of the Thousand Days (1969) . The mix of pluck and innocence demanded by the role came naturally to her. “She’s tough as a little green apple,” said the critic Rex Reed after interviewing her in 1976, “but the sensitivity shines through the defensive veneer like a ray of sun.” Until that film, Bujold had appeared on stage and screen only in her native Canada and in France. After seeing her in Isabel (1968), one of several melodramas directed by her then husband Paul Almond , the star-making producer Hal B Wallis (Casablanca) snapped her up. “The minute she appeared on the screen, I was riveted,” he wrote. “I saw a tiny, seemingly fragile woman made of steel – wilful, passionate, intense. She was exactly the actress I wanted to play Anne Boleyn.” Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/20/genevieve-bujold-obituary",
+      "image": "https://i.guim.co.uk/img/media/77a93f608e0473aad036c7fd3364b5354fb2b353/0_1_1593_1274/master/1593.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8483718c61272c4fa19e9c49b9259375",
+      "publishedAt": "2026-12-20T17:12:40.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -410,18 +434,6 @@
       "source": "BBC Culture",
       "sourceColour": "red",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-GVuc2t5eS1iaW9waWM",
-      "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
-      "description": "Actor will reunite with I, Tonya director Craig Gillespie for fourth time to portray Ukrainian president Volodymyr Zelenskyy is getting the Hollywood biopic treatment, with Sebastian Stan set to star in an upcoming film on the Ukrainian president. The project, first revealed by the Hollywood Reporter , reunites the Supergirl director Craig Gillespie with Stan, who just two years ago played Zelenskyy’s rival Donald Trump in the 2024 drama The Apprentice. Gillespie and Stan previously worked together on the 2017 Tonya Harding biopic I, Tonya , the 2022 limited series Pam & Tommy , in which Stan played rocker Tommy Lee, and the 2023 GameStop feature Dumb Money. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
-      "image": "https://i.guim.co.uk/img/media/e86add1a22f807700a59f3f2d15beea5bdf12eb0/0_0_1500_1200/master/1500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=274e80b9346b04c61eab9f76c8ccdfef",
-      "publishedAt": "2026-12-16T20:21:28.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-XN0LWphbWVzLWJvbmQ",
