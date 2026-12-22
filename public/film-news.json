@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:31:45.932Z",
+  "generatedAt": "2026-12-22T18:29:43.397Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 5
+      "articles": 4
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,150 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-ZC0xMjM1MjM3ODQ1Lw",
+      "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
+      "description": "“Avengers” movies have specific demands, including spoilers, that make it difficult for VFX artists to do their best work.",
+      "url": "https://www.indiewire.com/features/craft/why-avengers-doomsday-vfx-looks-so-bad-1235237845/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD042-1.jpg?w=650",
+      "publishedAt": "2026-12-22T18:23:23.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
+      "description": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
+      "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a392/live/a2b8fd30-fe2a-11f1-8a12-ff4890b186c7.jpg",
+      "publishedAt": "2026-12-22T17:18:30.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Trailers"
+    },
+    {
+      "id": "guardian-F2aWQtY29yZW5zd2V0",
+      "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+      "description": "The emotional story of 80s NFL star John Tuggle gracefully comes to life in Jonathan Levine’s nuanced film Warning: this review contains spoilers. Never seen a tough guy cry? Buy a ticket for Mr Irrelevant, a sports flick timed for Christmas that is bound to have hard hearts the world over kvelling over the meaning of football. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+      "image": "https://i.guim.co.uk/img/media/c85cc4a0cfc5565275f1a99cfe69c0e48292a4bb/460_0_3750_3001/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=e56039e47a12e147113e1b179c3b07a7",
+      "publishedAt": "2026-12-22T16:32:30.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-bC0xMjM1MjM4NTg1Lw",
+      "title": "‘Mr. Irrelevant’ Review: David Corenswet Proves His Movie Star Potential in a Very Likable Football Weepie",
+      "description": "\"Rudy\" meets \"50/50\" in Jonathan Levine's well-acted biopic about Giants legend John Tuttle, the first person to make an NFL team after being picked last in the draft.",
+      "url": "https://www.indiewire.com/criticism/movies/mr-irrelevant-review-david-corenswet-movie-star-potential-1235238585/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MRIR_21081R_1.jpg?w=650",
+      "publishedAt": "2026-12-22T16:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-GEtMTIzNTIzNzg0My8",
+      "title": "Why Do Hallmark Christmas Movies Look Like They Could Take Place Anywhere? Blame Canada.",
+      "description": "How Winnipeg became the Christmas movie capital of the world.",
+      "url": "https://www.indiewire.com/features/craft/why-hallmark-christmas-movies-are-shot-in-winnipeg-canada-1235237843/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MV5BMGY5ZDllMDEtNmZlYy00YTVmLWE2N2QtNzkxZjFhZWRhODkwXkEyXkFqcGc@._V1_.jpg?w=650",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-24tYmVuLXN0aWxsZXI",
+      "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+      "description": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86 Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Lance Henriksen: a life in pictures Actors, friends and fellow celebrities have been paying tribute to Lance Henriksen after the Aliens and Terminator star’s death aged 86. “Lance was a dear friend for over four decades who always inspired me with his absolute love of acting,” said director James Cameron in an email to the Guardian. “He played well over 200 characters in movies and TV, and his approach to every one was the same: total commitment. He would search for an object or an article of clothing for each and build a character around it. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+      "image": "https://i.guim.co.uk/img/media/9912baf5bd6f43428bb38771ebeb4326f8e46309/0_0_1968_1574/master/1968.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4ac7496e14959b22b48d2545c033e33a",
+      "publishedAt": "2026-12-22T15:49:56.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-XotMTIzNTIzODUwOC8",
+      "title": "People Are Going to Movie Theaters Regularly Again — Cinema United Says 34 Percent See at Least Six Films a Year",
+      "description": "The Strength of Theatrical Exhibition report for 2026 found Gen Z, loyalty programs, and depth among movies outside the Top 20 all helped drive box office success.",
+      "url": "https://www.indiewire.com/news/box-office/cinema-united-report-2026-34-percent-see-6-films-year-gen-z-1235238508/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Celebration-Cinema-Nolan-Fans.jpg?w=650",
+      "publishedAt": "2026-12-22T15:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-3QtMTIzNTIzNzg0NC8",
+      "title": "Forget the Full Orchestra: How the ‘Wicker’ Score Found Magic in Recorders",
+      "description": "Composer Anna Meredith tells IndieWire about pushing an experimentally simple score to sound like the strangely magical world of \"Wicker.\"",
+      "url": "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWICK_EC029.jpg?w=650",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-aW4tdGhlLWp1bmdsZQ",
+      "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+      "description": "Thirty years on from the first shake of the dice, this last round of body-hopping hijinks offers low-key comedy riposte to massive mythic franchises For the fifth and reportedly last time, the players, avatars, demo avatars, mystic creatures, heroes and heroines have returned for another good-natured romp in the depthless world of Jumanji, a movie which, as ever, cheerfully revives memories of Indiana Jones and Romancing the Stone – and indeed, gaming from a more innocent age. This isn’t Grand Theft Auto we’re talking about; it reminds me of a homeopathically diluted version of The Man Who Would Be King. In this outing, the four human players – Spencer (Alex Wolff), Martha (Morgan Turner), Fridge (Ser’Darius Blain) and Bethany (Madison Iseman) – are pondering putting aside these VR digital hijinks for good and taking a real-world, analogue trip to the Amazon. But Jumanji fans could be forgiven for detecting a certain Reichenbach Falls energy to the final moments. Our fantastic four are once again back at their smalltown cafe; college students these days, of course, and home for the Christmas break. The older generation is represented by Spencer’s grandfather Eddie (Danny DeVito), his aunt Nora from the original 1995 movie (Bebe Neuwirth) and his mother, Janice (Marin Hinkle) – on whom the cafe’s chef, Donatas (Dan Hildebrand), has a shy crush. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+      "image": "https://i.guim.co.uk/img/media/c11895d9c65dc26025bb6c0ead3f970e67770bb5/335_0_3331_2666/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=52c6113d73c8c3a7012548e6dff818ce",
+      "publishedAt": "2026-12-22T14:00:06.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzODU3MC8",
+      "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
+      "description": "Seven years after its last installment, the \"Jumanji\" franchise returns for a lighthearted but limp final adventure.",
+      "url": "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/jumanji-jack-black-1.avif?w=650",
+      "publishedAt": "2026-12-22T14:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-d2l0aC1zcG9pbGVycw",
+      "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+      "description": "Denis Villeneuve’s ‘free adaptation’ of Dune: Messiah takes us back to Arrakis with new characters, dizzying spectacle and ominous visions It was perhaps a foregone conclusion that Dune: Part Three would pull audiences to theaters; the final installment of Denis Villeneuve’s austere space epic assembled more millennial movie stars than anything short of Avengers: Doomsday , with which it shared the all-time biggest opening weekend in North America, and promised a complete arc for the most visionary and genuinely strange blockbuster franchise this decade. Less guaranteed was what audiences would find when they got there. If Frank Herbert’s 1965 sci-fi tome was notoriously difficult to adapt, then his follow-ups, full of worm-gods, philosophical treatises and esoteric lore, might be downright impossible. But Villeneuve assured that he was pulled back to Arrakis by a desire to land the colossal spaceship smoothly – to be “severe with the material”, to “not be complacent”. And now, three years after we left Timothée Chalamet’s Paul Atreides on the brink of breaking bad – assuming the emperor’s throne, unleashing a holy war and abandoning his lover Chani (Zendaya) for a strategic marriage in one fell swoop – we can finally assess the severity of Villeneuve’s vision. It goes without saying that Dune: Part Three is visually arresting, a spectacle of immaculate craft. As for everything else, from a sandworm heist plot to Robert Pattinson’s latest freakazoid, well … it really depends on who you ask. Spoilers ahead, but presuming you too have journeyed back to the distant galactic future … let’s discuss. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+      "image": "https://i.guim.co.uk/img/media/5330b826ded02091e3469901cebcbbc3be6aff81/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bd3ec50aa73d01dfe4f58f3e78356b82",
+      "publishedAt": "2026-12-22T12:46:11.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Actor 'giddy' at seeing himself in Adrian Mole",
+      "description": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5746/live/6782a9e0-fdf4-11f1-aeca-836e7cd560a6.png",
+      "publishedAt": "2026-12-22T12:42:37.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
     {
       "id": "guardian-cGF5LWF0dGVudGlvbg",
       "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
@@ -112,42 +256,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-mctMTIzNTIzNzg0MC8",
-      "title": "How ‘Clarissa’ Adapted Virginia Woolf’s ‘Mrs. Dalloway’ for a Sublime Closing One-Take Sequence",
-      "description": "Arie and Chuko Esiri tell IndieWire about adapting the final sequence of \"Mrs. Dalloway\" into a spectacular oner.",
-      "url": "https://www.indiewire.com/features/interviews/how-clarissa-adapted-mrs-dalloway-ending-1235237840/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDCLAR_EC028.jpg?w=650",
-      "publishedAt": "2026-12-21T15:57:30.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-V3LTEyMzUyMzU3Mjcv",
-      "title": "How ‘Dune: Part Three’ Finds its Otherworldly Look",
-      "description": "Cinematographer Linus Sandgren and colorist Matt Wallach talk about blending digital IMAX, 65mm film, and 16mm to find a new approach for the third film in Denis Villeneuve's sci-fi series.",
-      "url": "https://www.indiewire.com/features/craft/dune-part-three-cinematography-linus-sandgren-interview-1235235727/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB098.jpg?w=650",
-      "publishedAt": "2026-12-21T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-WwtMTIzNTIzNjU0MS8",
-      "title": "‘The Other Bennet Sister’ Stars Ella Bruccoleri and Dónal Finn Tease a Christmas Special Designed to Delight",
-      "description": "Mere months after wrapping its smash-hit first season, the BritBox series is back with a three-episode special. Its charming stars tell IndieWire what to expect — and what they loved best.",
-      "url": "https://www.indiewire.com/features/interviews/the-other-bennet-sister-ella-bruccoleri-donal-finn-special-1235236541/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/ella-bruccoleri-mary_6afc8971387b5.jpg?w=650",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
       "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
@@ -184,18 +292,6 @@
       "category": "Reviews"
     },
     {
-      "id": "guardian-ZlZWxnb29kLW1vdmll",
-      "title": "‘Still transports me back’: why The Parent Trap is my feelgood movie",
-      "description": "Continuing our series of writers sharing their most rewatched comfort films is a fondly remembered 90s comedy remake with two Lindsay Lohans When I’m stressed about work or dating or the approaching apocalypse, I have a foolproof method of self-soothing: I put on Alan Silvestri’s score to The Parent Trap . Immediately, I’m whisked away to the 90s, a time of endless joy and possibility, if I remember correctly. Was that sense of optimism a product of the era, or just the result of being an idealistic child, with no idea where life might take me? Either way, returning to the world of the 1998 film reminds me of what it’s like not to be ground down by adulthood and the constant turmoil of our current century. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/21/the-parent-trap-feelgood-movie",
-      "image": "https://i.guim.co.uk/img/media/3bce191412e3495fa7229b64bfdb89a16859e40d/0_88_1619_1295/master/1619.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c392491138a2320e1e9c9c6e3b55f266",
-      "publishedAt": "2026-12-21T10:00:33.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
       "description": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
@@ -229,78 +325,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nQtMTIzNTIzODAxMi8",
-      "title": "‘The Gilded Age’ Showrunners Break Down the Season 4 Finale: From George’s Confrontation to Marian’s Revelation",
-      "description": "The Statue of Liberty gets christened as the HBO series ties up a lot of loose ends... and introduces Peter Gallagher's hunky widower. Loosen those corsets, ladies!",
-      "url": "https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/morgan-spector-neal-huff.jpg?w=650",
-      "publishedAt": "2026-12-21T03:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-      "publishedAt": "2026-12-20T20:05:13.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-NrLTEyMzUyMzgzNTEv",
-      "title": "Box Office: ‘Ebenezer’ Crosses $150 Million Globally, Cementing Johnny Depp’s Major Studio Comeback",
-      "description": "Produced for $38 million, the Christmas film will turn a nice profit for Paramount.",
-      "url": "https://www.indiewire.com/news/box-office/box-office-ebenezer-crosses-150-million-johnny-depp-comeback-1235238351/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2099/11/JohnnyDeppEbenezerPremiere.jpg?w=650",
-      "publishedAt": "2026-12-20T17:24:11.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XktMTIzNTIzODM0MC8",
-      "title": "‘Dunesday’ Smashes Records, Earning Astounding $1.16 Billion at Global Box Office",
-      "description": "The combined firepower of \"Dune: Part Three\" and \"Avengers: Doomsday\" led to a record-breaking weekend.",
-      "url": "https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/rev-1-DUN3-T2-0049_High_Res_JPEG-H-2026.webp?w=650",
-      "publishedAt": "2026-12-20T16:50:32.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Historic hall 'perfect spooky setting for film'",
-      "description": "Charles Dicken's adapted story - The Bride's Chamber - debuts on BBC Two.",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4820d441o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5484/live/5b764a30-e8f0-11f1-8808-1d4222955d7e.jpg",
-      "publishedAt": "2026-12-20T07:57:11.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
-      "publishedAt": "2026-12-20T03:56:01.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -364,30 +388,6 @@
       "category": "Classics"
     },
     {
-      "id": "guardian-5pcy12aWxsZW5ldXZl",
-      "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
-      "description": "The director added that his favourite Bond film is Sean Connery’s Thunderball and that Pattinson ‘will have that inner darkness but also the hint of humour in his eyes’ Robert Pattinson will be a “rock star” James Bond says Denis Villeneuve, the director who cast Pattinson in the role for the next film in the 007 series. Villeneuve was speaking on BBC Radio 4’s This Cultural Life on Thursday to promote his current film, Dune: Part Three, and said that Pattinson was “going to be more of the rock’n’roll star [type of Bond]”. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
-      "image": "https://i.guim.co.uk/img/media/b4696b9252899a6e91a60ae73d977ac322443d2d/241_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=50059c53bf90fb33b948b1ef2c945f8d",
-      "publishedAt": "2026-12-17T13:08:11.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
-      "id": "guardian-luZS1taWNyb2RyYW1h",
-      "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-      "description": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers. According to Entertainment Weekly , Gable, who died in 1960 aged 59, will appear in a short-form story The King of Hollywood alongside the licensed image of Bettie Page, the celebrated 1950s model, on the Shortical platform. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-      "image": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d011994d4f3eb470cb63345afef7cd30",
-      "publishedAt": "2026-12-17T12:02:40.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
       "id": "guardian-i1maWxtLW9mLTIwMjY",
       "title": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
       "description": "The actor-director of the dinner-party comedy talks about audience appetite for risk, taking inspiration from Steven Spielberg’s Jaws and receiving seven Golden Globe nominations We’re speaking on the day The Invite has received seven Golden Globe nominations. How has the acclaim changed your sense of the film? The Invite was a project nobody thought would be anything. So it continues to give me this extraordinary sense of accomplishment and excitement. It feels like the greatest piece of evidence to support the idea that if you focus on the process rather than the result, you will understand what the definition of success is – which goes so far beyond any kind of accolade. It’s the kind of lesson that people try to tell you your whole career. But it’s the first time I’ve really understood what it means. Is that kind of process-driven logic anathema in the industry ? It is. This industry makes it very difficult to experiment, because in order to make anything there seems to have to be this sort of guarantee. For the most part, in order to get the money, you usually have to have pre-sold some sort of guarantee that means that you can’t really be&nbsp;creatively free. You are making it for a result because in order to [make it], you’ve had to have promised something. Continue reading...",
@@ -410,18 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-C1ibG9ja2J1c3Rlci0",
-      "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
-      "description": "‘K3G’ is one of India’s biggest ever blockbusters and retains a devoted audience. Director Karan Johar reflects on a different era of Indian cinema, and a story of fathers and sons he regrets is still relevant Karan Johar has not seen Kabhi Khushi Kabhie Gham for 25 years. The star-studded Bollywood film debuted at No 3 in the UK in December 2001 (behind Harry Potter and The Lord of the Rings) and has acquired nothing short of juggernaut status since. While visiting London to celebrate the film’s 25th anniversary, Johar confesses that he never watches his films and now plans to finally revisit “K3G” (as true fans know it, or Sometimes Happy Sometimes Sad in translation) for the first time since its release. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
-      "image": "https://i.guim.co.uk/img/media/15952184590f592c9e42ab546365484f1ef89792/130_0_2170_1736/master/2170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fed69fba45c94bcf1a64642c36a00648",
-      "publishedAt": "2026-12-14T12:36:45.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "guardian-nVzc28tYnJvdGhlcnM",
