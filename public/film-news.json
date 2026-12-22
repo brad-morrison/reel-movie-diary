@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:29:43.418Z",
+  "generatedAt": "2026-12-22T00:40:58.723Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-GUtMTIzNTIzNzkyNC8",
+      "title": "The ‘Dune: Part Three’ Opening Battle Required the Largest LED Wall Ever Built to Bring Icelandic Beaches to a Budapest Backlot",
+      "description": "Inside the largest and most technically complicated action sequence in Denis Villeneuve’s “Dune” trilogy.",
+      "url": "https://www.indiewire.com/features/podcast/dune-3-inside-opening-battle-1235237924/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB098.jpg?w=650",
+      "publishedAt": "2026-12-21T23:02:28.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzODM3Ny8",
+      "title": "Sophie Okonedo on Her Banner Year with ‘Mouse’ and ‘Clarissa,’ and Why She’s More Discerning Than Ever",
+      "description": "The veteran British theater actress launched Neon's \"Clarissa\" at Cannes, then saw IFC's \"Mouse\" win Best Supporting Actress from the New York Film Critics Circle. An Oscar nomination could follow.",
+      "url": "https://www.indiewire.com/awards/consider-this/sophie-okonedo-mouse-clarissa-interview-1235238377/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/GettyImages-2276099733.jpg?w=650",
+      "publishedAt": "2026-12-21T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-cy0xMjM1MjM4NDc1Lw",
+      "title": "No, Frank Ocean Is Not Releasing an A24 Movie to Theaters on Christmas",
+      "description": "Fans went wild with speculation after AMC Theatres posted a listing for \"Untitled A24 (12/25/26),\" but the real movie being screened is no mystery at all.",
+      "url": "https://www.indiewire.com/news/general-news/frank-ocean-movie-not-surprise-dropping-a24-rumors-1235238475/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/frank-ocean-courtesy.jpg?w=650",
+      "publishedAt": "2026-12-21T20:11:06.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-JzLTEyMzUyMzgxNDEv",
+      "title": "Indie Box Office Report Card: From ‘You Can See Everything’ to ‘Club Kid’ and ‘Behemoth!,’ Breaking Down the Fall’s Winners and Losers",
+      "description": "For every \"Wild Horse Nine\" and \"The Only Living Pickpocket in New York\" that did surprising business, there were movies like \"Charlie Harper\" and \"The Gallerist\" that disappeared.",
+      "url": "https://www.indiewire.com/news/box-office/indie-box-office-report-card-fall-winners-losers-1235238141/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDYOCA_EC147.jpg?w=650",
+      "publishedAt": "2026-12-21T19:25:22.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "guardian-lraXMtYW5pbWF0aW9u",
       "title": "The Angry Birds Movie 3 review – rage bait runs out of gas as phone game spinoff birdsplains climate crisis",
@@ -220,18 +268,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-bS0xMjM1MjM4MzMxLw",
-      "title": "Box Office: ‘Avengers: Doomsday’ Shattered Records With Massive $975 Million Global Debut. But Did It Solve the MCU’s Problems or Expose Them?",
-      "description": "With a B CinemaScore, bruising reviews, and a skittish reaction on Wall Street, why does a box office phenomenon seem like a cause for concern as well as celebration?",
-      "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD010.jpg?w=650",
-      "publishedAt": "2026-12-20T16:24:14.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
       "id": "guardian-UtbWFraW5nLWF0LTgw",
       "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
       "description": "Surviving cast members from Frank Capra’s 1946 Christmas classic talk about the legacy of one of the greatest American films ever made “It’s a wonderful life,” begins the voicemail message on Karolyn Grimes’s mobile phone. “You’ve reached Karolyn. Zuzu.” When Grimes returns the Guardian’s call soon after, the 86-year-old takes little prompting to say her most famous line: “Every time a bell rings, an angel gets his wings.” She spoke those words as a six-year-old while hoisted on the left shoulder of James Stewart in the emotional grand finale of It’s a Wonderful Life, a film that defined Christmas in the American century just as Charles Dickens’s A Christmas Carol defined it for Victorian Britain. Continue reading...",
@@ -256,18 +292,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-bC0xMjM1MjM4MzE1Lw",
-      "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’",
-      "description": "The \"Dune: Part Three\" star used his fourth time hosting \"Saturday Night Live\" to take aim at artificial intelligence.",
-      "url": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZDSO.jpg?w=650",
-      "publishedAt": "2026-12-20T07:17:12.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Chinese premiere of Dune: Part Three cancelled",
       "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
@@ -280,33 +304,9 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-1tLTEyMzUyMzgyODIv",
-      "title": "Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm?",
-      "description": "Without Infinity Vision to guide us, we were left to test the formats ourselves.",
-      "url": "https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB098.jpg?w=650",
-      "publishedAt": "2026-12-19T16:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-XItMTIzNTIzODE0NS8",
-      "title": "How Editor Joe Walker Wrangled the Massive ‘Dune: Part Three’ Into Submission",
-      "description": "The \"Dune\" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer.",
-      "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/DSC2561-c-Javier-Marcheselli.jpg?w=650",
-      "publishedAt": "2026-12-18T21:43:51.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-ZlLWJ1am9sZC1kZWFk",
       "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "description": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter . “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life. Continue reading...",
+      "description": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter . “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
       "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c7f62465e29fcb2092a57160e50fef8",
       "publishedAt": "2026-12-18T20:48:02.000Z",
