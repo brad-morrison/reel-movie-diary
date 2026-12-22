@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:40:58.723Z",
+  "generatedAt": "2026-12-22T12:31:45.932Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-cGF5LWF0dGVudGlvbg",
+      "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+      "description": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the mainstream via Denis Villeneuve’s remarkable film trilogy, but perhaps its most important idea has been overlooked in the process. The Orange Catholic Bible, the Duniverse’s main religious text, contains potentially the most memorable – and certainly the most timely – sentence Herbert ever wrote: “Thou shalt not make a machine in the likeness of a human mind.” It is also the explanation for why this distant future, with its ornithopters, spice harvesters, and stillsuits, does not also have its own version of ChatGPT. Artificial intelligence did exist, once, in the Duniverse – but more than 10,000 years before the birth of Paul Atreides, it ran out of control and tried to destroy all of humanity. Humanity fought back, and after an almost century-long war known as the Butlerian Jihad , the survivors collectively agreed that what is dead should stay dead. For ever. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+      "image": "https://i.guim.co.uk/img/media/9757a85edeb192c28aaafd338b8a9627b21d6b1d/369_0_1976_1582/master/1976.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=7e8acc5f9f38d4c931409f8b7d2cc4fd",
+      "publishedAt": "2026-12-22T07:00:57.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-GUtMTIzNTIzNzkyNC8",
       "title": "The ‘Dune: Part Three’ Opening Battle Required the Largest LED Wall Ever Built to Bring Icelandic Beaches to a Budapest Backlot",
@@ -65,7 +77,7 @@
     },
     {
       "id": "guardian-lraXMtYW5pbWF0aW9u",
-      "title": "The Angry Birds Movie 3 review – rage bait runs out of gas as phone game spinoff birdsplains climate crisis",
+      "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
       "description": "Any daffy charm the first two movie cash-ins managed against all odds to conjure is drearily absent in a turkey that should leave the franchise as dead as a dodo Their cultural impact might be the equivalent of guano on a parked car’s windscreen, but the first Angry Birds movies were unexpectedly diverting as well as profitable busywork both for digimators eager to generate a more agitated form of spectacle than Pixar would permit and gagsmiths kicking their heels between sitcom seasons. Third time out, and the fun and games are over. Gone are the laughs and the goofy flights of fancy; in their place, we get the neuroses of weary creatives birdsplaining their own inadequacies in the face of a potential global extinction event. It’s not the only disastrous paradigm shift here: critically, our feathered protagonists no longer seem all that angry. Series talisman Red (again voiced by Jason Sudeikis) was once a tufty, pig-tossing ball of rage but is now found slumping into middle age as a stay-at-home dad who his progeny view somewhere between embarrassment and outright irrelevance. But Bird Island has started to blow hot and cold – and yes, if ever you wanted to know how Angry Birds, the brand that built the first hundred datacentres, is going to address the climate crisis, now is your chance. Sudeikis leans into the useless-dad archetype that seemed tired 20 years ago in lame-brained 00s sitcoms, but he’s no good at selling the franchise’s relentless bird puns (“Rock out with your flock out”) and he’s barely needed for the mid-film montage that sees Red lip-syncing to Britney’s Stronger. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
       "image": "https://i.guim.co.uk/img/media/da9735a7e3e7c362b2bc44415a23758e05a2656a/313_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=2a6287e46436fcb46e7879ba54874f30",
@@ -266,18 +278,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-UtbWFraW5nLWF0LTgw",
-      "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
-      "description": "Surviving cast members from Frank Capra’s 1946 Christmas classic talk about the legacy of one of the greatest American films ever made “It’s a wonderful life,” begins the voicemail message on Karolyn Grimes’s mobile phone. “You’ve reached Karolyn. Zuzu.” When Grimes returns the Guardian’s call soon after, the 86-year-old takes little prompting to say her most famous line: “Every time a bell rings, an angel gets his wings.” She spoke those words as a six-year-old while hoisted on the left shoulder of James Stewart in the emotional grand finale of It’s a Wonderful Life, a film that defined Christmas in the American century just as Charles Dickens’s A Christmas Carol defined it for Victorian Britain. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
-      "image": "https://i.guim.co.uk/img/media/e86cfa984d73ad21a22dfc788ff1f73ec01570b9/2_0_5117_4095/master/5117.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b211fd8b0e68f09a47f18ff09059c94",
-      "publishedAt": "2026-12-20T10:00:04.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
