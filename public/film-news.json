@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:29:43.397Z",
+  "generatedAt": "2026-12-23T00:41:54.182Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 4
+      "articles": 3
     },
     "indiewire": {
       "ok": true,
@@ -16,11 +16,71 @@
   },
   "articles": [
     {
+      "id": "indiewire-E5LTEyMzUyMzYzOTYv",
+      "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since Covid",
+      "description": "This time a year ago, many doubted the theatrical business would ever get back to these levels.",
+      "url": "https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/MON1420_TRL_comp_SPI_v0153.1270-copy.jpg?w=650",
+      "publishedAt": "2026-12-23T00:10:23.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VyLTEyMzUyMzg3NDUv",
+      "title": "‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’",
+      "description": "“I really view the film as a period piece like ‘Oppenheimer,’\" the Best Original Screenplay contender told IndieWire. \"[It's] about the origin story of a powerful technology and our path to losing control over it.\"",
+      "url": "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1091RSS.jpg?w=650",
+      "publishedAt": "2026-12-22T22:53:54.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VyLTEyMzUyMzgwNjMv",
+      "title": "Is ‘Harry Potter’ Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?",
+      "description": "Hollywood may never stop making TV that resembles long movies — bloated, amorphous stories told with egregious delays between seasons — but 2026 showed signs the tide could finally be turning against these dreaded \"movie-shows.\"",
+      "url": "https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-and-TVs-Movie-Problem.jpg?w=650",
+      "publishedAt": "2026-12-22T19:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-FpLTEyMzUyMzg1MjYv",
+      "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
+      "description": "State Sen. Donzella James tells IndieWire about Georgia's legislative efforts to protect film and TV jobs from AI — and her own unsettling encounter with a digital version of herself on TikTok.",
+      "url": "https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2181279184.jpg?w=650",
+      "publishedAt": "2026-12-22T18:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-bi0xMjM1MjM4Njc1Lw",
+      "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
+      "description": "The superhero adventure is the 13th Marvel movie to hit the benchmark.",
+      "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-second-fastest-film-to-cross-1-billion-1235238675/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-6.56.28-AM.png?w=650",
+      "publishedAt": "2026-12-22T18:32:23.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
       "id": "indiewire-ZC0xMjM1MjM3ODQ1Lw",
       "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
       "description": "“Avengers” movies have specific demands, including spoilers, that make it difficult for VFX artists to do their best work.",
       "url": "https://www.indiewire.com/features/craft/why-avengers-doomsday-vfx-looks-so-bad-1235237845/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD042-1.jpg?w=650",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD054.jpg?w=650",
       "publishedAt": "2026-12-22T18:23:23.000Z",
       "sourceId": "indiewire",
       "source": "IndieWire",
@@ -184,42 +244,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-XctMTIzNTIzODM3Ny8",
-      "title": "Sophie Okonedo on Her Banner Year with ‘Mouse’ and ‘Clarissa,’ and Why She’s More Discerning Than Ever",
-      "description": "The veteran British theater actress launched Neon's \"Clarissa\" at Cannes, then saw IFC's \"Mouse\" win Best Supporting Actress from the New York Film Critics Circle. An Oscar nomination could follow.",
-      "url": "https://www.indiewire.com/awards/consider-this/sophie-okonedo-mouse-clarissa-interview-1235238377/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/05/GettyImages-2276099733.jpg?w=650",
-      "publishedAt": "2026-12-21T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM4NDc1Lw",
-      "title": "No, Frank Ocean Is Not Releasing an A24 Movie to Theaters on Christmas",
-      "description": "Fans went wild with speculation after AMC Theatres posted a listing for \"Untitled A24 (12/25/26),\" but the real movie being screened is no mystery at all.",
-      "url": "https://www.indiewire.com/news/general-news/frank-ocean-movie-not-surprise-dropping-a24-rumors-1235238475/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/frank-ocean-courtesy.jpg?w=650",
-      "publishedAt": "2026-12-21T20:11:06.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-JzLTEyMzUyMzgxNDEv",
-      "title": "Indie Box Office Report Card: From ‘You Can See Everything’ to ‘Club Kid’ and ‘Behemoth!,’ Breaking Down the Fall’s Winners and Losers",
-      "description": "For every \"Wild Horse Nine\" and \"The Only Living Pickpocket in New York\" that did surprising business, there were movies like \"Charlie Harper\" and \"The Gallerist\" that disappeared.",
-      "url": "https://www.indiewire.com/news/box-office/indie-box-office-report-card-fall-winners-losers-1235238141/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDYOCA_EC147.jpg?w=650",
-      "publishedAt": "2026-12-21T19:25:22.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-lraXMtYW5pbWF0aW9u",
       "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
       "description": "Any daffy charm the first two movie cash-ins managed against all odds to conjure is drearily absent in a turkey that should leave the franchise as dead as a dodo Their cultural impact might be the equivalent of guano on a parked car’s windscreen, but the first Angry Birds movies were unexpectedly diverting as well as profitable busywork both for digimators eager to generate a more agitated form of spectacle than Pixar would permit and gagsmiths kicking their heels between sitcom seasons. Third time out, and the fun and games are over. Gone are the laughs and the goofy flights of fancy; in their place, we get the neuroses of weary creatives birdsplaining their own inadequacies in the face of a potential global extinction event. It’s not the only disastrous paradigm shift here: critically, our feathered protagonists no longer seem all that angry. Series talisman Red (again voiced by Jason Sudeikis) was once a tufty, pig-tossing ball of rage but is now found slumping into middle age as a stay-at-home dad who his progeny view somewhere between embarrassment and outright irrelevance. But Bird Island has started to blow hot and cold – and yes, if ever you wanted to know how Angry Birds, the brand that built the first hundred datacentres, is going to address the climate crisis, now is your chance. Sudeikis leans into the useless-dad archetype that seemed tired 20 years ago in lame-brained 00s sitcoms, but he’s no good at selling the franchise’s relentless bird puns (“Rock out with your flock out”) and he’s barely needed for the mid-film montage that sees Red lip-syncing to Britney’s Stronger. Continue reading...",
@@ -230,30 +254,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzODIyOC8",
-      "title": "‘Titanique’ Live-Capture Coming to Movie Theaters in 2027 After Broadway Success",
-      "description": "Bleecker Street will take another onstage phenom to the big screen after breaking records with \"Hadestown\" over the summer.",
-      "url": "https://www.indiewire.com/news/business/titanique-broadway-coming-movie-theaters-1235238228/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/TitaniqueBroadwayBleeker.jpg?w=650",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ci0xMjM1MjM4NDI5Lw",
-      "title": "The Makeup and Hair Stylist Guild Loves Indie Darlings ‘I Love Boosters,’ ‘Obsession,’ and ‘Club Kid’",
-      "description": "Don't worry. \"Wicker,\" \"Digger,\" and \"The Odyssey\" also received MUAHS Guild award nominations.",
-      "url": "https://www.indiewire.com/awards/results/muahs-awards-nominations-i-love-boosters-digger-1235238429/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/03/I-LOVE-BOOSTERS_Still_02_Cropped_Courtesy-of-NEON.jpg?w=650",
-      "publishedAt": "2026-12-21T16:52:20.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
@@ -290,18 +290,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-      "description": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
-      "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6ed4/live/0687ac70-fd28-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-21T06:31:12.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
     },
     {
       "id": "guardian-ItZGVhZC1hZ2VkLTg2",
