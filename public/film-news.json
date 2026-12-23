@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:35:28.201Z",
+  "generatedAt": "2026-12-23T12:32:49.442Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 3
+      "articles": 8
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,114 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "description": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d327/live/50eff320-febe-11f1-b629-6b90790b66f4.jpg",
+      "publishedAt": "2026-12-23T12:30:29.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-RoLTEyMzUyMzg4MjUv",
+      "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
+      "description": "The \"The Good, The Bad and the Ugly\" and \"Dirty Harry\" star was a Hollywood throwback in more ways than one.",
+      "url": "https://www.indiewire.com/news/obituary/clint-eastwood-appreciation-icon-forged-uncompromising-path-1235238825/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2023/03/22The-Good-the-Bad-and-the-Ugly22.jpg?w=650",
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+      "description": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3001/live/73cabfd0-febc-11f1-b629-6b90790b66f4.jpg",
+      "publishedAt": "2026-12-23T10:38:28.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-RpZmljaWFsLW1vdmll",
+      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+      "description": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial intelligence (AI) agents built a virtual world, staged a group “wedding” and trained a small language model on their poetry, calling it their “daughter”. How romantic, said some. We’re all going to die! said everyone else. The spooky experiment unfolded inside OpenAI, one of the world’s most valuable and disruptive companies. Its rise is chronicled in a new biopic, Artificial , which tells how co-founder Sam Altman (Andrew Garfield) was fired and rehired in a 2023 boardroom coup and remains a leader of the multitrillion-dollar AI revolution. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+      "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/251_477_2820_2256/master/2820.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4893787994fb796f6ac0aecafbb9485e",
+      "publishedAt": "2026-12-23T10:00:29.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-WUtMTIzNTIzODU3Ny8",
+      "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
+      "description": "The Apple TV series wraps things up in a hail of bullets, but how confident are we that Fairhaven's favorite serial killer won't return?",
+      "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Nocturne_Photo_011001.jpg?w=650",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-GVhc2VkLWluLTIwMjY",
+      "title": "Christmas turkeys: the 11 worst films released in 2026",
+      "description": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former model and current first lady. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+      "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7bbf36afa6267d5928a7af6fd5e5e8f5",
+      "publishedAt": "2026-12-23T07:00:25.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Kevin McKidd 'back where it began' for new gang drama The Young Team",
+      "description": "The actor made his film debut 30 years ago in Small Faces - now he's returned to Scotland to film a new BBC series.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggl8r3z20o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/979b/live/1cd0b070-fe55-11f1-ba8e-a9e6b7c2da96.jpg",
+      "publishedAt": "2026-12-23T05:58:09.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-dHJpYnV0ZXMtZmlsbQ",
+      "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
+      "description": "Acclaimed actor died on his ranch in Carmel, California, the seaside town where he once served as mayor Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Tributes have flowed for Clint Eastwood, the acclaimed actor and Oscar-winning director who has died at 96 , remembered as a “teacher”, “the kindest” and “synonymous with filmmaking”. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor – known for his roles in films including The Good, the Bad and the Ugly – died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+      "image": "https://i.guim.co.uk/img/media/69630c9fefb1ee60a546dfd042d4279b168c436d/0_205_3754_3001/master/3754.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a0175e2a97273b94e67b6e8ed695f229",
+      "publishedAt": "2026-12-23T05:25:09.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-F9jYW1wYWlnbj1yc3M",
+      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+      "description": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae51/live/b2cb4150-fe80-11f1-903c-8ff8f294da8d.jpg",
+      "publishedAt": "2026-12-23T05:21:15.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
     {
       "id": "guardian-cGlyYWN5LXRoZW9yeQ",
       "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
@@ -30,7 +138,7 @@
     {
       "id": "indiewire-nMtMTIzNTIzODc5MC8",
       "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
-      "description": "Mario Lopez, Gary Sinise, and others reflect on the legacy of the \"Unforgiven\" and \"Dirty Harry\" star.",
+      "description": "Mario Lopez, Gary Sinise, Edgar Wright, and others reflect on the legacy of the \"Unforgiven\" and \"Dirty Harry\" star.",
       "url": "https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/",
       "image": "https://www.indiewire.com/wp-content/uploads/2024/12/MCDDIHA_EC004.jpg?w=650",
       "publishedAt": "2026-12-23T03:19:42.000Z",
@@ -40,9 +148,57 @@
       "category": "Movies"
     },
     {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-23T03:03:02.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-RfY2FtcGFpZ249cnNz",
+      "title": "In pictures: Clint Eastwood's life on screen and off",
+      "description": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0e9e/live/d6a41d10-fe7e-11f1-bcda-35d98c13ee31.jpg",
+      "publishedAt": "2026-12-23T02:35:21.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-RfY2FtcGFpZ249cnNz",
+      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-23T02:27:39.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-i1tb3ZpZS1tYWtpbmc",
+      "title": "Clint Eastwood – a monumental figure in movie-making",
+      "description": "Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood There’s hardly anyone in the movie business who can’t put in a claim for “multi-hyphenate” status, but Clint Eastwood was the real deal. A multi-award-winning, triple-barrelled director, producer and leading man for half a century, with credits in each of those columns that would satisfy any normal hardworking producer, director or actor. Remarkably, he also composed the scores for many of his films. But it was his grizzled face that made him a legend, a contentious icon of taciturn masculinity in so many westerns, thrillers and crime dramas. His “resting Eastwood” face comprised of the eyes screwed up as if staring into the sun, the mouth pulled back into a semi-snarl of incredulous disgust, the lines delivered in a subdued, dangerous whisper through clenched teeth, framed by a cowboy hat, or with the big 70s hair of his “Dirty Harry” Callahan movies, or partly obscured by the great cocked barrel of a .44 Magnum, aimed right into the camera lens. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
+      "image": "https://i.guim.co.uk/img/media/02c83e792266a8d687fa59e79711f58a097f8331/0_283_2608_1565/master/2608.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=e1756dac40b6a2d9d612cc0c922b5adc",
+      "publishedAt": "2026-12-23T02:20:57.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
       "id": "guardian-i1kZWFkLWFnZWQtOTY",
       "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "description": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. Arons said the actor died “among the rolling hills and old growth oaks, madrones and pines” on his ranch in Carmel, California, the seaside town where he once served as mayor. She described Eastwood as “a towering, singular figure in the entertainment industry”. Continue reading...",
+      "description": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. Arons said the actor died “among the rolling hills and old growth oaks, madrones and pines” on his ranch in Carmel, California, the seaside town where he once served as mayor. She described Eastwood as “a towering, singular figure in the entertainment industry”. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
       "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e76237b96dec8fd091aa3b0683ae5efc",
       "publishedAt": "2026-12-23T02:07:09.000Z",
@@ -196,64 +352,16 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-XotMTIzNTIzODUwOC8",
-      "title": "People Are Going to Movie Theaters Regularly Again — Cinema United Says 34 Percent See at Least Six Films a Year",
-      "description": "The Strength of Theatrical Exhibition report for 2026 found Gen Z, loyalty programs, and depth among movies outside the Top 20 all helped drive box office success.",
-      "url": "https://www.indiewire.com/news/box-office/cinema-united-report-2026-34-percent-see-6-films-year-gen-z-1235238508/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Celebration-Cinema-Nolan-Fans.jpg?w=650",
-      "publishedAt": "2026-12-22T15:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-3QtMTIzNTIzNzg0NC8",
-      "title": "Forget the Full Orchestra: How the ‘Wicker’ Score Found Magic in Recorders",
-      "description": "Composer Anna Meredith tells IndieWire about pushing an experimentally simple score to sound like the strangely magical world of \"Wicker.\"",
-      "url": "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWICK_EC029.jpg?w=650",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-aW4tdGhlLWp1bmdsZQ",
-      "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
-      "description": "Thirty years on from the first shake of the dice, this last round of body-hopping hijinks offers low-key comedy riposte to massive mythic franchises For the fifth and reportedly last time, the players, avatars, demo avatars, mystic creatures, heroes and heroines have returned for another good-natured romp in the depthless world of Jumanji, a movie which, as ever, cheerfully revives memories of Indiana Jones and Romancing the Stone – and indeed, gaming from a more innocent age. This isn’t Grand Theft Auto we’re talking about; it reminds me of a homeopathically diluted version of The Man Who Would Be King. In this outing, the four human players – Spencer (Alex Wolff), Martha (Morgan Turner), Fridge (Ser’Darius Blain) and Bethany (Madison Iseman) – are pondering putting aside these VR digital hijinks for good and taking a real-world, analogue trip to the Amazon. But Jumanji fans could be forgiven for detecting a certain Reichenbach Falls energy to the final moments. Our fantastic four are once again back at their smalltown cafe; college students these days, of course, and home for the Christmas break. The older generation is represented by Spencer’s grandfather Eddie (Danny DeVito), his aunt Nora from the original 1995 movie (Bebe Neuwirth) and his mother, Janice (Marin Hinkle) – on whom the cafe’s chef, Donatas (Dan Hildebrand), has a shy crush. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
-      "image": "https://i.guim.co.uk/img/media/c11895d9c65dc26025bb6c0ead3f970e67770bb5/335_0_3331_2666/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=52c6113d73c8c3a7012548e6dff818ce",
-      "publishedAt": "2026-12-22T14:00:06.000Z",
+      "id": "guardian-13YXRjaC1pbi0yMDI2",
+      "title": "It is a Christmas classic – but in 2026, It’s a Wonderful Life is becoming an anxiety-inducing watch",
+      "description": "Compassion wins over greed in Frank Capra’s film, but the humanity and generosity shown feels as unlikely today as lassoing the moon Get our weekend culture and lifestyle email There are many scenes in Frank Capra’s 1946 film that continue to resonate with emotion and drama every time the ubiquitous Christmas film hits screens big and small each December. The famous ending, a celebration of redemption and altruism, is one. Another is when George Bailey (James Stewart) “lassos the moon” on the night he first courts Mary Hatch (Donna Reed). Or the dark moment when George realises he is somehow moving through an alternative world in which he was never born. But there is another one that occurs during the film’s first half: Giuseppe Martini (William Edmunds), an Italian immigrant and a local bar owner in the fictional Bedford Falls, celebrates moving into a new home that he has bought thanks to a mortgage from Bailey Building & Loan. The company’s director, George, and his wife, Mary, are on hand to help Giuseppe and his family move in. A passerby asks what’s going on – and if Giuseppe has rented a new house. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
+      "image": "https://i.guim.co.uk/img/media/e86cfa984d73ad21a22dfc788ff1f73ec01570b9/0_0_5121_4095/master/5121.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=68dc343b1d782ef3cb52acf27c9ef459",
+      "publishedAt": "2026-12-22T14:00:07.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "guardian-d2l0aC1zcG9pbGVycw",
-      "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
-      "description": "Denis Villeneuve’s ‘free adaptation’ of Dune: Messiah takes us back to Arrakis with new characters, dizzying spectacle and ominous visions It was perhaps a foregone conclusion that Dune: Part Three would pull audiences to theaters; the final installment of Denis Villeneuve’s austere space epic assembled more millennial movie stars than anything short of Avengers: Doomsday , with which it shared the all-time biggest opening weekend in North America, and promised a complete arc for the most visionary and genuinely strange blockbuster franchise this decade. Less guaranteed was what audiences would find when they got there. If Frank Herbert’s 1965 sci-fi tome was notoriously difficult to adapt, then his follow-ups, full of worm-gods, philosophical treatises and esoteric lore, might be downright impossible. But Villeneuve assured that he was pulled back to Arrakis by a desire to land the colossal spaceship smoothly – to be “severe with the material”, to “not be complacent”. And now, three years after we left Timothée Chalamet’s Paul Atreides on the brink of breaking bad – assuming the emperor’s throne, unleashing a holy war and abandoning his lover Chani (Zendaya) for a strategic marriage in one fell swoop – we can finally assess the severity of Villeneuve’s vision. It goes without saying that Dune: Part Three is visually arresting, a spectacle of immaculate craft. As for everything else, from a sandworm heist plot to Robert Pattinson’s latest freakazoid, well … it really depends on who you ask. Spoilers ahead, but presuming you too have journeyed back to the distant galactic future … let’s discuss. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
-      "image": "https://i.guim.co.uk/img/media/5330b826ded02091e3469901cebcbbc3be6aff81/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bd3ec50aa73d01dfe4f58f3e78356b82",
-      "publishedAt": "2026-12-22T12:46:11.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Actor 'giddy' at seeing himself in Adrian Mole",
-      "description": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5746/live/6782a9e0-fdf4-11f1-aeca-836e7cd560a6.png",
-      "publishedAt": "2026-12-22T12:42:37.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "TV"
+      "category": "Classics"
     },
     {
       "id": "guardian-cGF5LWF0dGVudGlvbg",
@@ -265,30 +373,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-lraXMtYW5pbWF0aW9u",
-      "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
-      "description": "Any daffy charm the first two movie cash-ins managed against all odds to conjure is drearily absent in a turkey that should leave the franchise as dead as a dodo Their cultural impact might be the equivalent of guano on a parked car’s windscreen, but the first Angry Birds movies were unexpectedly diverting as well as profitable busywork both for digimators eager to generate a more agitated form of spectacle than Pixar would permit and gagsmiths kicking their heels between sitcom seasons. Third time out, and the fun and games are over. Gone are the laughs and the goofy flights of fancy; in their place, we get the neuroses of weary creatives birdsplaining their own inadequacies in the face of a potential global extinction event. It’s not the only disastrous paradigm shift here: critically, our feathered protagonists no longer seem all that angry. Series talisman Red (again voiced by Jason Sudeikis) was once a tufty, pig-tossing ball of rage but is now found slumping into middle age as a stay-at-home dad who his progeny view somewhere between embarrassment and outright irrelevance. But Bird Island has started to blow hot and cold – and yes, if ever you wanted to know how Angry Birds, the brand that built the first hundred datacentres, is going to address the climate crisis, now is your chance. Sudeikis leans into the useless-dad archetype that seemed tired 20 years ago in lame-brained 00s sitcoms, but he’s no good at selling the franchise’s relentless bird puns (“Rock out with your flock out”) and he’s barely needed for the mid-film montage that sees Red lip-syncing to Britney’s Stronger. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
-      "image": "https://i.guim.co.uk/img/media/da9735a7e3e7c362b2bc44415a23758e05a2656a/313_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=2a6287e46436fcb46e7879ba54874f30",
-      "publishedAt": "2026-12-21T17:00:40.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6f8/live/674a1420-fd38-11f1-bbf3-2f61110603a9.jpg",
-      "publishedAt": "2026-12-21T13:01:36.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -322,18 +406,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
       "image": "https://i.guim.co.uk/img/media/d405a883cdf9dfe007ed806fd02d2a6badae62da/625_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=95cb753b3833959ce656ff6372759e61",
       "publishedAt": "2026-12-21T05:00:27.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-ZlLWJ1am9sZC1kZWFk",
-      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "description": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter . “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-      "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c7f62465e29fcb2092a57160e50fef8",
-      "publishedAt": "2026-12-18T20:48:02.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
@@ -410,18 +482,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Trailers"
-    },
-    {
-      "id": "guardian-LWdsb2Jlcy1zdXJnZQ",
-      "title": "Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge",
-      "description": "Nine nominations put the epic in pole position, while Olivia Wilde’s The Invite also enjoys a strong showing The Odyssey leads the pack with nine as Digger scores a surprise pair Full list of nominations The starting gun for movie awards season has been fired … and it’s perhaps a disconcerting moment for fans of You Can See Everything , the teasing, sensationally unpredictable documentary about fraudster Elizabeth Holmes, which has been the talk of the cinema and media worlds, but as a documentary is largely ineligible for most of the Golden Globes. It has got a single nomination, in the slippery cinematic and box office achievement category, a nebulous subheading for films regarded as somehow too successful to ignore. (YCSE shares this with the celebratory Michael Jackson early-years biopic Michael and the brilliant concept horror Backrooms ; also single-noms.) Perhaps the poor showing for You Can See Everything was to be expected. But everyone concerned with the mighty trilogy closer Dune: Part Three could well be miffed with their single nom, for Hans Zimmer’s music. Otherwise it looks like another mighty tidal wave for Christopher Nolan and his massive adaptation of The Odyssey , which is in the lead with nine nominations. It seems as if the awards voters have responded – understandably enough – to the pure, exhilarating ambition of Nolan’s film and his conviction that cinema on a grand scale, experienced communally in movie theatres, is important and uplifting, and that a grand narrative from classical literature about PTSD can be perceived as relevant to today’s war-torn world. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/07/christopher-nolans-the-odyssey-awards-season-nominations-golden-globes-surge",
-      "image": "https://i.guim.co.uk/img/media/f8aff1b73a2f3117db9677dd9d2b2687504f88c8/0_0_2444_1955/master/2444.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=09ae5683172b1affdd4641603be48e72",
-      "publishedAt": "2026-12-07T17:30:54.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "guardian-cm9vZ2UtZGlja2Vucw",
