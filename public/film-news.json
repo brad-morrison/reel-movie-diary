@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:32:49.442Z",
+  "generatedAt": "2026-12-23T18:30:18.169Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 8
+      "articles": 9
     },
     "indiewire": {
       "ok": true,
@@ -17,14 +17,122 @@
   "articles": [
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-      "description": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d327/live/50eff320-febe-11f1-b629-6b90790b66f4.jpg",
-      "publishedAt": "2026-12-23T12:30:29.000Z",
+      "title": "Five of Clint Eastwood's essential films and how to watch them",
+      "description": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9308/live/942787d0-fef4-11f1-b2da-2b3f653cd9b4.jpg",
+      "publishedAt": "2026-12-23T17:53:00.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
+      "category": "Classics"
+    },
+    {
+      "id": "guardian-cGhlci1mcmF5bGluZw",
+      "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
+      "description": "Eastwood rescued the cowboy film several times, returning just often enough to make it seem as if his character had continued to live even while we weren’t watching Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Three western characters – the good, the bad and the ugly of the title, or rather Clint Eastwood, Lee Van Cleef and Eli Wallach – meet for a final settling of accounts in the middle of a huge military cemetery during the American civil war, accompanied by Ennio Morricone’s triumphant mariachi anthem. The traditional Hollywood duel between the good guy and the bad guy, which had ended countless cowboy films, has become an Italian “triello” filmed in northern Spain, in a circular rather than a linear arena. We cut from hands slowly creeping towards guns, to twitching faces, to apprehensive eyes – in increasingly extreme closeup. All except for “the good”, who somehow manages to stay in control of the proceedings by doing very little. Both director Sergio Leone and actor Eastwood knew exactly what they were doing. They knew that where Eastwood’s screen persona was concerned, less was more. Eastwood was very unusual among actors, because he fought to be given fewer lines. Together, he and Leone developed the character of the “Man With No Name”: cool, professional, laid-back and stylish, with his poncho, designer stubble and short Toscano cigar. A survivor rather than a crusader, partly inspired by Akira Kurosawa’s samurai film Yojimbo, in a brutal world of dog eat dog. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+      "image": "https://i.guim.co.uk/img/media/bb950ccad6d75d1b7b77d610f41ad4edc2075e0b/157_6_2885_2307/master/2885.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=f3d75faecfb04f8194a6469963cb8a60",
+      "publishedAt": "2026-12-23T16:54:28.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+      "publishedAt": "2026-12-23T16:02:19.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dy0xMjM1MjM2ODExLw",
+      "title": "The Most Important Details in ‘Cliff Booth’ Are the Ones You Can’t See",
+      "description": "\"The Further Mis-Adventures of Cliff Booth\" set decorator Jan Pascale talks about making 1977 Los Angeles come alive for the actors as well as the audience.",
+      "url": "https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX009.jpg?w=650",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-mlkZW8tb2JpdHVhcnk",
+      "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
+      "description": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international stardom in Sergio Leone’s Man With No Name trilogy. His Hollywood profile soared in the 1970s as his taciturn style meshed brilliantly with the Dirty Harry series of violent, moralistic thrillers. Meanwhile, he reinvented himself as a director, pioneering an American revival of the western and becoming one of Hollywood’s most acclaimed film-makers. The Guardian's Peter Bradshaw talks us through Eastwood's extraordinary career. Continue reading...",
+      "url": "https://www.theguardian.com/film/video/2026/dec/23/a-giant-of-american-cinema-the-life-of-clint-eastwood-video-obituary",
+      "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/51_0_2742_2194/master/2742.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=996f794a2178a622e7a81100e300998a",
+      "publishedAt": "2026-12-23T15:08:49.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-C13aWxsZW0tZGFmb2U",
+      "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+      "description": "Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite Robert Eggers has created a tiring folk horror about the mythology of the werewolf, rampaging through medieval England – or rather Englonde – in the villagey mud and driving rain, in stark near-monochrome. It is a place of rural poverty, wretchedness, violence and ugly people in smocks. A place where bestial degradation is so widespread that anyone can pretty much turn into a werewolf without anyone else noticing. And the werewolf is of course called werwulf , because thatte is how folke speken hereabouts in thyss fylme, they speken in reale olden-dayes speke, ryght roughe and gutturalle and raspinge and vyolente, as if Geoffrey Chaucer were a Millwalle supporter, and when a manne muste say a worde like “knife” or “know” or “knead” thenne fulle welle ye know he shall say “ka-neef” or “ka-no” or “ka-need” because that letter “kay” is super gutturalle . Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+      "image": "https://i.guim.co.uk/img/media/7fa05684486597046848ed6e06c33de25c5d2dac/299_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=ffb0f445fa52648e7ff331a0d41318be",
+      "publishedAt": "2026-12-23T15:00:37.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-nMtMTIzNTIzODMyMC8",
+      "title": "‘Werwulf’ Review: Robert Eggers’ Outrageously Powerful, Repulsive, Merciless, and Brilliant Horror Folk Tale Is the Darkest Studio Movie in Years",
+      "description": "Not perhaps since Darren Aronofsky’s “mother!” has a filmmaker, under the awning of a studio, so set himself up to be pilloried by the masses. Happy holidays!",
+      "url": "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC011.jpg?w=650",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-ZS0xMjM1MjM4NzYzLw",
+      "title": "‘Chronovisor’ Comes Home for Christmas: One of the Year’s Best Movies Is Releasing on VOD for One Week Only",
+      "description": "Grasshopper is giving the gift of archival conspiracy investigations with a limited digital release of the film, beginning on Christmas Day.",
+      "url": "https://www.indiewire.com/news/general-news/chronovisor-vod-streaming-release-date-1235238763/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/Anne-Laure-Sellier_Courtesy-of-Grasshopper-Film.jpg?w=650",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-9uLTEyMzUyMzg0Njkv",
+      "title": "‘Anything but Ghosts’ Trailer: Curry Barker’s ‘Obsession’ Horror-Comedy Follow-Up Is Finally Revealed",
+      "description": "The writer-director also stars in the ghostbusting horror-comedy alongside his \"Obsession\" actor Cooper Tomlinson.",
+      "url": "https://www.indiewire.com/news/trailers/anything-but-ghosts-trailer-curry-barker-obsession-1235238469/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/4263_D015_00264r.jpg?w=650",
+      "publishedAt": "2026-12-23T14:36:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Trailers"
+    },
+    {
+      "id": "indiewire-N1LTEyMzUyMzg4Mzcv",
+      "title": "With ‘Avengers: Doomsday’ and ‘Secret Wars,’ Marvel Studios Is Testing the Limits of Adapting Comic Books into Live-Action Cinema",
+      "description": "The two \"Avengers\" films are obscenely expensive ways to go about restarting the MCU, both in budget and brand equity. It’s also not clear they will be able to streamline the company's cinematic output.",
+      "url": "https://www.indiewire.com/news/analysis/avengers-doomsday-secret-wars-marvel-comic-book-problem-mcu-1235238837/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-8.35.10-AM.png?w=650",
+      "publishedAt": "2026-12-23T14:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -173,7 +281,7 @@
     },
     {
       "id": "bbc-RfY2FtcGFpZ249cnNz",
-      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
       "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
       "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
@@ -256,42 +364,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-FpLTEyMzUyMzg1MjYv",
-      "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
-      "description": "State Sen. Donzella James tells IndieWire about Georgia's legislative efforts to protect film and TV jobs from AI — and her own unsettling encounter with a digital version of herself on TikTok.",
-      "url": "https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2181279184.jpg?w=650",
-      "publishedAt": "2026-12-22T18:45:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-bi0xMjM1MjM4Njc1Lw",
-      "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
-      "description": "The superhero adventure is the 13th Marvel movie to hit the benchmark.",
-      "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-second-fastest-film-to-cross-1-billion-1235238675/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-6.56.28-AM.png?w=650",
-      "publishedAt": "2026-12-22T18:32:23.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZC0xMjM1MjM3ODQ1Lw",
-      "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
-      "description": "“Avengers” movies have specific demands, including spoilers, that make it difficult for VFX artists to do their best work.",
-      "url": "https://www.indiewire.com/features/craft/why-avengers-doomsday-vfx-looks-so-bad-1235237845/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD054.jpg?w=650",
-      "publishedAt": "2026-12-22T18:23:23.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
       "description": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
@@ -304,42 +376,6 @@
       "category": "Trailers"
     },
     {
-      "id": "guardian-F2aWQtY29yZW5zd2V0",
-      "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
-      "description": "The emotional story of 80s NFL star John Tuggle gracefully comes to life in Jonathan Levine’s nuanced film Warning: this review contains spoilers. Never seen a tough guy cry? Buy a ticket for Mr Irrelevant, a sports flick timed for Christmas that is bound to have hard hearts the world over kvelling over the meaning of football. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
-      "image": "https://i.guim.co.uk/img/media/c85cc4a0cfc5565275f1a99cfe69c0e48292a4bb/460_0_3750_3001/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=e56039e47a12e147113e1b179c3b07a7",
-      "publishedAt": "2026-12-22T16:32:30.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-bC0xMjM1MjM4NTg1Lw",
-      "title": "‘Mr. Irrelevant’ Review: David Corenswet Proves His Movie Star Potential in a Very Likable Football Weepie",
-      "description": "\"Rudy\" meets \"50/50\" in Jonathan Levine's well-acted biopic about Giants legend John Tuttle, the first person to make an NFL team after being picked last in the draft.",
-      "url": "https://www.indiewire.com/criticism/movies/mr-irrelevant-review-david-corenswet-movie-star-potential-1235238585/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MRIR_21081R_1.jpg?w=650",
-      "publishedAt": "2026-12-22T16:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-GEtMTIzNTIzNzg0My8",
-      "title": "Why Do Hallmark Christmas Movies Look Like They Could Take Place Anywhere? Blame Canada.",
-      "description": "How Winnipeg became the Christmas movie capital of the world.",
-      "url": "https://www.indiewire.com/features/craft/why-hallmark-christmas-movies-are-shot-in-winnipeg-canada-1235237843/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MV5BMGY5ZDllMDEtNmZlYy00YTVmLWE2N2QtNzkxZjFhZWRhODkwXkEyXkFqcGc@._V1_.jpg?w=650",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-24tYmVuLXN0aWxsZXI",
       "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
       "description": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86 Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Lance Henriksen: a life in pictures Actors, friends and fellow celebrities have been paying tribute to Lance Henriksen after the Aliens and Terminator star’s death aged 86. “Lance was a dear friend for over four decades who always inspired me with his absolute love of acting,” said director James Cameron in an email to the Guardian. “He played well over 200 characters in movies and TV, and his approach to every one was the same: total commitment. He would search for an object or an article of clothing for each and build a character around it. Continue reading...",
@@ -350,18 +386,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-13YXRjaC1pbi0yMDI2",
-      "title": "It is a Christmas classic – but in 2026, It’s a Wonderful Life is becoming an anxiety-inducing watch",
-      "description": "Compassion wins over greed in Frank Capra’s film, but the humanity and generosity shown feels as unlikely today as lassoing the moon Get our weekend culture and lifestyle email There are many scenes in Frank Capra’s 1946 film that continue to resonate with emotion and drama every time the ubiquitous Christmas film hits screens big and small each December. The famous ending, a celebration of redemption and altruism, is one. Another is when George Bailey (James Stewart) “lassos the moon” on the night he first courts Mary Hatch (Donna Reed). Or the dark moment when George realises he is somehow moving through an alternative world in which he was never born. But there is another one that occurs during the film’s first half: Giuseppe Martini (William Edmunds), an Italian immigrant and a local bar owner in the fictional Bedford Falls, celebrates moving into a new home that he has bought thanks to a mortgage from Bailey Building & Loan. The company’s director, George, and his wife, Mary, are on hand to help Giuseppe and his family move in. A passerby asks what’s going on – and if Giuseppe has rented a new house. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
-      "image": "https://i.guim.co.uk/img/media/e86cfa984d73ad21a22dfc788ff1f73ec01570b9/0_0_5121_4095/master/5121.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=68dc343b1d782ef3cb52acf27c9ef459",
-      "publishedAt": "2026-12-22T14:00:07.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "guardian-cGF5LWF0dGVudGlvbg",
@@ -386,18 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Reviews"
-    },
-    {
-      "id": "guardian-ItZGVhZC1hZ2VkLTg2",
-      "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
-      "description": "The prolific actor had more than 250 roles across sci-fi, horror and drama films and TV, including Steven Spielberg’s Close Encounters of the Third Kind Lance Henriksen: a life in pictures Lance Henriksen, who played Bishop in the Alien film franchise and Frank Black in the TV series Millennium, has died. He was 86. Henriksen’s family posted a statement to the actor’s social media accounts , saying: “Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart. He was, and will remain, larger than life.” Continue reading...",
-      "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
-      "image": "https://i.guim.co.uk/img/media/a259d4b3b0a7a8ffb7b06d3c49964a1771c464d3/507_262_2866_2293/master/2866.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01fc7180bf1d0ce2b292b9e2774f1776",
-      "publishedAt": "2026-12-21T05:07:23.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-eWluZy1ldmVyeW9uZQ",
