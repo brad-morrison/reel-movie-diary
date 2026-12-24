@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:30:18.169Z",
+  "generatedAt": "2026-12-24T00:41:46.618Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 9
+      "articles": 10
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,66 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-ZS0xMjM1MjM1NjU1Lw",
+      "title": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for",
+      "description": "We already have a great coming-of-age magic story at home. No need to line JK Rowlings' pockets.",
+      "url": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/178562_0563_4f75972f.jpeg?w=650",
+      "publishedAt": "2026-12-23T21:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-XItMTIzNTIzNDI0NS8",
+      "title": "‘Tender Loving Care’ Star Kate O’Flynn Is Having the Best Year Ever, but She Hasn’t Kicked Her Imposter Syndrome Just Yet",
+      "description": "Armed with her first Emmy (for smash hit \"Widow's Bay\"), a sunny attitude, and a heartbreaking role in Mike Leigh's latest, the British breakout years in the making tells IndieWire how her latest film came together and what she's learned from a crazy year.",
+      "url": "https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDTELO_EC002.jpg?w=650",
+      "publishedAt": "2026-12-23T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-ZS0xMjM1MjM5MDg4Lw",
+      "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
+      "description": "The story draws on theater traditions from Greek tragedy to commedia dell'arte and is set in a pressure cooker of a New York estate.",
+      "url": "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Monochrome-Editorial-Portrait-Grid.png?w=650",
+      "publishedAt": "2026-12-23T20:14:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-d29vZC1wb2xpdGljcw",
+      "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+      "description": "The actor was a political free spirit who supported Republicans and Democrats and ultimately identified as a libertarian The death of a former mayor of Carmel-by-the-Sea, California, would not normally be cause for an outpouring of heartfelt eulogies from Washington. But when that ex-official is Clint Eastwood, the actor and director who led Carmel from 1986 to 1988, and who died at his ranch there on Tuesday at the age of 96, Republicans were eager to claim his political legacy. Continue reading...",
+      "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+      "image": "https://i.guim.co.uk/img/media/4a06f0dd84287b57695ae0d1490953c9a67f4a0a/6_0_3030_2424/master/3030.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=18aa6acca8975366d1d88db80950f4b8",
+      "publishedAt": "2026-12-23T19:17:00.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Translator used local dialects in Welsh-dubbed Star Wars",
+      "description": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
+      "url": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b9ee/live/2999a410-fefa-11f1-b2da-2b3f653cd9b4.jpg",
+      "publishedAt": "2026-12-23T19:01:26.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Five of Clint Eastwood's essential films and how to watch them",
@@ -40,11 +100,23 @@
       "category": "Movies"
     },
     {
+      "id": "guardian-MtbGl2ZS11cGRhdGVz",
+      "title": "Clint Eastwood: tributes and reaction after iconic Hollywood star’s death aged 96 – as it happened",
+      "description": "Academy pays tribute to legacy of actor and director who ‘continually challenged our understanding of strength, vulnerability and what it means to be human’ Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Tribute: Clint was a monumental figure in movie-making Share your tributes and memories of Clint Eastwood Clint Eastwood directed dozens of movies and starred in many of them, not to mention appearing in countless films by other directors. He has a staggering body of work. In a post titled “RIP to a genius”, which bids farewell to the Hollywood titan, CNN’s Jake Tapper has listed his favourite Eastwood movies. Unforgiven Dirty Harry Gran Torino In the Line of Fire Million Dollar Baby Unforgiven Million Dollar Baby Mystic River Letters from Iwo Jima Richard Jewell Continue reading...",
+      "url": "https://www.theguardian.com/film/live/2026/dec/23/clint-eastwood-death-reaction-cause-tributes-movies-live-updates",
+      "image": "https://i.guim.co.uk/img/media/129fcacc519b7d88f54b10540a52ec2a12019c03/19_0_5041_4035/master/5041.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=f9a381ec9e63b6adb92bba5f8374b6c1",
+      "publishedAt": "2026-12-23T16:11:45.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
       "publishedAt": "2026-12-23T16:02:19.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
@@ -184,18 +256,6 @@
       "category": "TV"
     },
     {
-      "id": "guardian-GVhc2VkLWluLTIwMjY",
-      "title": "Christmas turkeys: the 11 worst films released in 2026",
-      "description": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former model and current first lady. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-      "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7bbf36afa6267d5928a7af6fd5e5e8f5",
-      "publishedAt": "2026-12-23T07:00:25.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Kevin McKidd 'back where it began' for new gang drama The Young Team",
       "description": "The actor made his film debut 30 years ago in Small Faces - now he's returned to Scotland to film a new BBC series.",
@@ -210,7 +270,7 @@
     {
       "id": "guardian-dHJpYnV0ZXMtZmlsbQ",
       "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
-      "description": "Acclaimed actor died on his ranch in Carmel, California, the seaside town where he once served as mayor Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Tributes have flowed for Clint Eastwood, the acclaimed actor and Oscar-winning director who has died at 96 , remembered as a “teacher”, “the kindest” and “synonymous with filmmaking”. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor – known for his roles in films including The Good, the Bad and the Ugly – died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading...",
+      "description": "Acclaimed actor died on his ranch in Carmel, California, the seaside town where he once served as mayor Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Clint Eastwood, the acclaimed actor and Oscar-winning director who has died at 96 , is being remembered as a “teacher”, “the kindest” and “synonymous with filmmaking”. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor – known for his roles in films including The Good, the Bad and the Ugly – died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
       "image": "https://i.guim.co.uk/img/media/69630c9fefb1ee60a546dfd042d4279b168c436d/0_205_3754_3001/master/3754.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a0175e2a97273b94e67b6e8ed695f229",
       "publishedAt": "2026-12-23T05:25:09.000Z",
@@ -328,42 +388,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-E5LTEyMzUyMzYzOTYv",
-      "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since COVID",
-      "description": "This time a year ago, many doubted the theatrical business would ever get back to these levels.",
-      "url": "https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/07/MON1420_TRL_comp_SPI_v0153.1270-copy.jpg?w=650",
-      "publishedAt": "2026-12-23T00:10:23.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VyLTEyMzUyMzg3NDUv",
-      "title": "‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’",
-      "description": "“I really view the film as a period piece like ‘Oppenheimer,’\" the Best Original Screenplay contender told IndieWire. \"[It's] about the origin story of a powerful technology and our path to losing control over it.\"",
-      "url": "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1091RSS.jpg?w=650",
-      "publishedAt": "2026-12-22T22:53:54.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-VyLTEyMzUyMzgwNjMv",
-      "title": "Is ‘Harry Potter’ Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?",
-      "description": "Hollywood may never stop making TV that resembles long movies — bloated, amorphous stories told with egregious delays between seasons — but 2026 showed signs the tide could finally be turning against these dreaded \"movie-shows.\"",
-      "url": "https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-and-TVs-Movie-Problem.jpg?w=650",
-      "publishedAt": "2026-12-22T19:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
       "description": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
@@ -398,18 +422,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-YXktYm94LW9mZmljZQ",
-      "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-      "description": "Marvel blockbuster overtakes Spider-Man: Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office history Early box office results suggest that hotly anticipated superhero movie Avengers: Doomsday has broken Spider-Man: Brand New Day’s record for the biggest opening weekend in North America, as well as underpinning the highest-earning weekend at North American cinemas in conjunction with its “Dunesday” partner, Dune: Part Three . According to estimates by box office data site The Numbers , Avengers: Doomsday has taken $365m (£286m) in the US and Canada on the first three days of its release, showing in more than 4,000 theatres. If confirmed, this would put it ahead of Brand New Day’s $360m (£282m) , which was released in July. This follows Doomsday’s record $75m (£59m) for single-day “preview” screenings on Thursday, overtaking the previous best of $72m (£56m) by Brand New Day. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-      "image": "https://i.guim.co.uk/img/media/6f2b7cb893042a5aa6f80fdef3b08fa83df01296/1074_0_2614_2092/master/2614.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b234b03fa93984a684f566636921940",
-      "publishedAt": "2026-12-21T11:28:45.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "guardian-eWluZy1ldmVyeW9uZQ",
