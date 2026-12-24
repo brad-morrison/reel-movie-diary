@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:41:46.618Z",
+  "generatedAt": "2026-12-24T06:35:44.318Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 10
+      "articles": 9
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-RfY2FtcGFpZ249cnNz",
+      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+      "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-24T03:00:39.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-ZS0xMjM1MjM1NjU1Lw",
       "title": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for",
@@ -280,18 +292,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-F9jYW1wYWlnbj1yc3M",
-      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-      "description": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
-      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae51/live/b2cb4150-fe80-11f1-903c-8ff8f294da8d.jpg",
-      "publishedAt": "2026-12-23T05:21:15.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-cGlyYWN5LXRoZW9yeQ",
       "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
       "description": "Beyoncé and Meghan, Duchess of Sussex have both faced similar accusations of faking their pregnancies – which reveal a lot about the surveillance of women’s bodies Deciding on an appropriate outfit can be surprisingly difficult if you are a woman. Wear shorts to the gym and US comedian Shane Gillis will accuse you, as he did in October, of being “dressed like a whore”. Wear a burkini to a French beach and you might spark a moral panic. Wear a cape-style top that reveals your pregnant belly to a movie premiere and online sleuths will decide that you are faking your pregnancy. Anne Hathaway knows all about that last conundrum. In August, the actor had the temerity to attend the premiere of her sci-fi film The End of Oak Street while wearing an outfit that showed off her third-trimester stomach. The horror! Social media was immediately full of pregnancy truthers declaring that the bump was fake. And I don’t mean rude statements from a handful of weirdos – I’m talking hundreds of comments from people convinced that Hathaway, who was 43 at the time, was wearing a prosthetic. Continue reading...",
@@ -334,18 +334,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0e9e/live/d6a41d10-fe7e-11f1-bcda-35d98c13ee31.jpg",
       "publishedAt": "2026-12-23T02:35:21.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-RfY2FtcGFpZ249cnNz",
-      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-      "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-23T02:27:39.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
