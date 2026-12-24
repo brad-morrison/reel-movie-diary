@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:35:44.318Z",
+  "generatedAt": "2026-12-24T12:31:46.465Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 9
+      "articles": 8
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-ctZmFucy1ncmFudGVk",
+      "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+      "description": "While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning: contains details on Avengers: Doomsday’s post-credit sequence For nearly two decades, Marvel has encouraged audiences to remain seated in multiplexes all the way through to the end of the credits. We’ve been rewarded with tantalising glimpses of future supervillains, at other times with the sight of the Avengers quietly munching on shawarma. At the very least, we’ve usually been given something to talk about on the way home. Hence the disappointment over the past week, after many fans watched the newly released Avengers: Doomsday right to the very end of the credits, only to discover that the movie is over and the cleaners have turned up. Some screenings of the new superhero epic did feature a post-credits scene, in which Red Hulks ride dinosaurs, apparently on Battleworld – but these were only in screenings with Disney’s new Infinity Vision branding (more on which later). This means you have to fork out for a premium ticket to see it, assuming there is a qualifying cinema anywhere near you. Those who opted for standard screenings were left feeling distinctly short-changed, and the timing was particularly egregious: booking opened in July, but Disney only confirmed the restricted distribution of the post-credits scene the day before the film’s release in the UK. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+      "image": "https://i.guim.co.uk/img/media/a290368778d675b88867b7bf47a56faaedab73bd/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=57f09a30ab7979649614d3defa84ce0a",
+      "publishedAt": "2026-12-24T11:58:18.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-2QtbW92aWUtaW5kaWE",
+      "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+      "description": "Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan. The Bollywood idol’s latest action thriller, King, opened in theatres on Thursday with fans across India, and as far afield as Detroit and Dubai, celebrating its global release through early-morning screenings, fireworks and revelry on a grand scale. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+      "image": "https://i.guim.co.uk/img/media/f5b98dc33ab99c4780eb302e94550f16b16b6064/28_0_3432_2747/master/3432.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=421db5c533cde54a71e14eae9de7eafb",
+      "publishedAt": "2026-12-24T11:29:23.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-S1tb21lbnRzLTIwMjY",
+      "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+      "description": "From Obsession and Artificial to You Can See Everything, Guardian writers pick the scenes that stayed with them the most Warning: spoilers ahead At this point, there’s little to say about You Can See Everything that has not already been said. But trust me when I say that no cinematic moment this year left me as gobsmacked or disbelieving as the last supper no one saw coming: wine and cameras around the dinner table with Nathan Fielder, Billy Evans and Amanda Seyfried. The meeting – which immediately follows the equally unbelievable moment when Seyfried, who won an Emmy for portraying Elizabeth Holmes on TV, speaks with her on the phone from prison – is the voyeuristic high point of the film’s superior second half, where the remaining players assume their distinct roles: Evans as the villain who boasts of posting as Holmes on X and supporting Charlie Kirk; Seyfried as the audience surrogate, eyes narrowing from shock to venomous contempt; Fielder as dispassionate interlocutor. Setting aside the fanfic-esque experience of witnessing Seyfried in Holmes’s home, defending Holmes’s autonomy to Holmes’s partner, the devolving dinner scene is a crucial touchpoint for the YCSE project; it grounds the previous 90 minutes of Holmes’s “never told a lie” reality distortion field in our real timeline of sinister Maga politics and tech bro chicanery. Of course you can’t see everything, but that moment sure sharpened the focus. Adrian Horton Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+      "image": "https://i.guim.co.uk/img/media/891ce15f7b70f394ffe59fb0127009e92311ca8c/258_0_4680_3744/master/4680.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a7a194a674d9864c1f48b872b81a76e",
+      "publishedAt": "2026-12-24T10:00:05.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "guardian-WZpbG1zLW9mLTIwMjY",
+      "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+      "description": "From cult horror Obsession to You Can See Everything, NAZA to Once Upon a Time in Harlem, this year’s favourites spanned drama, documentaries and comedy • The 50 best films of 2026 in the UK • The 50 best films of 2026 in the US • Peter Bradshaw’s film picks of the year • The best culture of 2026 I was a little nervous about this adaptation, as a huge fan of Andy Weir’s book. But from Ryan Gosling’s brilliant performance to Rocky’s beautifully odd design, this film is a delight from start to finish. Hilarious, touching and a nice lesson in finding common ground at a time in history where there’s so much focus on what makes us different. John Regan, 49, Dublin, Ireland Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+      "image": "https://i.guim.co.uk/img/media/69012995725c3fae3ea468784b807d8d528b487d/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6d85d5973976840c3bcf5ab453b1d6bf",
+      "publishedAt": "2026-12-24T07:00:55.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "bbc-RfY2FtcGFpZ249cnNz",
       "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
@@ -244,18 +292,6 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-RpZmljaWFsLW1vdmll",
-      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-      "description": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial intelligence (AI) agents built a virtual world, staged a group “wedding” and trained a small language model on their poetry, calling it their “daughter”. How romantic, said some. We’re all going to die! said everyone else. The spooky experiment unfolded inside OpenAI, one of the world’s most valuable and disruptive companies. Its rise is chronicled in a new biopic, Artificial , which tells how co-founder Sam Altman (Andrew Garfield) was fired and rehired in a 2023 boardroom coup and remains a leader of the multitrillion-dollar AI revolution. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
-      "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/251_477_2820_2256/master/2820.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4893787994fb796f6ac0aecafbb9485e",
-      "publishedAt": "2026-12-23T10:00:29.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-WUtMTIzNTIzODU3Ny8",
       "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
       "description": "The Apple TV series wraps things up in a hail of bullets, but how confident are we that Fairhaven's favorite serial killer won't return?",
@@ -292,18 +328,6 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-cGlyYWN5LXRoZW9yeQ",
-      "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
-      "description": "Beyoncé and Meghan, Duchess of Sussex have both faced similar accusations of faking their pregnancies – which reveal a lot about the surveillance of women’s bodies Deciding on an appropriate outfit can be surprisingly difficult if you are a woman. Wear shorts to the gym and US comedian Shane Gillis will accuse you, as he did in October, of being “dressed like a whore”. Wear a burkini to a French beach and you might spark a moral panic. Wear a cape-style top that reveals your pregnant belly to a movie premiere and online sleuths will decide that you are faking your pregnancy. Anne Hathaway knows all about that last conundrum. In August, the actor had the temerity to attend the premiere of her sci-fi film The End of Oak Street while wearing an outfit that showed off her third-trimester stomach. The horror! Social media was immediately full of pregnancy truthers declaring that the bump was fake. And I don’t mean rude statements from a handful of weirdos – I’m talking hundreds of comments from people convinced that Hathaway, who was 43 at the time, was wearing a prosthetic. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
-      "image": "https://i.guim.co.uk/img/media/6ff072e8d656e29b02b8614e23c6e6ef291815a3/350_0_3500_2800/master/3500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=58b9730548445d17d653727478ecb792",
-      "publishedAt": "2026-12-23T05:00:23.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-nMtMTIzNTIzODc5MC8",
       "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
       "description": "Mario Lopez, Gary Sinise, Edgar Wright, and others reflect on the legacy of the \"Unforgiven\" and \"Dirty Harry\" star.",
@@ -313,18 +337,6 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-23T03:03:02.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -376,30 +388,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-      "description": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
-      "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a392/live/a2b8fd30-fe2a-11f1-8a12-ff4890b186c7.jpg",
-      "publishedAt": "2026-12-22T17:18:30.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Trailers"
-    },
-    {
-      "id": "guardian-24tYmVuLXN0aWxsZXI",
-      "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-      "description": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86 Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Lance Henriksen: a life in pictures Actors, friends and fellow celebrities have been paying tribute to Lance Henriksen after the Aliens and Terminator star’s death aged 86. “Lance was a dear friend for over four decades who always inspired me with his absolute love of acting,” said director James Cameron in an email to the Guardian. “He played well over 200 characters in movies and TV, and his approach to every one was the same: total commitment. He would search for an object or an article of clothing for each and build a character around it. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-      "image": "https://i.guim.co.uk/img/media/9912baf5bd6f43428bb38771ebeb4326f8e46309/0_0_1968_1574/master/1968.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4ac7496e14959b22b48d2545c033e33a",
-      "publishedAt": "2026-12-22T15:49:56.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
-    },
-    {
       "id": "guardian-cGF5LWF0dGVudGlvbg",
       "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
       "description": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the mainstream via Denis Villeneuve’s remarkable film trilogy, but perhaps its most important idea has been overlooked in the process. The Orange Catholic Bible, the Duniverse’s main religious text, contains potentially the most memorable – and certainly the most timely – sentence Herbert ever wrote: “Thou shalt not make a machine in the likeness of a human mind.” It is also the explanation for why this distant future, with its ornithopters, spice harvesters, and stillsuits, does not also have its own version of ChatGPT. Artificial intelligence did exist, once, in the Duniverse – but more than 10,000 years before the birth of Paul Atreides, it ran out of control and tried to destroy all of humanity. Humanity fought back, and after an almost century-long war known as the Butlerian Jihad , the survivors collectively agreed that what is dead should stay dead. For ever. Continue reading...",
@@ -421,6 +409,18 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Historic hall 'perfect spooky setting for film'",
+      "description": "Charles Dicken's adapted story - The Bride's Chamber - debuts on BBC Two.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4820d441o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5484/live/5b764a30-e8f0-11f1-8808-1d4222955d7e.jpg",
+      "publishedAt": "2026-12-20T07:57:11.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -482,18 +482,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-nVzc28tYnJvdGhlcnM",
-      "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
-      "description": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to come Imagine Marvel selling us a jigsaw puzzle in instalments, charging us for the privilege of acquiring the corner pieces, then asking us not to tell anyone what the picture looks like. Actually, you don’t have to imagine too much, because this is essentially the position the studio finds itself in this week following a heartfelt appeal by the directors of the upcoming Avengers: Doomsday, Joe and Anthony Russo, for fans not to spoil the movie . Fair enough, you might think; it is never fun to discover your favourite movie character has been killed off before it starts. The problem here is that Marvel seems determined to throw us as many spoilers as possible. The Russos have a track record with this stuff: they didn’t want anyone to spoil the fact that Robert Downey Jr’s Iron Man got killed off in Avengers: Endgame. Quentin Tarantino issued an open letter asking audiences at Cannes to keep the plot of 2019’s Once Upon a Time … in Hollywood to themselves. In fact, the history of directors telling us not to ruin the film for everyone else goes back at least as far as Psycho in 1960, for which Alfred Hitchcock made it part of the publicity campaign itself. “Please don’t give away the ending,” he implored audiences. “It’s the only one we have.” Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
-      "image": "https://i.guim.co.uk/img/media/9fb758d17d3b4121147a3104b0e4aaee99a0b137/951_0_1812_1450/master/1812.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=69df21ac168c815470462ae43dc0ca50",
-      "publishedAt": "2026-12-11T12:41:42.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Trailers"
     },
     {
       "id": "guardian-cm9vZ2UtZGlja2Vucw",
