@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:31:46.465Z",
+  "generatedAt": "2026-12-24T18:29:10.506Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,6 +16,66 @@
   },
   "articles": [
     {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+      "description": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
+      "publishedAt": "2026-12-24T18:18:43.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-24tc3VoYW5hLWtoYW4",
+      "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+      "description": "The Bollywood star returns after a three-year break – starring alongside his daughter Suhana as he plays a hitman seeking vengeance Shah Rukh Khan’s all-star Christmas action extravaganza runs to three hours 20 minutes, because the success of March’s four-hour Dhurandhar sequel shows that overriding your editors doesn’t preclude having a hit. Siddharth Anand’s film inhabits two timeframes at once. Fifteen years back, Khan’s Vijay was a globetrotting assassin with a bullet lodged in his head, busy wooing forensics expert Ginny (Deepika Padukone). In the present, he emerges from a Polish jail, admirably lean – indeed, often rippling in his shirtlessness – yet trailing grey hair, painkillers and memories of the woman he loved and lost. One last job beckons: it arrives via waif-like journo Mahek (Suhana Khan, the star’s daughter), who is seeking vengeance after her family is wiped out. Initially, we are offered dadsploitation on an expansive canvas – from Poland, we head to Japan and Namibia – and with a far broader emotional range than, say, Liam Neeson’s audience would tolerate. If the tough-guy-trains-kid trope and children-are-our-future sentiment have been well-rehearsed – not least by Aamir Khan in Dangal – Shah Rukh Khan finds typically funny-charming ways to play the protector, and thereby distinguish himself from the Very Bad Dads around him. Rekindling his pre-existing chemistry with Padukone boosts the film; having Khan Jr head up the fights allows Dad to covertly acknowledge his age. The musical number that features Boney M’s Daddy Cool is everything a sixtysomething star could possibly want; the bonus is that it’s also fun for the rest of us. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+      "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/80_0_1040_832/master/1040.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=b6de6debee17ed99470689453f2df426",
+      "publishedAt": "2026-12-24T17:51:08.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
+    {
+      "id": "guardian-mFyb3Mtb2JpdHVhcnk",
+      "title": "Márta Mészáros obituary",
+      "description": "Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s history Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the male one. The films of Márta Mészáros, who has died aged 95, played a significant part in that discourse, and she received international recognition for her penetrating, uncomfortable, intimate films about women’s lives. Mészáros was also one of the very few women in European cinema behind the iron curtain to explore the relations between political and personal life from a woman’s point of view. Precariously combining realist and romantic aspects, most of her films explore the day-to-day tribulations of female characters, particularly in her Diary trilogy: Diary for My Children (1984), Diary for My Lovers (1987) and Diary for My Father and Mother (1990), and the prequel Little Vilma: The Last Diary (2000). These films were enriched by an autobiographical and emotionally charged element, enabling Mészáros to not only confront personal traumas, but also to address and come to terms with historical themes. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+      "image": "https://i.guim.co.uk/img/media/db8fbc04ac2371fe904c54c55175c1227497b307/134_0_2772_2217/master/2772.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c7c1386e130f9098ef226ebd19f7e58f",
+      "publishedAt": "2026-12-24T16:23:22.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Hollywood stunt co-ordinator on his dream job",
+      "description": "Lloyd Bass from Ashford says: \"I probably have the best job in the world.\"",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6b3b/live/5c64cd00-ffa6-11f1-ac92-95e673322aa2.jpg",
+      "publishedAt": "2026-12-24T15:42:59.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-R5LTEyMzUyMzkwNDcv",
+      "title": "Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie",
+      "description": "Eggers tells IndieWire that he indeed \"went through something\" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. \"But it wasn’t like I was consciously working through something.\"",
+      "url": "https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1091P4W-e1798052476326.jpg?w=650",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
       "id": "guardian-ctZmFucy1ncmFudGVk",
       "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
       "description": "While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning: contains details on Avengers: Doomsday’s post-credit sequence For nearly two decades, Marvel has encouraged audiences to remain seated in multiplexes all the way through to the end of the credits. We’ve been rewarded with tantalising glimpses of future supervillains, at other times with the sight of the Avengers quietly munching on shawarma. At the very least, we’ve usually been given something to talk about on the way home. Hence the disappointment over the past week, after many fans watched the newly released Avengers: Doomsday right to the very end of the credits, only to discover that the movie is over and the cleaners have turned up. Some screenings of the new superhero epic did feature a post-credits scene, in which Red Hulks ride dinosaurs, apparently on Battleworld – but these were only in screenings with Disney’s new Infinity Vision branding (more on which later). This means you have to fork out for a premium ticket to see it, assuming there is a qualifying cinema anywhere near you. Those who opted for standard screenings were left feeling distinctly short-changed, and the timing was particularly egregious: booking opened in July, but Disney only confirmed the restricted distribution of the post-credits scene the day before the film’s release in the UK. Continue reading...",
@@ -30,7 +90,7 @@
     {
       "id": "guardian-2QtbW92aWUtaW5kaWE",
       "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
-      "description": "Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan. The Bollywood idol’s latest action thriller, King, opened in theatres on Thursday with fans across India, and as far afield as Detroit and Dubai, celebrating its global release through early-morning screenings, fireworks and revelry on a grand scale. Continue reading...",
+      "description": "Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan. The Bollywood idol’s latest action thriller, King, opened in theatres on Thursday with fans across India, and as far afield as Detroit and Dubai, celebrating its global release with early-morning screenings, fireworks and revelry on a grand scale. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
       "image": "https://i.guim.co.uk/img/media/f5b98dc33ab99c4780eb302e94550f16b16b6064/28_0_3432_2747/master/3432.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=421db5c533cde54a71e14eae9de7eafb",
       "publishedAt": "2026-12-24T11:29:23.000Z",
@@ -148,18 +208,6 @@
       "category": "Classics"
     },
     {
-      "id": "guardian-cGhlci1mcmF5bGluZw",
-      "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
-      "description": "Eastwood rescued the cowboy film several times, returning just often enough to make it seem as if his character had continued to live even while we weren’t watching Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Three western characters – the good, the bad and the ugly of the title, or rather Clint Eastwood, Lee Van Cleef and Eli Wallach – meet for a final settling of accounts in the middle of a huge military cemetery during the American civil war, accompanied by Ennio Morricone’s triumphant mariachi anthem. The traditional Hollywood duel between the good guy and the bad guy, which had ended countless cowboy films, has become an Italian “triello” filmed in northern Spain, in a circular rather than a linear arena. We cut from hands slowly creeping towards guns, to twitching faces, to apprehensive eyes – in increasingly extreme closeup. All except for “the good”, who somehow manages to stay in control of the proceedings by doing very little. Both director Sergio Leone and actor Eastwood knew exactly what they were doing. They knew that where Eastwood’s screen persona was concerned, less was more. Eastwood was very unusual among actors, because he fought to be given fewer lines. Together, he and Leone developed the character of the “Man With No Name”: cool, professional, laid-back and stylish, with his poncho, designer stubble and short Toscano cigar. A survivor rather than a crusader, partly inspired by Akira Kurosawa’s samurai film Yojimbo, in a brutal world of dog eat dog. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
-      "image": "https://i.guim.co.uk/img/media/bb950ccad6d75d1b7b77d610f41ad4edc2075e0b/157_6_2885_2307/master/2885.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=f3d75faecfb04f8194a6469963cb8a60",
-      "publishedAt": "2026-12-23T16:54:28.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-MtbGl2ZS11cGRhdGVz",
       "title": "Clint Eastwood: tributes and reaction after iconic Hollywood star’s death aged 96 – as it happened",
       "description": "Academy pays tribute to legacy of actor and director who ‘continually challenged our understanding of strength, vulnerability and what it means to be human’ Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Tribute: Clint was a monumental figure in movie-making Share your tributes and memories of Clint Eastwood Clint Eastwood directed dozens of movies and starred in many of them, not to mention appearing in countless films by other directors. He has a staggering body of work. In a post titled “RIP to a genius”, which bids farewell to the Hollywood titan, CNN’s Jake Tapper has listed his favourite Eastwood movies. Unforgiven Dirty Harry Gran Torino In the Line of Fire Million Dollar Baby Unforgiven Million Dollar Baby Mystic River Letters from Iwo Jima Richard Jewell Continue reading...",
@@ -206,18 +254,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-C13aWxsZW0tZGFmb2U",
-      "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
-      "description": "Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite Robert Eggers has created a tiring folk horror about the mythology of the werewolf, rampaging through medieval England – or rather Englonde – in the villagey mud and driving rain, in stark near-monochrome. It is a place of rural poverty, wretchedness, violence and ugly people in smocks. A place where bestial degradation is so widespread that anyone can pretty much turn into a werewolf without anyone else noticing. And the werewolf is of course called werwulf , because thatte is how folke speken hereabouts in thyss fylme, they speken in reale olden-dayes speke, ryght roughe and gutturalle and raspinge and vyolente, as if Geoffrey Chaucer were a Millwalle supporter, and when a manne muste say a worde like “knife” or “know” or “knead” thenne fulle welle ye know he shall say “ka-neef” or “ka-no” or “ka-need” because that letter “kay” is super gutturalle . Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
-      "image": "https://i.guim.co.uk/img/media/7fa05684486597046848ed6e06c33de25c5d2dac/299_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTIucG5n&enable=upscale&s=ffb0f445fa52648e7ff331a0d41318be",
-      "publishedAt": "2026-12-23T15:00:37.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "indiewire-nMtMTIzNTIzODMyMC8",
@@ -280,18 +316,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
-      "description": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3001/live/73cabfd0-febc-11f1-b629-6b90790b66f4.jpg",
-      "publishedAt": "2026-12-23T10:38:28.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "indiewire-WUtMTIzNTIzODU3Ny8",
       "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
       "description": "The Apple TV series wraps things up in a hail of bullets, but how confident are we that Fairhaven's favorite serial killer won't return?",
@@ -301,18 +325,6 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Kevin McKidd 'back where it began' for new gang drama The Young Team",
-      "description": "The actor made his film debut 30 years ago in Small Faces - now he's returned to Scotland to film a new BBC series.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggl8r3z20o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/979b/live/1cd0b070-fe55-11f1-ba8e-a9e6b7c2da96.jpg",
-      "publishedAt": "2026-12-23T05:58:09.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "TV"
     },
     {
@@ -374,18 +386,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-WQtMTIwMjIzMDg5NS8",
-      "title": "Clint Eastwood, Acting Icon and Oscar-Winning Director, Dead at 96",
-      "description": "From acting in \"A Fistful of Dollars\" to directing \"Million Dollar Baby,\" Clint Eastwood had an unparalleled career that lasted nearly seven decades.",
-      "url": "https://www.indiewire.com/features/general/clint-eastwood-dead-1202230895/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2020/06/1810D07_UH003.jpg?w=650",
-      "publishedAt": "2026-12-23T01:46:45.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
     },
     {
       "id": "guardian-cGF5LWF0dGVudGlvbg",
