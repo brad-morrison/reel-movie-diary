@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:29:10.506Z",
+  "generatedAt": "2026-12-25T00:41:47.402Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -21,11 +21,23 @@
       "description": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
       "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
-      "publishedAt": "2026-12-24T18:18:43.000Z",
+      "publishedAt": "2026-12-24T21:31:04.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
       "category": "Movies"
+    },
+    {
+      "id": "indiewire-eS0xMjM1MjM5NDAyLw",
+      "title": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’",
+      "description": "“We kept saying the novel is much harder to follow,\" joked filmmakers Arie and Chuko Esiri, who spoke to IndieWire about adapting Virginia Woolf's literary classic through the lens of modern day Lagos.",
+      "url": "https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/2294921449.jpg?w=650",
+      "publishedAt": "2026-12-24T21:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Classics"
     },
     {
       "id": "guardian-24tc3VoYW5hLWtoYW4",
@@ -337,18 +349,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzODc5MC8",
-      "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
-      "description": "Mario Lopez, Gary Sinise, Edgar Wright, and others reflect on the legacy of the \"Unforgiven\" and \"Dirty Harry\" star.",
-      "url": "https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2024/12/MCDDIHA_EC004.jpg?w=650",
-      "publishedAt": "2026-12-23T03:19:42.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
