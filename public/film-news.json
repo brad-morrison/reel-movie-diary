@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:34:17.068Z",
+  "generatedAt": "2026-12-26T12:29:56.827Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-aXRlcy1jbGFzc2ljcw",
+      "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+      "description": "From cult hits such as Backrooms to must-watch telly including Waiting for the Out – plus classics of the big and small screen – here are our home entertainment suggestions for the gap between Xmas and the return to reality Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+      "image": "https://i.guim.co.uk/img/media/0abd8b838b324e7fc132be4138fcf390ad22b957/0_532_3213_2569/master/3213.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60667a97dc9ead63c9f891467bf5b503",
+      "publishedAt": "2026-12-26T09:00:17.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Classics"
+    },
     {
       "id": "indiewire-cy0xMjM1MjM5NDYyLw",
       "title": "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views",
@@ -277,18 +289,6 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-d29vZC1wb2xpdGljcw",
-      "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
-      "description": "The actor was a political free spirit who supported Republicans and Democrats and ultimately identified as a libertarian The death of a former mayor of Carmel-by-the-Sea, California, would not normally be cause for an outpouring of heartfelt eulogies from Washington. But when that ex-official is Clint Eastwood, the actor and director who led Carmel from 1986 to 1988, and who died at his ranch there on Tuesday at the age of 96, Republicans were eager to claim his political legacy. Continue reading...",
-      "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
-      "image": "https://i.guim.co.uk/img/media/4a06f0dd84287b57695ae0d1490953c9a67f4a0a/6_0_3030_2424/master/3030.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=18aa6acca8975366d1d88db80950f4b8",
-      "publishedAt": "2026-12-23T19:17:00.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
       "category": "Movies"
     },
     {
