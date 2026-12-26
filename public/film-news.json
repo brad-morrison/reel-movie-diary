@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:41:10.751Z",
+  "generatedAt": "2026-12-26T06:34:17.068Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-cy0xMjM1MjM5NDYyLw",
+      "title": "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views",
+      "description": "Here's what critics are saying about the cable network's hugely expensive boy wizard reboot.",
+      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-HBO-series-Harry-actor-Dominic-Mclaughlin.jpg?w=650",
+      "publishedAt": "2026-12-26T01:24:15.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
     {
       "id": "indiewire-9wLTEyMzUyMzk0NTQv",
       "title": "‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop",
@@ -262,18 +274,6 @@
       "url": "https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDTELO_EC002.jpg?w=650",
       "publishedAt": "2026-12-23T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjM5MDg4Lw",
-      "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
-      "description": "The story draws on theater traditions from Greek tragedy to commedia dell'arte and is set in a pressure cooker of a New York estate.",
-      "url": "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Monochrome-Editorial-Portrait-Grid.png?w=650",
-      "publishedAt": "2026-12-23T20:14:00.000Z",
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
