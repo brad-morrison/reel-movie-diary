@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:29:56.827Z",
+  "generatedAt": "2026-12-26T18:27:16.484Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 8
+      "articles": 9
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-ZC0xMjM1MjM5MzgxLw",
+      "title": "‘Werwulf’ Isn’t Black-and-White — Robert Eggers Explains Why It Almost Looks That Way",
+      "description": "Shot in color, printed in black and white, and graded like orthochromatic early silent film — inside the “Werwulf” cinematography experiment.",
+      "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC013_b4f995.jpg?w=650",
+      "publishedAt": "2026-12-26T18:21:48.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-dy0xMjM1MjM3MDQzLw",
+      "title": "‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’",
+      "description": "Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.",
+      "url": "https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/The-Other-Bennet-Sister-Special-2026-02-1.jpg?w=650",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "guardian-aXRlcy1jbGFzc2ljcw",
       "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
@@ -268,27 +292,15 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-ZS0xMjM1MjM1NjU1Lw",
-      "title": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for",
-      "description": "We already have a great coming-of-age magic story at home. No need to line JK Rowlings' pockets.",
-      "url": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/178562_0563_4f75972f.jpeg?w=650",
-      "publishedAt": "2026-12-23T21:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-XItMTIzNTIzNDI0NS8",
-      "title": "‘Tender Loving Care’ Star Kate O’Flynn Is Having the Best Year Ever, but She Hasn’t Kicked Her Imposter Syndrome Just Yet",
-      "description": "Armed with her first Emmy (for smash hit \"Widow's Bay\"), a sunny attitude, and a heartbreaking role in Mike Leigh's latest, the British breakout years in the making tells IndieWire how her latest film came together and what she's learned from a crazy year.",
-      "url": "https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDTELO_EC002.jpg?w=650",
-      "publishedAt": "2026-12-23T20:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Notable deaths 2026",
+      "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
+      "publishedAt": "2026-12-24T00:09:06.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
       "category": "Movies"
     },
     {
