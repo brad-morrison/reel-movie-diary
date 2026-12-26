@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:29:01.719Z",
+  "generatedAt": "2026-12-26T00:41:10.751Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 7
+      "articles": 8
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-9wLTEyMzUyMzk0NTQv",
+      "title": "‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop",
+      "description": "Hindi cinema icon Shah Rukh Khan continues his downward slide into monotonous action with a nearly four-hour slog.",
+      "url": "https://www.indiewire.com/criticism/movies/siddharth-anand-king-review-nonstop-action-slop-1235239454/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/hollywoodreporterindia-2026-12-24-ecw302d9-VS-YouTube-159KINGOfficialTrailerReleasingatPVRINOXonDec24-YouTube-200.jpg.avif?w=650",
+      "publishedAt": "2026-12-25T21:23:10.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+      "publishedAt": "2026-12-25T21:01:04.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-NlLTEyMzUyMzk0NTEv",
+      "title": "How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office?",
+      "description": "IndieWire's Editor-in-Chief Brent Lang joins this week's episode of \"Screen Talk,\" where we also duke it out over \"Werwulf,\" and welcome FilmNation CEO Glen Basner to the podcast to discuss how the Hollywood sausage gets made.",
+      "url": "https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD049.jpg?w=650",
+      "publishedAt": "2026-12-25T20:31:04.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-5nLTEyMzUyMzg3MjIv",
+      "title": "‘Harry Potter’ Review: HBO’s Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves",
+      "description": "Even if you think there's magic left in \"Harry Potter,\" the first two episodes of Francesca Gardiner's HBO series offer little by way of improvement, let alone an original reason to exist.",
+      "url": "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-HBO-series-Ron-actor-Alastair-Stout-Harry-actor-Dominic-Mclaughlin.jpg?w=650",
+      "publishedAt": "2026-12-25T20:08:27.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
     {
       "id": "indiewire-ZC0xMjM1MjIwMzQ4Lw",
       "title": "‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been",
@@ -30,7 +78,7 @@
     {
       "id": "indiewire-xmLTEyMzUyMzk0MzAv",
       "title": "Box Office: ‘Jumanji: Open World’ Earns $5.6 Million in Previews, Robert Eggers’ ‘Werwulf’ Grosses $2.3 Million",
-      "description": "It's shaping up to be a very competitive holiday season, with \"Mr Irrelevant\" also hitting theaters and \"Artificial\" opening in limited release.",
+      "description": "It's shaping up to be a very competitive holiday season, with “Mr. Irrelevant\" also hitting theaters and \"Artificial\" opening in limited release.",
       "url": "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/12/jumanji-jack-black-1.avif?w=650",
       "publishedAt": "2026-12-25T17:19:46.000Z",
@@ -280,18 +328,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-dy0xMjM1MjM2ODExLw",
-      "title": "The Most Important Details in ‘Cliff Booth’ Are the Ones You Can’t See",
-      "description": "\"The Further Mis-Adventures of Cliff Booth\" set decorator Jan Pascale talks about making 1977 Los Angeles come alive for the actors as well as the audience.",
-      "url": "https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX009.jpg?w=650",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
       "id": "guardian-mlkZW8tb2JpdHVhcnk",
       "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
       "description": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international stardom in Sergio Leone’s Man With No Name trilogy. His Hollywood profile soared in the 1970s as his taciturn style meshed brilliantly with the Dirty Harry series of violent, moralistic thrillers. Meanwhile, he reinvented himself as a director, pioneering an American revival of the western and becoming one of Hollywood’s most acclaimed film-makers. The Guardian's Peter Bradshaw talks us through Eastwood's extraordinary career. Continue reading...",
@@ -302,30 +338,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-ZS0xMjM1MjM4NzYzLw",
-      "title": "‘Chronovisor’ Comes Home for Christmas: One of the Year’s Best Movies Is Releasing on VOD for One Week Only",
-      "description": "Grasshopper is giving the gift of archival conspiracy investigations with a limited digital release of the film, beginning on Christmas Day.",
-      "url": "https://www.indiewire.com/news/general-news/chronovisor-vod-streaming-release-date-1235238763/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/Anne-Laure-Sellier_Courtesy-of-Grasshopper-Film.jpg?w=650",
-      "publishedAt": "2026-12-23T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nMtMTIzNTIzODMyMC8",
-      "title": "‘Werwulf’ Review: Robert Eggers’ Outrageously Powerful, Repulsive, Merciless, and Brilliant Horror Folk Tale Is the Darkest Studio Movie in Years",
-      "description": "Not perhaps since Darren Aronofsky’s “mother!” has a filmmaker, under the awning of a studio, so set himself up to be pilloried by the masses. Happy holidays!",
-      "url": "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC011.jpg?w=650",
-      "publishedAt": "2026-12-23T15:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
     },
     {
       "id": "guardian-dHJpYnV0ZXMtZmlsbQ",
