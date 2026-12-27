@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:31:30.924Z",
+  "generatedAt": "2026-12-27T18:27:51.501Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 9
+      "articles": 7
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,42 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-LW5hdGlvbmFsaXN0cw",
+      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "description": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f718a37af9478ecf2e37d3d10c334b83",
+      "publishedAt": "2026-12-27T18:09:21.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-Ni0xMjM1MjM5NDg5Lw",
+      "title": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
+      "description": "Luca Guadagnino’s acclaimed look at the origins of OpenAI impressed across five screens in New York and Los Angeles. But how much interest in AI is there from audiences living in the rest of the country?",
+      "url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDARTI_EC025.jpg?w=650",
+      "publishedAt": "2026-12-27T18:09:12.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-9uLTEyMzUyMzk0ODYv",
+      "title": "Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming",
+      "description": "Focus Features opted to distribute the hard-R horror film over the holidays — the same strategy it used for 2024's \"Nosferatu.\"",
+      "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC007.jpg?w=650",
+      "publishedAt": "2026-12-27T17:44:13.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "guardian-XItY2luZW1hLWZpbG0",
       "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
@@ -184,30 +220,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-eS0xMjM1MjM5NDAyLw",
-      "title": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria with ‘Mrs. Dalloway’",
-      "description": "“We kept saying the novel is much harder to follow,\" joked filmmakers Arie and Chuko Esiri, who spoke to IndieWire about adapting Virginia Woolf's literary classic through the lens of modern day Lagos.",
-      "url": "https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/2294921449.jpg?w=650",
-      "publishedAt": "2026-12-24T21:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Classics"
-    },
-    {
-      "id": "guardian-24tc3VoYW5hLWtoYW4",
-      "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
-      "description": "The Bollywood star returns after a three-year break – starring alongside his daughter Suhana as he plays a hitman seeking vengeance Shah Rukh Khan’s all-star Christmas action extravaganza runs to three hours 20 minutes, because the success of March’s four-hour Dhurandhar sequel shows that overriding your editors doesn’t preclude having a hit. Siddharth Anand’s film inhabits two timeframes at once. Fifteen years back, Khan’s Vijay was a globetrotting assassin with a bullet lodged in his head, busy wooing forensics expert Ginny (Deepika Padukone). In the present, he emerges from a Polish jail, admirably lean – indeed, often rippling in his shirtlessness – yet trailing grey hair, painkillers and memories of the woman he loved and lost. One last job beckons: it arrives via waif-like journo Mahek (Suhana Khan, the star’s daughter), who is seeking vengeance after her family is wiped out. Initially, we are offered dadsploitation on an expansive canvas – from Poland, we head to Japan and Namibia – and with a far broader emotional range than, say, Liam Neeson’s audience would tolerate. If the tough-guy-trains-kid trope and children-are-our-future sentiment have been well-rehearsed – not least by Aamir Khan in Dangal – Shah Rukh Khan finds typically funny-charming ways to play the protector, and thereby distinguish himself from the Very Bad Dads around him. Rekindling his pre-existing chemistry with Padukone boosts the film; having Khan Jr head up the fights allows Dad to covertly acknowledge his age. The musical number that features Boney M’s Daddy Cool is everything a sixtysomething star could possibly want; the bonus is that it’s also fun for the rest of us. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
-      "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/80_0_1040_832/master/1040.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=b6de6debee17ed99470689453f2df426",
-      "publishedAt": "2026-12-24T17:51:08.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
-    },
-    {
       "id": "guardian-mFyb3Mtb2JpdHVhcnk",
       "title": "Márta Mészáros obituary",
       "description": "Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s history Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the male one. The films of Márta Mészáros, who has died aged 95, played a significant part in that discourse, and she received international recognition for her penetrating, uncomfortable, intimate films about women’s lives. Mészáros was also one of the very few women in European cinema behind the iron curtain to explore the relations between political and personal life from a woman’s point of view. Precariously combining realist and romantic aspects, most of her films explore the day-to-day tribulations of female characters, particularly in her Diary trilogy: Diary for My Children (1984), Diary for My Lovers (1987) and Diary for My Father and Mother (1990), and the prequel Little Vilma: The Last Diary (2000). These films were enriched by an autobiographical and emotionally charged element, enabling Mészáros to not only confront personal traumas, but also to address and come to terms with historical themes. Continue reading...",
@@ -229,18 +241,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-R5LTEyMzUyMzkwNDcv",
-      "title": "Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie",
-      "description": "Eggers tells IndieWire that he indeed \"went through something\" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. \"But it wasn’t like I was consciously working through something.\"",
-      "url": "https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1091P4W-e1798052476326.jpg?w=650",
-      "publishedAt": "2026-12-24T14:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
@@ -328,18 +328,6 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-23T16:02:19.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-mlkZW8tb2JpdHVhcnk",
       "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
       "description": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international stardom in Sergio Leone’s Man With No Name trilogy. His Hollywood profile soared in the 1970s as his taciturn style meshed brilliantly with the Dirty Harry series of violent, moralistic thrillers. Meanwhile, he reinvented himself as a director, pioneering an American revival of the western and becoming one of Hollywood’s most acclaimed film-makers. The Guardian's Peter Bradshaw talks us through Eastwood's extraordinary career. Continue reading...",
@@ -421,18 +409,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Historic hall 'perfect spooky setting for film'",
-      "description": "Charles Dicken's adapted story - The Bride's Chamber - debuts on BBC Two.",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4820d441o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5484/live/5b764a30-e8f0-11f1-8808-1d4222955d7e.jpg",
-      "publishedAt": "2026-12-20T07:57:11.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
