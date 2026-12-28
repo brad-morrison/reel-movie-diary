@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:27:51.501Z",
+  "generatedAt": "2026-12-28T12:32:51.227Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-ZWVsZ29vZC1tb3ZpZQ",
+      "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+      "description": "The latest in our series of writers picking their go-to comfort rewatches is a tribute to Hayao Miyazaki’s inspiring fantasy If you were a young witch tasked with figuring out what your power is, what would you choose? As an elementary-schooler watching Kiki’s Delivery Service for the first time on VHS in the basement of my parents’ house, the question thrilled and terrified me. The sumptuously animated 1989 Studio Ghibli film by Hayao Miyazaki follows the Kiki, the 13-year-old who embarks on a quest to figure out her speciality as she moves to the coastal town of Koriko. In the witch tradition, this is a necessary training period. I, too, dreamed of flying far away from where I grew up, and the film, which injects magic into an otherwise realistic coming-of-age story, acted as almost proof that one day I could be independent. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+      "image": "https://i.guim.co.uk/img/media/44a19fa281e27476bbce9de58da30be542e0213b/450_0_2253_1803/master/2253.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=637c02d6bd464b1ac52a8bbba088f431",
+      "publishedAt": "2026-12-28T10:00:18.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
     {
       "id": "guardian-LW5hdGlvbmFsaXN0cw",
       "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
@@ -250,18 +262,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
       "image": "https://i.guim.co.uk/img/media/a290368778d675b88867b7bf47a56faaedab73bd/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=57f09a30ab7979649614d3defa84ce0a",
       "publishedAt": "2026-12-24T11:58:18.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-2QtbW92aWUtaW5kaWE",
-      "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
-      "description": "Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of the return of one man: Shah Rukh Khan. The Bollywood idol’s latest action thriller, King, opened in theatres on Thursday with fans across India, and as far afield as Detroit and Dubai, celebrating its global release with early-morning screenings, fireworks and revelry on a grand scale. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
-      "image": "https://i.guim.co.uk/img/media/f5b98dc33ab99c4780eb302e94550f16b16b6064/28_0_3432_2747/master/3432.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=421db5c533cde54a71e14eae9de7eafb",
-      "publishedAt": "2026-12-24T11:29:23.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
