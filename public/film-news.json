@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:36:08.182Z",
+  "generatedAt": "2026-12-29T12:32:39.047Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 7
+      "articles": 8
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-WVyLWNpbmVtYS15ZXQ",
+      "title": "Why 2026 was the best year for gamer cinema yet",
+      "description": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptations For decades, movies and video games were anything but easy bedfellows. Hollywood’s pre-Covid swings at bringing small pixels to the big screen were abundant and ill-fated, from 2005’s Dwayne Johnson-starring Doom and 1999’s airless Freddie Prinze Jr vehicle Wing Commander to Duncan Jones’s career-tarnishing Warcraft adaptation in 2016 and the entire filmography of schlock-peddler Uwe Boll. Most notoriously, the disasterpiece that was 1993’s Super Mario Bros: The Movie caused its star Bob Hoskins to lament in its wake: “I used to play King Lear!” Of course, anyone who’s paid attention to emerging cinematic trends in the 2020s is well aware that the commingling of video games and film is more successful than it’s ever been, as filmic and kid-friendly spins on Mario, Sonic the Hedgehog and Minecraft have printed enough money to buy a lifetime’s worth of extra lives. It’ll be a total shock if next year’s long-awaited Zelda film doesn’t achieve similar financial success, and A24’s upcoming Elden Ring film – with divisive auteur Alex Garland helming the adaptation of FromSoftware’s beloved dark fantasy role-playing game – is set to be one of the studio’s most expensive films, with a budget of $200m. Even the success of Grand Theft Auto VI, which has already been called the biggest entertainment launch in history, has led to a reiteration of Rockstar Games’ general cautiousness surrounding film adaptations. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+      "image": "https://i.guim.co.uk/img/media/092ee6463c71fa2874f8a4e4247487b30c0cdace/271_0_1283_1027/master/1283.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=09a3c2ee078a4680b28db4d5ad372bc3",
+      "publishedAt": "2026-12-29T10:00:47.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "guardian-XJkLXRvLWluLTIwMjc",
       "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
@@ -29,10 +41,10 @@
     },
     {
       "id": "guardian-Jlay1qYXJtYW4taGl2",
-      "title": "Elsinore, and the problem with biopics that sugarcoat the truth beyond recognition",
-      "description": "A fine lead performance and good intentions can’t undo the ingenuousness of this account of the fallout between Ian Charleson and Derek Jarman, two gay men of irreconcilably different mindsets about how public to be about their HIV. It takes artistic licence to an egregious, unjustifiable extreme • See the 30 films to look forward to in 2027 • More from the 2027 culture preview To believe or not to believe? That is the question facing viewers of a factually rickety new drama about Ian Charleson, the Chariots of Fire star who played Hamlet while dying of Aids. Or to put it another way: you can’t spell Elsinore without l-i-e-s. Charleson, played here by Andrew Scott, was HIV-positive when he threw himself into the demanding lead role in Richard Eyre’s 1989 production at the National Theatre in London. He died on 6 January 1990, seven weeks after his final performance. That much is beyond dispute. Also true is that the actor wiped from his CV any mention of his 1978 film debut in Derek Jarman’s queer punk fantasy Jubilee. Continue reading...",
+      "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+      "description": "A fine lead performance and good intentions can’t undo the disingenuousness of this account of their fallout. Happily, another film on the horizon takes a different approach • See the 30 films to look forward to in 2027 • More from the 2027 culture preview To believe or not to believe? That is the question facing viewers of a factually rickety new drama about Ian Charleson, the Chariots of Fire star who played Hamlet while dying of Aids. Or to put it another way: you can’t spell Elsinore without l-i-e-s. Charleson, played here by Andrew Scott, was HIV-positive when he threw himself into the demanding lead role in Richard Eyre’s 1989 production at the National Theatre in London. He died on 6 January 1990, seven weeks after his final performance. That much is beyond dispute. Also true is that the actor wiped from his CV any mention of his 1978 film debut in Derek Jarman’s queer punk fantasy Jubilee. Continue reading...",
       "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
-      "image": "https://i.guim.co.uk/img/media/20b6fd858ee206ef541b653e2063864f61dffd77/375_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=261023a3c8b3bd2648653cf2329e67aa",
+      "image": "https://i.guim.co.uk/img/media/b0da5736813f34e28c5bd723f41920546bae10b1/988_0_1503_1204/master/1503.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=488b6dc2ea2160bb39dfb92d36533c19",
       "publishedAt": "2026-12-29T06:00:40.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
@@ -44,7 +56,7 @@
       "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
       "description": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
       "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c549/live/4e5ff2b0-034e-11f2-8c1c-01b222fc9154.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/83d0/live/d5cf1ad0-0355-11f2-83aa-1be806eb3ef7.jpg",
       "publishedAt": "2026-12-29T04:56:34.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
@@ -85,6 +97,18 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Sir Tony Robinson to join EastEnders for special appearance",
+      "description": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/541b/live/9195c460-035d-11f2-9be6-b5cb8e75fff2.png",
+      "publishedAt": "2026-12-28T20:00:02.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -194,18 +218,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "TV"
-    },
-    {
-      "id": "guardian-aXRlcy1jbGFzc2ljcw",
-      "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
-      "description": "From cult hits such as Backrooms to must-watch telly including Waiting for the Out – plus classics of the big and small screen – here are our home entertainment suggestions for the gap between Xmas and the return to reality Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
-      "image": "https://i.guim.co.uk/img/media/0abd8b838b324e7fc132be4138fcf390ad22b957/0_532_3213_2569/master/3213.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60667a97dc9ead63c9f891467bf5b503",
-      "publishedAt": "2026-12-26T09:00:17.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Classics"
     },
     {
       "id": "indiewire-cy0xMjM1MjM5NDYyLw",
