@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:32:39.047Z",
+  "generatedAt": "2026-12-29T18:31:08.292Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 8
+      "articles": 6
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-WktMTIzNTIzOTY2MC8",
+      "title": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise",
+      "description": "Luca Guadagnino embraced Amazon’s lawyers' restrictions and worked with anonymous OpenAI insiders to get the dialogue, faces, spaces, and even Sam Altman’s couch right.",
+      "url": "https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC037_fd52c3.jpg?w=650",
+      "publishedAt": "2026-12-29T18:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-24tMTIzNTIzOTg3OC8",
+      "title": "‘La Bola Negra’ Will Be the 15th Netflix Title to Join the Criterion Collection",
+      "description": "Javier Ambrossi and Javier Calvo’s Spanish-language epic will get a Blu-ray and 4K release in 2027.",
+      "url": "https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDLABO_ZX005.jpg?w=650",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-RzLTEyMzUyMzk4NTEv",
+      "title": "This Year’s Sloan Student Prize-Winning Scripts Ask If We Can Trust the Government, Save the Planet, and More",
+      "description": "Exclusive: The Sloan Student Prizes aim to advance the professional paths of diverse, emerging filmmakers as they transition out of school and into the film industry.",
+      "url": "https://www.indiewire.com/news/general-news/2027-sloan-student-prize-winners-scripts-1235239851/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/2026-Sloan-Student-Prize-winners.jpg?w=650",
+      "publishedAt": "2026-12-29T17:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-nQtMTIzNTIzOTg1NS8",
+      "title": "Marvel, ‘Avengers: Doomsday,’ and the Big Business of Fan Disappointment",
+      "description": "Marvel's latest blockbuster is a reminder that Hollywood can count on our devotion — even when it has stopped earning it.",
+      "url": "https://www.indiewire.com/features/commentary/marvel-avengers-doomsday-fan-disappointment-1235239855/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/XEA2280_comp_ILM_v0006.1067_C.jpg?w=650",
+      "publishedAt": "2026-12-29T15:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "guardian-WVyLWNpbmVtYS15ZXQ",
       "title": "Why 2026 was the best year for gamer cinema yet",
@@ -102,7 +150,7 @@
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Sir Tony Robinson to join EastEnders for special appearance",
-      "description": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+      "description": "The actor and broadcaster said he \"felt completely at home\" on the set of the BBC soap.",
       "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/541b/live/9195c460-035d-11f2-9be6-b5cb8e75fff2.png",
       "publishedAt": "2026-12-28T20:00:02.000Z",
@@ -218,78 +266,6 @@
       "source": "IndieWire",
       "sourceColour": "pink",
       "category": "TV"
-    },
-    {
-      "id": "indiewire-cy0xMjM1MjM5NDYyLw",
-      "title": "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views",
-      "description": "Here's what critics are saying about the cable network's hugely expensive boy wizard reboot.",
-      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-HBO-series-Harry-actor-Dominic-Mclaughlin.jpg?w=650",
-      "publishedAt": "2026-12-26T01:24:15.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "indiewire-9wLTEyMzUyMzk0NTQv",
-      "title": "‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop",
-      "description": "Hindi cinema icon Shah Rukh Khan continues his downward slide into monotonous action with a nearly four-hour slog.",
-      "url": "https://www.indiewire.com/criticism/movies/siddharth-anand-king-review-nonstop-action-slop-1235239454/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/hollywoodreporterindia-2026-12-24-ecw302d9-VS-YouTube-159KINGOfficialTrailerReleasingatPVRINOXonDec24-YouTube-200.jpg.avif?w=650",
-      "publishedAt": "2026-12-25T21:23:10.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
-      "publishedAt": "2026-12-25T21:01:04.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-NlLTEyMzUyMzk0NTEv",
-      "title": "How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office?",
-      "description": "IndieWire's Editor-in-Chief Brent Lang joins this week's episode of \"Screen Talk,\" where we also duke it out over \"Werwulf,\" and welcome FilmNation CEO Glen Basner to the podcast to discuss how the Hollywood sausage gets made.",
-      "url": "https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDAVDO_WD049.jpg?w=650",
-      "publishedAt": "2026-12-25T20:31:04.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-5nLTEyMzUyMzg3MjIv",
-      "title": "‘Harry Potter’ Review: HBO’s Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves",
-      "description": "Even if you think there's magic left in \"Harry Potter,\" the first two episodes of Francesca Gardiner's HBO series offer little by way of improvement, let alone an original reason to exist.",
-      "url": "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-HBO-series-Ron-actor-Alastair-Stout-Harry-actor-Dominic-Mclaughlin.jpg?w=650",
-      "publishedAt": "2026-12-25T20:08:27.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Reviews"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
-      "description": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
-      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
-      "publishedAt": "2026-12-24T21:31:04.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
     },
     {
       "id": "bbc-RfY2FtcGFpZ249cnNz",
