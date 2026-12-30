@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:42:28.055Z",
+  "generatedAt": "2026-12-30T12:33:06.994Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 6
+      "articles": 7
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-hlci10aGUtaW52aXRl",
+      "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "description": "The novelist, who regularly offers cultural criticism on X, backtracked on her critique of The Invite and its ‘heavyset’ star, after Rogen’s mother called her ‘not a nice person’ Joyce Carol Oates has apologised to Seth Rogen’s mother over a series of posts on X in which the novelist took issue with Rogen’s appearance in acclaimed comedy The Invite . Oates, whose social media accounts frequently include robust critiques of contemporary culture, shared her thoughts about the film on Monday, which included praise for Olivia Wilde’s performance but scepticism over her romantic pairing with Rogen. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+      "image": "https://i.guim.co.uk/img/media/00f5876d958db96357f3b925bea32a2a899a9e65/779_0_3589_2873/master/3589.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5642830c441067a4d5c0ee86d6f28538",
+      "publishedAt": "2026-12-30T11:04:31.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
+      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6db1/live/6f6206e0-0440-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-30T09:54:11.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-JzLTEyMzUyMzk3Nzcv",
       "title": "IndieWire Announces Future of Filmmaking Video Contest Results — Watch the Winners",
@@ -362,18 +386,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-i1kZWFkLWFnZWQtOTY",
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "description": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. Arons said the actor died “among the rolling hills and old growth oaks, madrones and pines” on his ranch in Carmel, California, the seaside town where he once served as mayor. She described Eastwood as “a towering, singular figure in the entertainment industry”. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e76237b96dec8fd091aa3b0683ae5efc",
-      "publishedAt": "2026-12-23T02:07:09.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-cGF5LWF0dGVudGlvbg",
