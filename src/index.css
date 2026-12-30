@@ -396,6 +396,9 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 .poster-info { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px; }
 .poster-title { font-weight: 700; font-size: 15px; line-height: 1.2; letter-spacing: -0.01em; }
 .poster-meta { margin-top: 5px; font-size: 12px; color: #a9a5b0; display: flex; align-items: center; gap: 8px; }
+.poster-season { margin-top: 4px; color: var(--gold); font-size: 11px; font-weight: 750; letter-spacing: 0.06em; text-transform: uppercase; }
+.poster-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255, 255, 255, 0.16); z-index: 2; }
+.poster-progress i { display: block; height: 100%; background: var(--accent-grad); }
 .poster-rating {
   position: absolute; top: 12px; right: 12px;
   display: flex; align-items: center; gap: 4px;
@@ -1228,6 +1231,47 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 .viewing-row strong { display: block; font-size: 14px; }
 .viewing-row div > span { display: block; margin-top: 3px; color: var(--text-dim); font-size: 12px; }
 .viewing-current { color: var(--gold); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+
+/* ---------- Seasons & episodes ---------- */
+.season-field .seg { margin-bottom: 14px; }
+.season-field .seg button:disabled { opacity: 0.45; cursor: default; }
+.season-picker { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+.detail-section .season-picker { margin-bottom: 0; }
+.season-chip { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; }
+.season-chip svg { color: var(--gold); }
+.season-chip small { color: var(--text-faint); font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.season-chip i { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.season-notice { margin-bottom: 14px; }
+.season-notice span button { display: inline; color: var(--gold); font-size: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.episode-status { margin: 4px 0 0; font-size: 13px; }
+.episode-status-error { color: var(--gold); }
+.episode-status-error button { margin-left: 8px; color: var(--text); font-size: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.episode-picker { border: 1px solid var(--border); border-radius: 14px; background: var(--surface); overflow: hidden; }
+.episode-picker-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 8px 12px; border-bottom: 1px solid var(--border); color: var(--text-dim); font-size: 12px; }
+.episode-picker-bar strong { color: var(--text); }
+.episode-picker-actions { display: flex; gap: 6px; }
+.episode-picker-actions button { padding: 6px 10px; border: 1px solid rgba(245, 185, 66, 0.4); border-radius: 8px; color: var(--gold); font-size: 11px; font-weight: 700; white-space: nowrap; transition: background 0.18s; }
+.episode-picker-actions button:hover { background: rgba(245, 185, 66, 0.12); }
+.episode-picker-actions button.quiet { border-color: var(--border); color: var(--text-dim); }
+.episode-list { display: grid; gap: 2px; max-height: 304px; padding: 6px; overflow-y: auto; overscroll-behavior: contain; }
+.episode-row { display: flex; align-items: center; gap: 4px; }
+.episode-toggle { flex: 1; min-width: 0; display: grid; grid-template-columns: 20px 22px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px; border-radius: 10px; color: var(--text); text-align: left; transition: background 0.15s; }
+.episode-toggle:hover:not(:disabled) { background: var(--surface-2); }
+.episode-toggle:disabled { cursor: default; }
+.episode-check { width: 20px; height: 20px; display: grid; place-items: center; border: 1.5px solid var(--border-strong); border-radius: 6px; color: #14110a; transition: background 0.15s, border-color 0.15s; }
+.episode-row.on .episode-check { background: var(--gold); border-color: var(--gold); }
+.episode-row.locked .episode-check { opacity: 0.5; }
+.episode-number { color: var(--text-faint); font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+.episode-name { overflow: hidden; font-size: 14px; text-overflow: ellipsis; white-space: nowrap; }
+.episode-row.locked .episode-name, .episode-row.future .episode-name { color: var(--text-dim); }
+.episode-note { color: var(--text-faint); font-size: 11px; white-space: nowrap; }
+.episode-upto { flex: none; padding: 6px 8px; border-radius: 8px; color: var(--text-faint); font-size: 10px; font-weight: 700; white-space: nowrap; transition: color 0.15s, background 0.15s; }
+.episode-upto:hover { color: var(--gold); background: var(--surface-2); }
+.episode-mark-date { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.episode-mark-date label { color: var(--text-dim); font-size: 13px; }
+.episode-mark-date input { padding: 8px 10px; font-size: 13px; }
+.episode-mark-date button { color: var(--gold); font-size: 11px; font-weight: 750; }
+.episode-mark-date button:hover { text-decoration: underline; }
 .genre-tags { display: flex; gap: 8px; flex-wrap: wrap; }
 .genre-tag { padding: 6px 12px; border-radius: 99px; background: var(--surface); border: 1px solid var(--border); font-size: 13px; color: var(--text-dim); }
 .repair-search { overflow: hidden; padding: 16px; border: 1px solid var(--border); border-radius: 15px; background: rgba(255,255,255,.025); }
@@ -1262,6 +1306,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 .media-row > span:not(.media-swatch) { color: var(--text-dim); font-size: 13px; }
 .media-row em { color: var(--gold); font-size: 13px; font-style: normal; font-weight: 700; text-align: right; }
 .media-row.shows em { color: var(--rose); }
+.media-note { display: block; color: var(--text-faint); font-size: 11px; }
 .first-watch-summary { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border); }
 .first-watch-summary > div:first-child { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .first-watch-summary > div:first-child span { color: var(--text-dim); font-size: 13px; }

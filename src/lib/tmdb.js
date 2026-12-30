@@ -73,6 +73,63 @@ export async function fetchTitleDetails(entry, key) {
   }
 }
 
+// ---- Seasons & episodes ---------------------------------------------------
+// Both modals ask for the same season while a show is being logged, so the
+// responses are shared for the session. A failed request is forgotten so the
+// next attempt goes back to the network.
+const seasonCache = new Map()
+
+function cached(cacheKey, load) {
+  if (!seasonCache.has(cacheKey)) {
+    const request = load().catch((error) => {
+      seasonCache.delete(cacheKey)
+      throw error
+    })
+    seasonCache.set(cacheKey, request)
+  }
+  return seasonCache.get(cacheKey)
+}
+
+// The seasons of a show, numbered seasons first and specials last.
+export function fetchShowSeasons(tmdbId, key) {
+  if (!key || tmdbId == null) return Promise.resolve([])
+  return cached(`show:${tmdbId}`, async () => {
+    const res = await fetch(`${BASE}/tv/${tmdbId}?api_key=${key}`)
+    if (!res.ok) throw new Error(`TMDB ${res.status}`)
+    const data = await res.json()
+    return (data.seasons || [])
+      .filter((season) => Number.isFinite(season.season_number) && season.episode_count > 0)
+      .map((season) => ({
+        number: season.season_number,
+        name: season.name || '',
+        episodeCount: season.episode_count,
+        airDate: season.air_date || '',
+        poster: posterUrl(season.poster_path),
+      }))
+      .sort((a, b) => (a.number === 0) - (b.number === 0) || a.number - b.number)
+  })
+}
+
+export function fetchSeasonEpisodes(tmdbId, seasonNumber, key) {
+  if (!key || tmdbId == null || seasonNumber == null) return Promise.resolve(null)
+  return cached(`season:${tmdbId}:${seasonNumber}`, async () => {
+    const res = await fetch(`${BASE}/tv/${tmdbId}/season/${seasonNumber}?api_key=${key}`)
+    if (!res.ok) throw new Error(`TMDB ${res.status}`)
+    const data = await res.json()
+    return {
+      poster: posterUrl(data.poster_path),
+      episodes: (data.episodes || [])
+        .filter((episode) => Number.isFinite(episode.episode_number))
+        .map((episode) => ({
+          number: episode.episode_number,
+          name: episode.name || '',
+          airDate: episode.air_date || '',
+        }))
+        .sort((a, b) => a.number - b.number),
+    }
+  })
+}
+
 export async function fetchPosterOptions(entry, key) {
   if (!key || !entry?.title) return { posters: [], identity: {} }
   let identity = {}
@@ -88,10 +145,18 @@ export async function fetchPosterOptions(entry, key) {
   const res = await fetch(`${BASE}/${type}/${tmdbId}/images?api_key=${key}&include_image_language=en,null`)
   if (!res.ok) throw new Error(`TMDB ${res.status}`)
   const data = await res.json()
+  const byVotes = (a, b) => (b.vote_count || 0) - (a.vote_count || 0) || (b.vote_average || 0) - (a.vote_average || 0)
+  // A season card leads with that season's own artwork, then the show's.
+  let seasonPosters = []
+  if (type === 'tv' && entry.type === 'tv' && entry.season != null && entry.season !== '') {
+    try {
+      const seasonRes = await fetch(`${BASE}/tv/${tmdbId}/season/${Number(entry.season)}/images?api_key=${key}&include_image_language=en,null`)
+      if (seasonRes.ok) seasonPosters = ((await seasonRes.json()).posters || []).sort(byVotes)
+    } catch {}
+  }
   const seen = new Set()
-  const posters = (data.posters || [])
+  const posters = [...seasonPosters, ...(data.posters || []).sort(byVotes)]
     .filter((image) => image.file_path && !seen.has(image.file_path) && seen.add(image.file_path))
-    .sort((a, b) => (b.vote_count || 0) - (a.vote_count || 0) || (b.vote_average || 0) - (a.vote_average || 0))
     .slice(0, 40)
     .map((image) => ({
       path: image.file_path,

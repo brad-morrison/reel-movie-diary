@@ -16,6 +16,7 @@ import { SAMPLE_ENTRIES } from './sample.js'
 import { collectCatalogs } from './csv.js'
 import { uploadPosterImage, uploadProfileImage } from './uploads.js'
 import { buildProfileStats, movieKey, profileHero, profileRecent, profileTop20 } from './profile.js'
+import { hasSeason, logKey, watchedEpisodeCount } from './seasons.js'
 
 export { movieKey }
 
@@ -50,6 +51,7 @@ function publicEntry(entry) {
     watchedDate: entry.watchedDate || '',
     top20: !!entry.top20,
     top20Rank: entry.top20Rank || null,
+    ...(hasSeason(entry) ? { season: Number(entry.season) } : {}),
   }
 }
 
@@ -197,7 +199,15 @@ export async function loadSharedDiary(profileUid) {
 
 function sharedEntry(entry) {
   const allowed = ['id', 'title', 'year', 'type', 'poster', 'backdrop', 'rating', 'watchedDate', 'createdAt', 'top20', 'top20Rank', 'genres', 'overview', 'firstTime', 'review', 'notes']
-  return Object.fromEntries(allowed.filter((key) => entry[key] !== undefined).map((key) => [key, entry[key]]))
+  const shared = Object.fromEntries(allowed.filter((key) => entry[key] !== undefined).map((key) => [key, entry[key]]))
+  // Followers see which season a card is and how far through it is, but not
+  // the date of each episode.
+  if (hasSeason(entry)) {
+    shared.season = Number(entry.season)
+    shared.episodeCount = Number(entry.episodeCount) || 0
+    shared.episodesWatched = watchedEpisodeCount(entry)
+  }
+  return shared
 }
 
 function syncSharedRatings(entries) {
@@ -658,12 +668,14 @@ export function useDiary() {
     setEntries((prev) => prev.filter((e) => e.id !== id))
   }, [])
 
+  // A poster follows every viewing of the same card. Seasons of one show are
+  // separate cards, so each keeps artwork of its own.
   const updateMovieArtwork = useCallback((id, patch) => {
     setEntries((previous) => {
       const target = previous.find((entry) => entry.id === id)
       if (!target) return previous
-      const key = movieKey(target)
-      return previous.map((entry) => movieKey(entry) === key ? { ...entry, ...patch } : entry)
+      const key = logKey(target)
+      return previous.map((entry) => logKey(entry) === key ? { ...entry, ...patch } : entry)
     })
   }, [])
 
@@ -735,7 +747,7 @@ export function useDiary() {
   const importEntries = useCallback((incoming) => {
     // A diary logs each watch: the same title on a different date is a separate
     // entry. Keying on title+date keeps rewatches distinct yet re-import idempotent.
-    const keyOf = (e) => (e.title + '|' + (e.watchedDate || e.year || '')).toLowerCase()
+    const keyOf = (e) => (e.title + (hasSeason(e) ? ` s${Number(e.season)}` : '') + '|' + (e.watchedDate || e.year || '')).toLowerCase()
     let added = 0
     let merged = 0
     const byKey = new Map()

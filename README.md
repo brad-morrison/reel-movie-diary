@@ -9,6 +9,7 @@ A cinematic, animation-rich diary for logging every film and show you watch — 
 - **Poster-forward diary** — a responsive grid of everything you've watched, with 3D tilt-on-hover cards, ratings and first-time markers.
 - **Cinematic hero** — a rotating spotlight on your top-rated title, with an animated backdrop.
 - **Rich add flow** — search real films & TV via TMDB (posters, synopsis, genres auto-filled), or add anything by hand. Precise 10-point ratings, watched date and first-time status.
+- **TV by the season** — log a show one season at a time and tick off episodes as you watch them. Each season is a single diary card that shows its progress and moves to the top when you log more.
 - **Detail view** — expand any entry to read/edit your rating and metadata inline.
 - **Stats dashboard** — animated count-ups, rating distribution, top genres, a 12-month activity chart, a films-vs-TV donut and your highest-rated list.
 - **Satisfying touches** — spring animations everywhere, a confetti burst when you log something, view transitions and toasts.

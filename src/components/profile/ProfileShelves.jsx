@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { IconCrown, IconFilm, IconStar } from '../../lib/icons.jsx'
 import { formatWatchDate } from '../../lib/profile.js'
+import { seasonLabel } from '../../lib/seasons.js'
 
 function Artwork({ entry }) {
   return entry.poster
@@ -75,7 +76,7 @@ export function RecentGrid({ entries = [], onOpen, owner }) {
                 {Number(entry.rating) > 0 && <span className="pf-score"><IconStar size={11} /> {entry.rating}</span>}
               </div>
               <strong>{entry.title}</strong>
-              <small>{formatWatchDate(entry.watchedDate) || (entry.type === 'tv' ? 'TV' : 'Film')}</small>
+              <small>{[seasonLabel(entry), formatWatchDate(entry.watchedDate) || (entry.type === 'tv' ? 'TV' : 'Film')].filter(Boolean).join(' · ')}</small>
             </Tile>
           ))}
         </div>

@@ -22,6 +22,7 @@ import ArtworkPickerModal from './components/ArtworkPickerModal.jsx'
 import HeroCoverModal from './components/profile/HeroCoverModal.jsx'
 import Toast from './components/Toast.jsx'
 import { movieKey } from './lib/store.js'
+import { entryTitle, hasSeason, logKey, seasonLabel } from './lib/seasons.js'
 import { buildProfileStats, profileHero, profileRecent } from './lib/profile.js'
 import { loadFollowProfiles, loadPublicProfile, loadSharedDiary, resolveFollowRequest, setFollowing, subscribeFollowRequests, subscribeFollowSummary } from './lib/store.js'
 
@@ -242,17 +243,39 @@ export default function App() {
   }
 
   function handleSave(entry) {
-    const { top20SwapOutgoingId, ...diaryEntry } = entry
+    const { top20SwapOutgoingId, continueEntryId, loggedEpisodes, ...diaryEntry } = entry
     const wantsTop20 = entry.top20
     const alreadyTop20 = diary.entries.some((candidate) => candidate.top20 && movieKey(candidate) === movieKey(entry))
-    const watchlistMatches = diary.watchlists.flatMap((list) => list.items
+    // More episodes of a season already in progress land on its existing card
+    // instead of creating a second one.
+    const continued = continueEntryId ? diary.entries.find((candidate) => candidate.id === continueEntryId) : null
+    let saved
+    if (continued) {
+      const patch = {
+        episodes: diaryEntry.episodes,
+        episodeCount: diaryEntry.episodeCount,
+        watchedDate: diaryEntry.watchedDate,
+        firstTime: diaryEntry.firstTime,
+        platform: diaryEntry.platform,
+        companions: diaryEntry.companions,
+      }
+      // A cleared rating keeps the show's existing score, as it does for a new entry.
+      if (Number(diaryEntry.rating) > 0 && Number(diaryEntry.rating) !== Number(continued.rating)) patch.rating = Number(diaryEntry.rating)
+      diary.updateEntry(continued.id, patch)
+      saved = continued
+    } else {
+      saved = diary.addEntry({ ...diaryEntry, top20: false })
+    }
+    const watchlistMatches = continued ? [] : diary.watchlists.flatMap((list) => list.items
       .filter((item) => movieKey(item) === movieKey(entry))
       .map((item) => ({ listId: list.id, listName: list.name, itemId: item.id })))
-    const saved = diary.addEntry({ ...diaryEntry, top20: false })
     setAdding(false)
     setAddSwapOutgoingId(null)
     fireBurst()
-    notify(`“${entry.title}” added to your diary`)
+    if (hasSeason(diaryEntry)) {
+      const count = Number(loggedEpisodes) || 0
+      notify(`${count} ${count === 1 ? 'episode' : 'episodes'} of “${entry.title}” ${seasonLabel(diaryEntry)} logged`)
+    } else notify(`“${entry.title}” added to your diary`)
     if (top20SwapOutgoingId && !alreadyTop20) setDeferredSwap({ outgoingId: top20SwapOutgoingId, candidateId: saved.id })
     else if (wantsTop20 && !alreadyTop20) requestTop20Add(saved)
     if (watchlistMatches.length) setWatchlistCleanup({ title: entry.title, matches: watchlistMatches })
@@ -291,8 +314,17 @@ export default function App() {
 
   // Keep the open detail modal in sync with the latest entry data.
   const liveDetail = detail ? diary.entries.find((e) => e.id === detail.id) || null : null
+  // "Times watched" counts repeats of the same card, so a second season of a
+  // show is not a second viewing of the first. Other seasons are listed apart.
   const detailViewings = liveDetail
-    ? diary.entries.filter((e) => movieKey(e) === movieKey(liveDetail)).sort((a, b) => (b.watchedDate || '').localeCompare(a.watchedDate || ''))
+    ? diary.entries.filter((e) => logKey(e) === logKey(liveDetail)).sort((a, b) => (b.watchedDate || '').localeCompare(a.watchedDate || ''))
+    : []
+  const detailSeasons = liveDetail && liveDetail.type === 'tv'
+    ? diary.entries
+      .filter((e) => movieKey(e) === movieKey(liveDetail) && logKey(e) !== logKey(liveDetail))
+      .sort((a, b) => (b.watchedDate || '').localeCompare(a.watchedDate || ''))
+      .filter((e, index, list) => list.findIndex((candidate) => logKey(candidate) === logKey(e)) === index)
+      .sort((a, b) => (hasSeason(a) ? Number(a.season) || 999 : -1) - (hasSeason(b) ? Number(b.season) || 999 : -1))
     : []
   const detailTop20Entry = liveDetail ? top20.find((entry) => movieKey(entry) === movieKey(liveDetail)) : null
   const displayDetail = liveDetail ? { ...liveDetail, top20: !!detailTop20Entry, top20Rank: detailTop20Entry?.top20Rank } : null
@@ -680,6 +712,7 @@ export default function App() {
             key="detail-modal"
             entry={displayDetail}
             viewings={detailViewings}
+            otherSeasons={detailSeasons}
             tmdbKey={diary.settings.tmdbKey}
             platforms={diary.settings.platforms}
             people={diary.settings.people}
@@ -706,7 +739,7 @@ export default function App() {
             onSelect={(patch) => {
               if (artworkPicker.kind === 'diary') diary.updateMovieArtwork(artworkPicker.itemId, patch)
               else diary.updateWatchlistItem(artworkPicker.listId, artworkPicker.itemId, patch)
-              notify(`Poster updated for “${artworkEntry.title}”`)
+              notify(`Poster updated for “${entryTitle(artworkEntry)}”`)
               setArtworkPicker(null)
             }}
           />

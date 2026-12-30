@@ -2,6 +2,16 @@ import { useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import { IconFilm, IconSearch, IconStar, IconUser, IconX } from '../../lib/icons.jsx'
 import { byWatchedDesc, formatWatchDate, watchedOn } from '../../lib/profile.js'
+import { seasonLabel, seasonProgress } from '../../lib/seasons.js'
+
+// "TV · Season 2 · 6/10" while a season is part-watched, "TV · Season 2" after.
+function typeLabel(entry) {
+  if (entry.type !== 'tv') return 'Film'
+  const season = seasonLabel(entry)
+  if (!season) return 'TV'
+  const { watched, total, complete } = seasonProgress(entry)
+  return `TV · ${season}${total > 0 && !complete ? ` · ${watched}/${total}` : ''}`
+}
 
 const PAGE_SIZE = 24
 const TYPES = [{ key: 'all', label: 'Everything' }, { key: 'movie', label: 'Films' }, { key: 'tv', label: 'TV' }]
@@ -110,7 +120,7 @@ export default function ProfileDiary({ entries, owner, onOpen, relationshipStatu
                   <span className="pf-diary-copy">
                     <strong>{entry.title}</strong>
                     <small>
-                      {formatWatchDate(entry.watchedDate) || 'Date not set'} · {entry.type === 'tv' ? 'TV' : 'Film'}{entry.year ? ` · ${entry.year}` : ''}
+                      {formatWatchDate(entry.watchedDate) || 'Date not set'} · {typeLabel(entry)}{entry.year ? ` · ${entry.year}` : ''}
                       {entry.firstTime ? ' · first time' : ''}
                     </small>
                     {(entry.review || entry.notes) && <em>{entry.review || entry.notes}</em>}

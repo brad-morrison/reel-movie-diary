@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import AnimatedNumber from './AnimatedNumber.jsx'
 import { IconStar, IconChart, IconFilm, IconCheck, IconHeart } from '../lib/icons.jsx'
 import { movieKey } from '../lib/store.js'
+import { hasSeason, watchedEpisodeCount } from '../lib/seasons.js'
 import { fetchAudienceRating } from '../lib/tmdb.js'
 
 function ratingOrder(a, b) {
@@ -29,6 +30,9 @@ export default function Stats({ entries, tmdbKey = '', onUpdate }) {
   const yearCount = entries.filter((e) => e.watchedDate?.startsWith(String(thisYear))).length
   const films = entries.filter((e) => e.type === 'movie').length
   const shows = entries.filter((e) => e.type === 'tv').length
+  // A season counts once above; its episodes are tallied separately.
+  const seasonEntries = entries.filter(hasSeason)
+  const episodesLogged = seasonEntries.reduce((sum, e) => sum + watchedEpisodeCount(e), 0)
   const firstTime = entries.filter((e) => e.firstTime).length
 
   // Genre frequency
@@ -292,9 +296,12 @@ export default function Stats({ entries, tmdbKey = '', onUpdate }) {
               <div className="media-row shows">
                 <span className="media-swatch" />
                 <strong>{shows}</strong>
-                <span>TV series</span>
+                <span>TV</span>
                 <em>{Math.round((shows / (films + shows || 1)) * 100)}%</em>
               </div>
+              {episodesLogged > 0 && (
+                <small className="media-note">{episodesLogged} {episodesLogged === 1 ? 'episode' : 'episodes'} logged across {seasonEntries.length} {seasonEntries.length === 1 ? 'season' : 'seasons'}</small>
+              )}
             </div>
           </div>
           <div className="first-watch-summary">

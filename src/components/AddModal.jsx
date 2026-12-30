@@ -5,8 +5,10 @@ import {
 import Rating from './Rating.jsx'
 import TagPicker from './TagPicker.jsx'
 import Top20Button from './Top20Button.jsx'
-import { searchTitles } from '../lib/tmdb.js'
+import EpisodeChecklist, { isUnaired } from './EpisodeChecklist.jsx'
+import { fetchSeasonEpisodes, fetchShowSeasons, searchTitles } from '../lib/tmdb.js'
 import { movieKey } from '../lib/store.js'
+import { hasSeason, latestEpisodeDate, watchedEpisodeCount } from '../lib/seasons.js'
 import { useEscape } from '../lib/useEscape.js'
 import {
   IconX, IconSearch, IconCheck, IconSparkle, IconChevron, IconStar, IconFilm,
@@ -20,6 +22,34 @@ const blank = () => ({
   rating: 0, watchedDate: today(), firstTime: true,
   platform: '', companions: [], top20: false,
 })
+
+const hasEpisode = (map, number) => Object.prototype.hasOwnProperty.call(map || {}, number)
+const seasonName = (number) => (number === 0 ? 'Specials' : `Season ${number}`)
+const byNewest = (a, b) => (b.watchedDate || b.createdAt || '').localeCompare(a.watchedDate || a.createdAt || '')
+
+// A season card stays open for more episodes until every episode is ticked.
+// TMDB's current count wins over the stored one so a season that has gained
+// episodes since it was last logged opens up again.
+function isOpenRun(run, currentTotal) {
+  const total = currentTotal || Number(run.episodeCount) || 0
+  return !total || watchedEpisodeCount(run) < total
+}
+
+// Where to land when a show is picked: a season that's part-way through,
+// otherwise the one after the last season logged, otherwise the first.
+function defaultSeason(list, showEntries) {
+  const numbers = list.map((season) => season.number)
+  const totalFor = (number) => list.find((season) => season.number === number)?.episodeCount || 0
+  const logged = showEntries.filter((entry) => hasSeason(entry) && numbers.includes(Number(entry.season)))
+  const open = logged.filter((entry) => isOpenRun(entry, totalFor(Number(entry.season)))).sort(byNewest)[0]
+  if (open) return Number(open.season)
+  const finished = logged.map((entry) => Number(entry.season)).filter((number) => number > 0)
+  if (finished.length) {
+    const last = Math.max(...finished)
+    return numbers.includes(last + 1) ? last + 1 : last
+  }
+  return numbers.find((number) => number > 0) ?? numbers[0] ?? null
+}
 
 // Small, drifting dust motes that float up behind the poster.
 const DUST = Array.from({ length: 7 }, (_, i) => ({
@@ -87,6 +117,17 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
   const [loading, setLoading] = useState(false)
   const [err, setErr] = useState('')
   const [scoreGuide, setScoreGuide] = useState(null)
+  // TV picked from TMDB is logged a season at a time, episode by episode.
+  // "Whole series" keeps the original single-card behaviour.
+  const [tvMode, setTvMode] = useState('season')
+  const [seasons, setSeasons] = useState({ status: 'idle', list: [] })
+  const [seasonNo, setSeasonNo] = useState(null)
+  const [seasonData, setSeasonData] = useState({ status: 'idle', season: null, episodes: [], poster: '' })
+  const [picked, setPicked] = useState([])
+  const [freshRun, setFreshRun] = useState(false)
+  const [seasonReload, setSeasonReload] = useState(0)
+  const [episodeReload, setEpisodeReload] = useState(0)
+  const autoPickRef = useRef('')
   const inputRef = useRef(null)
   const set = (patch) => setForm((f) => ({ ...f, ...patch }))
   useEscape(onClose)
@@ -110,6 +151,126 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
     const top20 = matchingViewings.some((entry) => entry.top20)
     setForm((current) => ({ ...current, rating: existingMovie.rating || 0, top20, firstTime: false }))
   }, [existingMovie, matchingViewings])
+
+  // ---- Seasons & episodes ------------------------------------------------
+  const canTrackSeasons = step === 'form' && !manual && form.type === 'tv' && form.tmdbId != null && !!tmdbKey
+  const seasonMode = canTrackSeasons && tvMode === 'season'
+
+  useEffect(() => {
+    if (!canTrackSeasons) return
+    let active = true
+    setSeasons({ status: 'loading', list: [] })
+    fetchShowSeasons(form.tmdbId, tmdbKey)
+      .then((list) => {
+        if (!active) return
+        setSeasons({ status: 'ready', list })
+        // A show with no season data on TMDB can only be logged whole.
+        if (!list.length) setTvMode('series')
+      })
+      .catch(() => { if (active) setSeasons({ status: 'error', list: [] }) })
+    return () => { active = false }
+  }, [canTrackSeasons, form.tmdbId, tmdbKey, seasonReload])
+
+  useEffect(() => {
+    if (seasons.status !== 'ready' || seasonNo != null) return
+    setSeasonNo(defaultSeason(seasons.list, matchingViewings))
+  }, [seasons, seasonNo, matchingViewings])
+
+  const seasonMeta = seasons.list.find((season) => season.number === seasonNo) || null
+
+  useEffect(() => {
+    if (!seasonMode || seasonNo == null) return
+    let active = true
+    setSeasonData({ status: 'loading', season: seasonNo, episodes: [], poster: '' })
+    fetchSeasonEpisodes(form.tmdbId, seasonNo, tmdbKey)
+      .then((data) => {
+        if (active) setSeasonData({ status: 'ready', season: seasonNo, episodes: data?.episodes || [], poster: data?.poster || '' })
+      })
+      .catch(() => {
+        if (!active) return
+        // The show payload already says how many episodes there are, so a
+        // failed episode request still leaves a numbered list to tick.
+        const count = seasons.list.find((season) => season.number === seasonNo)?.episodeCount || 0
+        setSeasonData(count
+          ? { status: 'ready', season: seasonNo, episodes: Array.from({ length: count }, (_, index) => ({ number: index + 1, name: '', airDate: '' })), poster: '' }
+          : { status: 'error', season: seasonNo, episodes: [], poster: '' })
+      })
+    return () => { active = false }
+  }, [seasonMode, seasonNo, form.tmdbId, tmdbKey, episodeReload])
+
+  const seasonReady = seasonData.status === 'ready' && seasonData.season === seasonNo
+  const seasonEpisodes = seasonReady ? seasonData.episodes : []
+  const episodeTotal = seasonReady && seasonEpisodes.length ? seasonEpisodes.length : (seasonMeta?.episodeCount || 0)
+  const seasonRuns = useMemo(() => (
+    seasonNo == null ? [] : matchingViewings.filter((entry) => hasSeason(entry) && Number(entry.season) === seasonNo).sort(byNewest)
+  ), [matchingViewings, seasonNo])
+  const openRun = seasonMode ? seasonRuns.find((run) => isOpenRun(run, episodeTotal)) || null : null
+  // New ticks join the open card for this season unless a rewatch was chosen.
+  const continuing = openRun && !freshRun ? openRun : null
+  const savedEpisodes = continuing?.episodes || {}
+  const runKey = `${seasonNo ?? ''}:${continuing?.id || 'new'}`
+  const availableEpisodes = seasonEpisodes.filter((episode) => !hasEpisode(savedEpisodes, episode.number) && !isUnaired(episode))
+  const seasonPoster = continuing?.poster || (seasonReady && seasonData.poster) || seasonMeta?.poster || form.poster
+  // A whole-series entry already covers every season that had aired by the
+  // time it was watched, so logging one of those seasons now is a rewatch.
+  // A season that came out afterwards is still a first watch.
+  const seenInSeriesLog = seasonMode && seasonNo != null && matchingViewings.some((entry) => (
+    !hasSeason(entry) && (!entry.watchedDate || !seasonMeta?.airDate || seasonMeta.airDate <= entry.watchedDate)
+  ))
+
+  useEffect(() => {
+    setPicked([])
+    autoPickRef.current = ''
+  }, [runKey])
+
+  // Coming back to a season in progress, the next episode is ticked ready.
+  useEffect(() => {
+    if (!seasonMode || !seasonReady || !continuing || autoPickRef.current === runKey) return
+    autoPickRef.current = runKey
+    const next = seasonEpisodes.find((episode) => !hasEpisode(continuing.episodes, episode.number) && !isUnaired(episode))
+    if (next) setPicked([next.number])
+  }, [seasonMode, seasonReady, seasonEpisodes, continuing, runKey])
+
+  // "First time" and the where/who details belong to the season card, so
+  // they follow whichever card these episodes will land on.
+  const seededRunRef = useRef('')
+  useEffect(() => {
+    if (!canTrackSeasons) return
+    const key = seasonMode ? `${runKey}:${seasonRuns.length}` : 'series'
+    if (seededRunRef.current === key) return
+    const first = seededRunRef.current === ''
+    seededRunRef.current = key
+    if (!seasonMode) {
+      // Leaving the season picker restores the show-level default.
+      if (!first) setForm((current) => ({ ...current, firstTime: !existingMovie }))
+      return
+    }
+    if (seasonNo == null) return
+    if (continuing) {
+      setForm((current) => ({
+        ...current,
+        firstTime: continuing.firstTime ?? true,
+        platform: continuing.platform || current.platform,
+        companions: continuing.companions?.length ? continuing.companions : current.companions,
+      }))
+    } else {
+      setForm((current) => ({ ...current, firstTime: seasonRuns.length === 0 && !seenInSeriesLog }))
+    }
+  }, [canTrackSeasons, seasonMode, seasonNo, runKey, seasonRuns.length, continuing, existingMovie, seenInSeriesLog])
+
+  function chooseSeason(number) {
+    setSeasonNo(number)
+    setFreshRun(false)
+  }
+  const togglePick = (number) => setPicked((current) => current.includes(number) ? current.filter((item) => item !== number) : [...current, number])
+  const pickUpTo = (number) => setPicked((current) => [...new Set([...current, ...availableEpisodes.filter((episode) => episode.number <= number).map((episode) => episode.number)])])
+  const pickAll = () => setPicked(availableEpisodes.map((episode) => episode.number))
+
+  function seasonChipState(season) {
+    const runs = matchingViewings.filter((entry) => hasSeason(entry) && Number(entry.season) === season.number)
+    if (!runs.length) return ''
+    return runs.some((run) => isOpenRun(run, season.episodeCount)) ? 'progress' : 'done'
+  }
 
   const ratedMovies = useMemo(() => {
     const seen = new Set()
@@ -191,6 +352,13 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
   function pick(r) {
     setForm({ ...blank(), ...r, year: r.year || '' })
     setManual(false)
+    setTvMode('season')
+    setSeasons({ status: 'idle', list: [] })
+    setSeasonNo(null)
+    setSeasonData({ status: 'idle', season: null, episodes: [], poster: '' })
+    setPicked([])
+    setFreshRun(false)
+    seededRunRef.current = ''
     setStep('form')
   }
 
@@ -200,10 +368,30 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
     setStep('form')
   }
 
+  const canSubmit = !!form.title.trim() && (!seasonMode || (seasonNo != null && picked.length > 0))
+
   function submit(e) {
     e?.preventDefault()
-    if (!form.title.trim()) return
-    onSave({ ...form, top20: form.top20 || !!top20SwapOutgoingId, top20SwapOutgoingId, year: form.year ? Number(form.year) : undefined })
+    if (!canSubmit) return
+    const entry = { ...form, top20: form.top20 || !!top20SwapOutgoingId, top20SwapOutgoingId, year: form.year ? Number(form.year) : undefined }
+    if (!seasonMode) {
+      onSave(entry)
+      return
+    }
+    const episodes = { ...savedEpisodes }
+    for (const number of picked) episodes[number] = form.watchedDate || ''
+    onSave({
+      ...entry,
+      season: seasonNo,
+      episodes,
+      episodeCount: Math.max(episodeTotal, Object.keys(episodes).length),
+      // The card is dated by its most recent episode, so it rises to the top
+      // of the diary each time more of the season is logged.
+      watchedDate: latestEpisodeDate(episodes) || continuing?.watchedDate || '',
+      poster: seasonPoster,
+      continueEntryId: continuing?.id,
+      loggedEpisodes: picked.length,
+    })
   }
 
   return (
@@ -273,7 +461,7 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
               <motion.form key="form" onSubmit={submit} initial={{ opacity: 0, x: 12 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: 12 }}>
                 <div className="add-hero">
                   <div className="add-hero-stage-wrap">
-                    <FloatyPoster poster={form.poster} title={form.title} />
+                    <FloatyPoster poster={seasonMode ? seasonPoster : form.poster} title={form.title} />
                   </div>
 
                   <div className="add-hero-content">
@@ -317,12 +505,98 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
                     <div className="add-hero-divider" />
 
                     <div className="add-hero-form">
-                      {existingMovie && (
+                      {canTrackSeasons && (
+                        <div className="field season-field">
+                          <label>What did you watch?</label>
+                          <div className="seg">
+                            <button type="button" className={tvMode === 'season' ? 'on' : ''} onClick={() => setTvMode('season')} disabled={seasons.status === 'ready' && !seasons.list.length}>A season</button>
+                            <button type="button" className={tvMode === 'series' ? 'on' : ''} onClick={() => setTvMode('series')}>Whole series</button>
+                          </div>
+                          {seasonMode && seasons.status === 'loading' && <p className="dim episode-status">Loading seasons…</p>}
+                          {seasonMode && seasons.status === 'error' && (
+                            <p className="episode-status episode-status-error">
+                              Couldn’t load the seasons for this show.
+                              <button type="button" onClick={() => setSeasonReload((value) => value + 1)}>Try again</button>
+                            </p>
+                          )}
+                          {seasonMode && seasons.status === 'ready' && seasons.list.length > 0 && (
+                            <>
+                              <div className="season-picker" role="group" aria-label="Season">
+                                {seasons.list.map((season) => {
+                                  const state = seasonChipState(season)
+                                  return (
+                                    <button
+                                      type="button"
+                                      key={season.number}
+                                      className={`chip season-chip ${season.number === seasonNo ? 'on' : ''} ${state}`}
+                                      onClick={() => chooseSeason(season.number)}
+                                      title={state === 'done' ? 'Finished in your diary' : state === 'progress' ? 'In progress in your diary' : undefined}
+                                    >
+                                      {seasonName(season.number)}
+                                      {state === 'done' && <IconCheck size={12} />}
+                                      {state === 'progress' && <i aria-hidden />}
+                                    </button>
+                                  )
+                                })}
+                              </div>
+                              {seasonNo != null && (continuing ? (
+                                <div className="existing-movie-notice season-notice">
+                                  <IconCheck size={17} />
+                                  <div>
+                                    <strong>{seasonName(seasonNo)} is already in your diary</strong>
+                                    <span>{watchedEpisodeCount(continuing)} of {episodeTotal || '?'} episodes logged. Anything you tick is added to that card. <button type="button" onClick={() => setFreshRun(true)}>Log a rewatch instead</button></span>
+                                  </div>
+                                </div>
+                              ) : openRun ? (
+                                <div className="existing-movie-notice season-notice">
+                                  <IconCheck size={17} />
+                                  <div>
+                                    <strong>Starting a rewatch of {seasonName(seasonNo)}</strong>
+                                    <span>This goes in as a new card. <button type="button" onClick={() => setFreshRun(false)}>Continue the one in progress</button></span>
+                                  </div>
+                                </div>
+                              ) : seasonRuns.length > 0 ? (
+                                <div className="existing-movie-notice season-notice">
+                                  <IconCheck size={17} />
+                                  <div>
+                                    <strong>You’ve finished {seasonName(seasonNo)} before</strong>
+                                    <span>This goes in as a rewatch on a new card. The earlier one stays as it is.</span>
+                                  </div>
+                                </div>
+                              ) : seenInSeriesLog ? (
+                                <div className="existing-movie-notice season-notice">
+                                  <IconCheck size={17} />
+                                  <div>
+                                    <strong>You’ve logged this show before</strong>
+                                    <span>{seasonName(seasonNo)} goes in as a rewatch on a card of its own, and your earlier entry stays as it is. Your rating{matchingViewings.some((entry) => entry.top20) ? ' and Top 20 place carry' : ' carries'} over.</span>
+                                  </div>
+                                </div>
+                              ) : null)}
+                              {seasonNo != null && (
+                                <EpisodeChecklist
+                                  status={seasonReady ? 'ready' : seasonData.status === 'error' ? 'error' : 'loading'}
+                                  episodes={seasonEpisodes}
+                                  watched={savedEpisodes}
+                                  picked={picked}
+                                  locked
+                                  allLabel={Object.keys(savedEpisodes).length ? 'Rest of season' : 'Whole season'}
+                                  onToggle={togglePick}
+                                  onUpTo={pickUpTo}
+                                  onAll={pickAll}
+                                  onClear={() => setPicked([])}
+                                  onRetry={() => setEpisodeReload((value) => value + 1)}
+                                />
+                              )}
+                            </>
+                          )}
+                        </div>
+                      )}
+                      {existingMovie && !(seasonMode && (seasonRuns.length > 0 || seenInSeriesLog)) && (
                         <motion.div className="existing-movie-notice" initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }}>
                           <IconCheck size={17} />
                           <div>
-                            <strong>Already in your diary</strong>
-                            <span>Watched {matchingViewings.length} {matchingViewings.length === 1 ? 'time' : 'times'} · your rating{matchingViewings.some((entry) => entry.top20) ? ' and Top 20 place are' : ' is'} carried over.</span>
+                            <strong>{seasonMode ? 'This show is in your diary' : 'Already in your diary'}</strong>
+                            <span>{seasonMode ? 'Your rating' : `Watched ${matchingViewings.length} ${matchingViewings.length === 1 ? 'time' : 'times'} · your rating`}{matchingViewings.some((entry) => entry.top20) ? ' and Top 20 place are' : ' is'} carried over.</span>
                           </div>
                         </motion.div>
                       )}
@@ -354,9 +628,9 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
                       </div>
                       <div className="field-row">
                         <div className="field watched-date-field">
-                          <div className="watched-date-label"><label>Watched on <span>(optional)</span></label><button type="button" onClick={() => set({ watchedDate: form.watchedDate ? '' : today() })}>{form.watchedDate ? 'I don’t remember' : 'Use today'}</button></div>
+                          <div className="watched-date-label"><label>{seasonMode ? 'Episodes watched on' : 'Watched on'} <span>(optional)</span></label><button type="button" onClick={() => set({ watchedDate: form.watchedDate ? '' : today() })}>{form.watchedDate ? 'I don’t remember' : 'Use today'}</button></div>
                           <input type="date" value={form.watchedDate} max={today()} onChange={(e) => set({ watchedDate: e.target.value })} />
-                          {!form.watchedDate && <motion.p className="date-unknown-note" initial={{ opacity: 0, y: -3 }} animate={{ opacity: 1, y: 0 }}><IconCheck size={13} /> This watch will be saved without a date</motion.p>}
+                          {!form.watchedDate && <motion.p className="date-unknown-note" initial={{ opacity: 0, y: -3 }} animate={{ opacity: 1, y: 0 }}><IconCheck size={13} /> {seasonMode ? 'These episodes will be saved without a date' : 'This watch will be saved without a date'}</motion.p>}
                         </div>
                         <div className="field"><label>First watch?</label><button type="button" className="chip first-time-btn" style={form.firstTime ? { color: 'var(--gold)', borderColor: 'rgba(245,185,66,0.5)', background: 'rgba(245,185,66,0.12)' } : undefined} onClick={() => set({ firstTime: !form.firstTime })}><IconCheck size={14} /> First time</button></div>
                       </div>
@@ -366,7 +640,7 @@ export default function AddModal({ entries = [], tmdbKey, platforms = [], people
 
                     <div className="add-hero-actions">
                       {tmdbKey && <button type="button" className="btn btn-ghost" onClick={() => setStep('search')}><IconChevron size={16} style={{ transform: 'rotate(90deg)' }} /> Back</button>}
-                      <button type="submit" className="btn btn-primary" disabled={!form.title.trim()}><IconSparkle size={16} /> {existingMovie ? 'Add viewing' : 'Add to diary'}</button>
+                      <button type="submit" className="btn btn-primary" disabled={!canSubmit}><IconSparkle size={16} /> {seasonMode ? (picked.length ? `Log ${picked.length} ${picked.length === 1 ? 'episode' : 'episodes'}` : 'Tick the episodes you watched') : existingMovie ? 'Add viewing' : 'Add to diary'}</button>
                     </div>
                   </div>
                 </div>

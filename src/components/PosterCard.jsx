@@ -1,6 +1,7 @@
 import { forwardRef, useRef, useState } from 'react'
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { IconStar, IconCheck, IconCrown } from '../lib/icons.jsx'
+import { seasonLabel, seasonProgress } from '../lib/seasons.js'
 
 const PosterCard = forwardRef(function PosterCard({ entry, onClick, index = 0, showViewingCount = false }, outerRef) {
   const ref = useRef(null)
@@ -12,6 +13,9 @@ const PosterCard = forwardRef(function PosterCard({ entry, onClick, index = 0, s
   const ry = useSpring(useTransform(mx, [-0.5, 0.5], [-10, 10]), { stiffness: 260, damping: 20 })
   const glowX = useTransform(mx, [-0.5, 0.5], ['0%', '100%'])
   const glowY = useTransform(my, [-0.5, 0.5], ['0%', '100%'])
+  const season = seasonLabel(entry)
+  const progress = season ? seasonProgress(entry) : null
+  const inProgress = !!progress && progress.total > 0 && !progress.complete
 
   function handleMove(e) {
     const r = ref.current.getBoundingClientRect()
@@ -92,6 +96,7 @@ const PosterCard = forwardRef(function PosterCard({ entry, onClick, index = 0, s
 
         <div className="poster-info">
           <div className="poster-title">{entry.title}</div>
+          {season && <div className="poster-season">{season}{inProgress ? ` · ${progress.watched}/${progress.total}` : ''}</div>}
           <div className="poster-meta">
             <span>{entry.year}</span>
             {showViewingCount && <span className="dot-sep">{entry.viewingCount}× watched</span>}
@@ -104,6 +109,7 @@ const PosterCard = forwardRef(function PosterCard({ entry, onClick, index = 0, s
           </div>
         </div>
         <span className="badge-type">{entry.type === 'tv' ? 'TV' : 'Film'}</span>
+        {inProgress && <span className="poster-progress" aria-hidden><i style={{ width: `${(progress.watched / progress.total) * 100}%` }} /></span>}
       </motion.button>
     </motion.div>
   )

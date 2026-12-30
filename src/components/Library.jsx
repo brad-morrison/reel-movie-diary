@@ -4,6 +4,7 @@ import PosterCard from './PosterCard.jsx'
 import AnimatedNumber from './AnimatedNumber.jsx'
 import { IconSearch, IconChevron, IconPlus } from '../lib/icons.jsx'
 import { movieKey } from '../lib/store.js'
+import { logKey } from '../lib/seasons.js'
 
 const FILTERS = [
   { key: 'all', label: 'All' },
@@ -56,13 +57,15 @@ export default function Library({ entries, onOpen, onAdd }) {
         (e.companions || []).some((c) => c.toLowerCase().includes(s)),
       )
     }
+    // Each season of a show is a card of its own, so repeats are counted and
+    // collapsed per card. The rating and Top 20 place stay with the show.
     const viewingCounts = new Map()
     for (const entry of entries) {
-      const key = movieKey(entry)
+      const key = logKey(entry)
       viewingCounts.set(key, (viewingCounts.get(key) || 0) + 1)
     }
     const sorted = list
-      .map((entry) => ({ ...entry, viewingCount: viewingCounts.get(movieKey(entry)) || 1 }))
+      .map((entry) => ({ ...entry, viewingCount: viewingCounts.get(logKey(entry)) || 1 }))
       .sort(SORTS[sort].fn)
     const top20Movies = new Set(entries.filter((entry) => entry.top20).map(movieKey))
     const withMovieMembership = (items) => items.map((entry) => ({
@@ -75,7 +78,7 @@ export default function Library({ entries, onOpen, onAdd }) {
     if (sort === 'recent' && !q.trim()) return withMovieMembership(sorted)
     const seen = new Set()
     const unique = sorted.filter((entry) => {
-      const key = movieKey(entry)
+      const key = logKey(entry)
       if (seen.has(key)) return false
       seen.add(key)
       return true

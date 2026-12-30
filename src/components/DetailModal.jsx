@@ -1,10 +1,12 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import Rating from './Rating.jsx'
 import TagPicker from './TagPicker.jsx'
 import Top20Button from './Top20Button.jsx'
+import EpisodeChecklist, { isUnaired } from './EpisodeChecklist.jsx'
 import { useEscape } from '../lib/useEscape.js'
-import { searchTitles } from '../lib/tmdb.js'
+import { fetchSeasonEpisodes, searchTitles } from '../lib/tmdb.js'
+import { hasSeason, latestEpisodeDate, progressLabel, seasonLabel, seasonProgress } from '../lib/seasons.js'
 import {
   IconX, IconCheck, IconCalendar, IconTrash, IconStar, IconSearch, IconImage,
 } from '../lib/icons.jsx'
@@ -20,7 +22,91 @@ function fmtDate(d) {
   }
 }
 
-export default function DetailModal({ entry, viewings = [], tmdbKey = '', platforms = [], people = [], top20Full = false, nestedOpen = false, onAddPlatform, onAddPerson, onToggleTop20, onSelectViewing, onChangeArtwork, onClose, onUpdate, onDelete }) {
+const today = () => new Date().toISOString().slice(0, 10)
+const hasEpisode = (map, number) => Object.prototype.hasOwnProperty.call(map || {}, number)
+
+// The episode list of a season card. Ticks save straight away, dated with the
+// day chosen above the list. Mounted with a key per entry so nothing fetched
+// for one season can be written onto another.
+function SeasonEpisodes({ entry, tmdbKey, onUpdate }) {
+  const [data, setData] = useState({ status: 'loading', episodes: [] })
+  const [markDate, setMarkDate] = useState(today())
+  const watched = entry.episodes || {}
+  const season = Number(entry.season)
+
+  useEffect(() => {
+    if (!tmdbKey || entry.tmdbId == null) {
+      setData({ status: 'offline', episodes: [] })
+      return
+    }
+    let active = true
+    setData({ status: 'loading', episodes: [] })
+    fetchSeasonEpisodes(entry.tmdbId, season, tmdbKey)
+      .then((result) => { if (active) setData({ status: 'ready', episodes: result?.episodes || [] }) })
+      .catch(() => { if (active) setData({ status: 'offline', episodes: [] }) })
+    return () => { active = false }
+  }, [entry.tmdbId, season, tmdbKey])
+
+  // Without TMDB the season is still editable as a plain numbered list, and
+  // an episode TMDB no longer lists is kept rather than silently hidden.
+  const episodes = useMemo(() => {
+    const listed = data.status === 'ready' ? data.episodes : []
+    const known = new Set(listed.map((episode) => episode.number))
+    const highest = listed.length ? 0 : Number(entry.episodeCount) || 0
+    const extra = new Set(Object.keys(watched).map(Number).filter((number) => Number.isFinite(number) && !known.has(number)))
+    for (let number = 1; number <= highest; number += 1) extra.add(number)
+    return [...listed, ...[...extra].map((number) => ({ number, name: '', airDate: '' }))].sort((a, b) => a.number - b.number)
+  }, [data, entry.episodeCount, watched])
+
+  // Keep the stored episode total in step with TMDB so progress on the card
+  // stays right when a running season gains episodes.
+  const listedCount = data.status === 'ready' ? data.episodes.length : 0
+  useEffect(() => {
+    if (listedCount && listedCount !== Number(entry.episodeCount)) onUpdate(entry.id, { episodeCount: listedCount })
+  }, [listedCount, entry.id, entry.episodeCount])
+
+  function save(next) {
+    const patch = { episodes: next }
+    const latest = latestEpisodeDate(next)
+    if (latest && latest !== entry.watchedDate) patch.watchedDate = latest
+    onUpdate(entry.id, patch)
+  }
+  function toggle(number) {
+    const next = { ...watched }
+    if (hasEpisode(next, number)) delete next[number]
+    else next[number] = markDate
+    save(next)
+  }
+  function markThrough(limit) {
+    const next = { ...watched }
+    for (const episode of episodes) {
+      if (episode.number <= limit && !hasEpisode(next, episode.number) && !isUnaired(episode)) next[episode.number] = markDate
+    }
+    save(next)
+  }
+
+  return (
+    <div className="detail-section">
+      <h4>Episodes · {progressLabel({ ...entry, episodeCount: episodes.length || entry.episodeCount }) || 'none logged'}</h4>
+      <div className="episode-mark-date">
+        <label htmlFor="episode-mark-date">New ticks are dated</label>
+        <input id="episode-mark-date" type="date" value={markDate} max={today()} onChange={(event) => setMarkDate(event.target.value)} />
+        <button type="button" onClick={() => setMarkDate(markDate ? '' : today())}>{markDate ? 'No date' : 'Use today'}</button>
+      </div>
+      <EpisodeChecklist
+        status={data.status === 'loading' ? 'loading' : 'ready'}
+        episodes={episodes}
+        watched={watched}
+        allLabel="Mark the rest watched"
+        onToggle={toggle}
+        onUpTo={markThrough}
+        onAll={() => markThrough(Infinity)}
+      />
+    </div>
+  )
+}
+
+export default function DetailModal({ entry, viewings = [], otherSeasons = [], tmdbKey = '', platforms = [], people = [], top20Full = false, nestedOpen = false, onAddPlatform, onAddPerson, onToggleTop20, onSelectViewing, onChangeArtwork, onClose, onUpdate, onDelete }) {
   const [confirmDel, setConfirmDel] = useState(false)
   const [repairOpen, setRepairOpen] = useState(false)
   const [repairQuery, setRepairQuery] = useState('')
@@ -117,7 +203,7 @@ export default function DetailModal({ entry, viewings = [], tmdbKey = '', platfo
                 <div className="sub">
                   <span>{entry.year}</span>
                   <span className="genre-tag" style={{ padding: '4px 10px' }}>
-                    {entry.type === 'tv' ? 'TV Series' : 'Film'}
+                    {entry.type === 'tv' ? (seasonLabel(entry) || 'TV Series') : 'Film'}
                   </span>
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
                     <IconCalendar size={14} /> {fmtDate(entry.watchedDate)}
@@ -143,6 +229,25 @@ export default function DetailModal({ entry, viewings = [], tmdbKey = '', platfo
                 <Top20Button active={!!entry.top20} full={top20Full} onToggle={() => onToggleTop20(entry)} />
               </div>
             </div>
+
+            {hasSeason(entry) && <SeasonEpisodes key={entry.id} entry={entry} tmdbKey={tmdbKey} onUpdate={onUpdate} />}
+
+            {otherSeasons.length > 0 && (
+              <div className="detail-section">
+                <h4>{hasSeason(entry) ? 'Other seasons in your diary' : 'Seasons in your diary'}</h4>
+                <div className="season-picker">
+                  {otherSeasons.map((item) => {
+                    const { watched, total, complete } = seasonProgress(item)
+                    return (
+                      <button type="button" className="chip season-chip" key={item.id} onClick={() => onSelectViewing?.(item)}>
+                        {seasonLabel(item) || 'Whole series'}
+                        {hasSeason(item) && total > 0 && (complete ? <IconCheck size={12} /> : <small>{watched}/{total}</small>)}
+                      </button>
+                    )
+                  })}
+                </div>
+              </div>
+            )}
 
             <div className="detail-section">
               <h4>Times watched · {viewings.length || 1}</h4>
