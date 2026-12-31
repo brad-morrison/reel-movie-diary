@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:32:03.786Z",
+  "generatedAt": "2026-12-31T18:29:14.618Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 9
+      "articles": 10
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,54 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-VzLTEyMzUyNDAyODkv",
+      "title": "A24 Buys Los Feliz 3 Theatre in Los Angeles",
+      "description": "The theater has previously played home to American Cinematheque's programming and will remain open through fall 2027.",
+      "url": "https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1345427916.jpg?w=650",
+      "publishedAt": "2026-12-31T17:47:07.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
+      "publishedAt": "2026-12-31T17:09:13.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VzLTEyMzUyNDAwODcv",
+      "title": "Only One Woman of Color Directed Three of the Top 100 Movies Each Year in the Last Two Decades: Nia DaCosta",
+      "description": "USC Annenberg Inclusion Initiative's annual year-end study shows DaCosta joining a group that includes Greta Gerwig, Emerald Fennell, and Olivia Wilde.",
+      "url": "https://www.indiewire.com/news/general-news/nia-da-costa-only-woman-color-three-top-movies-1235240087/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1032VMD.jpg?w=650",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "guardian-XNmb3JkLWxldHRlcnM",
+      "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+      "description": "Exclusive: Private notes reveal how Gustav Hasford, a Vietnam veteran whose novel inspired the film, clashed with Kubrick over his screenwriting credit During the filming of his 1987 Vietnam war masterpiece Full Metal Jacket, Stanley Kubrick is known to have clashed with a US marine on whose semi-autobiographical novel it was based. Now the extent of their falling-out is revealed in previously unpublished letters and private notes. Writing to a fellow Vietnam veteran, Gustav Hasford vented his fury and concerns he was being “ripped off totally by Stanley, my book, my screenplay, my autobiography, all robbed from me”. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+      "image": "https://i.guim.co.uk/img/media/2b2a30b5bd238e1c3bae4629b8ddd77cd81dee2b/999_345_2772_2218/master/2772.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=31fbbee08e4787e2c9373c4d4bfb18ee",
+      "publishedAt": "2026-12-31T14:00:54.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
     {
       "id": "guardian-GFuZ2FyYW5pLWlyYW4",
       "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
@@ -244,30 +292,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-eC0xMjM1MjM5OTU4Lw",
-      "title": "‘Harry Potter’ Series Shatters Ratings Records for HBO Max — but Will Those Numbers Keep Their Magic?",
-      "description": "\"Harry Potter and the Philosopher's Stone\" in its Christmas premiere drew 46.8 million cross-platform viewers, way outpacing \"House of the Dragon.\"",
-      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-HBO-series-Harry-actor-Dominic-Mclaughlin.jpg?w=650",
-      "publishedAt": "2026-12-29T20:27:40.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-bi0xMjM1MjM5ODc2Lw",
-      "title": "‘Tangles’ Blends Old School Animation with New Tricks to Make You Laugh-Cry About Alzheimer’s",
-      "description": "Director Leah Nelson tells IndieWire about bringing Sarah Leavitt's very personal graphic novel to life.",
-      "url": "https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDTANG_IF004.jpg?w=650",
-      "publishedAt": "2026-12-29T20:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-XJkLXRvLWluLTIwMjc",
       "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
       "description": "Godzilla and Kong duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot. Our pick of the best films coming to UK cinemas over the next six months • More from the 2027 culture preview Writer-director-star Justin Firstman is the LA comedy performer who now joins the ranks of young film-makers coming up through the new route of viral online video and Instagram reels. His debut movie gives us a new variation of Chaplin and the kid; he plays Peter, a committed hedonist and devotee of New York’s queer club scene who finds he has a 10-year-old son. • 8 January Continue reading...",
@@ -374,18 +398,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "TV"
-    },
-    {
-      "id": "guardian-dHJpYnV0ZXMtZmlsbQ",
-      "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
-      "description": "Acclaimed actor died on his ranch in Carmel, California, the seaside town where he once served as mayor Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Clint Eastwood, the acclaimed actor and Oscar-winning director who has died at 96 , is being remembered as a “teacher”, “the kindest” and “synonymous with filmmaking”. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor – known for his roles in films including The Good, the Bad and the Ugly – died on his ranch in Carmel, California, the seaside town where he once served as mayor. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
-      "image": "https://i.guim.co.uk/img/media/69630c9fefb1ee60a546dfd042d4279b168c436d/0_205_3754_3001/master/3754.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a0175e2a97273b94e67b6e8ed695f229",
-      "publishedAt": "2026-12-23T05:25:09.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
     },
     {
       "id": "bbc-RfY2FtcGFpZ249cnNz",
