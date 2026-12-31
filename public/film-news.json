@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:37:02.706Z",
+  "generatedAt": "2026-12-31T12:32:03.786Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-GFuZ2FyYW5pLWlyYW4",
+      "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+      "description": "Pegah Ahangarani marks the failed uprisings since 1979 with five poignant moments from her own life and family – up to the anticlimactic ‘freedom’ of her current life in the UK UK-based Iranian actor turned film-maker Pegah Ahangarani has directed a poignant, personal documentary; it is accompanied by her own murmuring voiceover about memory, hope and her experiences of failed revolutions (what the theocrats would doubtless call “counter-revolutions”) since the 1979 revolution that expelled the shah. Protest, dissent and discontent run through her life like a thread. It’s part of a valuable and distinctly female tradition of exiled Iranian autobiographical film-making that runs from Marjane Satrapi’s Persepolis to Farahnaz Sharifi’s My Stolen Planet . Ahangarani’s film is divided into five sections, taking us from her Tehran childhood to her present life in the UK, where the dull grey suburban skies and the background sound of Reeta Chakrabarti on BBC News in the movie’s latter stages deliver a weird bathos. Is this, then, the “freedom” she has been yearning for her whole life? The freedom of exile in which she finds herself pining to be right back in the dangerous homeland? Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+      "image": "https://i.guim.co.uk/img/media/de7ecebb4a517c0f0778bf85a2e97ae366d9b955/310_60_7382_5913/master/7382.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=9ffb9a7e87025b7c9c2344b89bbfe988",
+      "publishedAt": "2026-12-31T07:00:46.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Reviews"
+    },
     {
       "id": "guardian-YWktc2FtLWFsdG1hbg",
       "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
@@ -253,18 +265,6 @@
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-WVyLWNpbmVtYS15ZXQ",
-      "title": "Why 2026 was the best year for gamer cinema yet",
-      "description": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptations For decades, movies and video games were anything but easy bedfellows. Hollywood’s pre-Covid swings at bringing small pixels to the big screen were abundant and ill-fated, from 2005’s Dwayne Johnson-starring Doom and 1999’s airless Freddie Prinze Jr vehicle Wing Commander to Duncan Jones’s career-tarnishing Warcraft adaptation in 2016 and the entire filmography of schlock-peddler Uwe Boll. Most notoriously, the disasterpiece that was 1993’s Super Mario Bros: The Movie caused its star Bob Hoskins to lament in its wake: “I used to play King Lear!” Of course, anyone who’s paid attention to emerging cinematic trends in the 2020s is well aware that the commingling of video games and film is more successful than it’s ever been, as filmic and kid-friendly spins on Mario, Sonic the Hedgehog and Minecraft have printed enough money to buy a lifetime’s worth of extra lives. It’ll be a total shock if next year’s long-awaited Zelda film doesn’t achieve similar financial success, and A24’s upcoming Elden Ring film – with divisive auteur Alex Garland helming the adaptation of FromSoftware’s beloved dark fantasy role-playing game – is set to be one of the studio’s most expensive films, with a budget of $200m. Even the success of Grand Theft Auto VI, which has already been called the biggest entertainment launch in history, has led to a reiteration of Rockstar Games’ general cautiousness surrounding film adaptations. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
-      "image": "https://i.guim.co.uk/img/media/092ee6463c71fa2874f8a4e4247487b30c0cdace/271_0_1283_1027/master/1283.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=09a3c2ee078a4680b28db4d5ad372bc3",
-      "publishedAt": "2026-12-29T10:00:47.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
       "category": "Movies"
     },
     {
