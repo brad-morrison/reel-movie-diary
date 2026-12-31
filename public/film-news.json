@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:30:57.959Z",
+  "generatedAt": "2026-12-31T00:40:30.209Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,90 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-l0LTEyMzUyMzI5NzIv",
+      "title": "By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for ‘Hoppers’",
+      "description": "The director of Pixar's animated hit tells IndieWire about coming back to the studio where he worked on \"Inside Out\" and how a detour into TV directing for the Cartoon Network helped — and how it didn't.",
+      "url": "https://www.indiewire.com/features/podcast/daniel-chong-on-hoppers-filmmaker-toolkit-1235232972/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/02/MCDHOPP_WD006.jpg?w=650",
+      "publishedAt": "2026-12-31T00:27:46.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
+    {
+      "id": "indiewire-V3LTEyMzUyNDAwNjUv",
+      "title": "With the Right Lighting, ‘Shaun the Sheep: The Beast of Mossy Bottom’ Brings Halloween to New Year’s Eve (or Any Other Time of Year)",
+      "description": "Directors Steve Cox and Matthew Walker tell IndieWire about building a world that could be both scary and fun in the latest Aardman adventure.",
+      "url": "https://www.indiewire.com/features/animation/shaun-the-sheep-beast-of-mossy-bottom-directors-interview-1235240065/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDSHTH_EC246.jpg?w=650",
+      "publishedAt": "2026-12-30T21:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XItMTIzNTIzOTg3NS8",
+      "title": "How John Cho Pulled Off His ‘Dangerous’ Role in ‘Your Mother Your Mother Your Mother’",
+      "description": "The Indie Spirit Award nominee talks to IndieWire about how he found a successful way into playing the Christian antagonist to Mahershala Ali's Muslim hitman in the thoughtful Amazon MGM actioner.",
+      "url": "https://www.indiewire.com/awards/consider-this/john-cho-interview-your-mother-your-mother-your-mother-1235239875/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/YMX3_03452_R_rgb.jpg?w=650",
+      "publishedAt": "2026-12-30T20:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XctMTIzNTIzNzgyNS8",
+      "title": "Inside the Edit of the Most Suspenseful Sequences in ‘Paper Tiger’",
+      "description": "Editor Scott Morris tells IndieWire about crafting the tension in three of the crime drama's most suspenseful sequences.",
+      "url": "https://www.indiewire.com/features/craft/editor-scott-morris-paper-tiger-making-of-interview-1235237825/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDPATI_EC046_a65aff.jpg?w=650",
+      "publishedAt": "2026-12-30T20:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-VyLTEyMzUyNDAwODYv",
+      "title": "Original Dr. Doom Actor Promotes Petition to Release Roger Corman’s Ill-Fated 1994 ‘Fantastic Four’ Movie",
+      "description": "Following his cameo in \"Avengers: Doomsday,\" Joseph Culp is advocating for one of cinema's most infamous lost projects to finally see the light.",
+      "url": "https://www.indiewire.com/news/general-news/original-dr-doom-actor-release-roger-corman-fantastic-four-1235240086/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2022/08/22The-Fantastic-Four22.jpg?w=650",
+      "publishedAt": "2026-12-30T19:45:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-FpLTEyMzUyMzk3NzMv",
+      "title": "He Uploaded Thousands of DVD Commentary Tracks Without Studios Ever Filing a Copyright Takedown — Now, Spotify’s Automated Review Systems Are Forcing Him to Stop",
+      "description": "The untimely end of Gibop, an RSS feed featuring daily uploads of movie commentary tracks, reflects how media rights holders can fail to be the best caretakers of the art they own.",
+      "url": "https://www.indiewire.com/features/interviews/gibop-over-dvd-movie-commentary-podcast-ended-spotify-ai-1235239773/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Cuba-Gooding-Jr-Tom-Cruise-Jerry-MAgurie.jpg?w=650",
+      "publishedAt": "2026-12-30T19:30:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Reviews"
+    },
+    {
+      "id": "indiewire-WQtMTIzNTI0MDA3Ni8",
+      "title": "How Robert Eggers Transformed Aaron Taylor-Johnson Into the ‘Werwulf’",
+      "description": "The filmmaker tells IndieWire why they created a prosthetic version of Taylor-Johnson’s writhing, naked body for another actor (who actually played the beast) to break through.",
+      "url": "https://www.indiewire.com/features/craft/werwulf-aaron-taylor-johnson-transformed-animal-explained-1235240076/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC007.jpg?w=650",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
@@ -160,54 +244,6 @@
       "category": "Movies"
     },
     {
-      "id": "indiewire-WktMTIzNTIzOTY2MC8",
-      "title": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise",
-      "description": "Luca Guadagnino embraced Amazon’s lawyers' restrictions and worked with anonymous OpenAI insiders to get the dialogue, faces, spaces, and even Sam Altman’s couch right.",
-      "url": "https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC037_fd52c3.jpg?w=650",
-      "publishedAt": "2026-12-29T18:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-24tMTIzNTIzOTg3OC8",
-      "title": "‘La Bola Negra’ Will Be the 15th Netflix Title to Join the Criterion Collection",
-      "description": "Javier Ambrossi and Javier Calvo’s Spanish-language epic will get a Blu-ray and 4K release in 2027.",
-      "url": "https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDLABO_ZX005.jpg?w=650",
-      "publishedAt": "2026-12-29T18:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "TV"
-    },
-    {
-      "id": "indiewire-RzLTEyMzUyMzk4NTEv",
-      "title": "This Year’s Sloan Student Prize-Winning Scripts Ask If We Can Trust the Government, Save the Planet, and More",
-      "description": "Exclusive: The Sloan Student Prizes aim to advance the professional paths of diverse, emerging filmmakers as they transition out of school and into the film industry.",
-      "url": "https://www.indiewire.com/news/general-news/2027-sloan-student-prize-winners-scripts-1235239851/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/2026-Sloan-Student-Prize-winners.jpg?w=650",
-      "publishedAt": "2026-12-29T17:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-nQtMTIzNTIzOTg1NS8",
-      "title": "Marvel, ‘Avengers: Doomsday,’ and the Big Business of Fan Disappointment",
-      "description": "Marvel's latest blockbuster is a reminder that Hollywood can count on our devotion — even when it has stopped earning it.",
-      "url": "https://www.indiewire.com/features/commentary/marvel-avengers-doomsday-fan-disappointment-1235239855/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/XEA2280_comp_ILM_v0006.1067_C.jpg?w=650",
-      "publishedAt": "2026-12-29T15:30:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-WVyLWNpbmVtYS15ZXQ",
       "title": "Why 2026 was the best year for gamer cinema yet",
       "description": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptations For decades, movies and video games were anything but easy bedfellows. Hollywood’s pre-Covid swings at bringing small pixels to the big screen were abundant and ill-fated, from 2005’s Dwayne Johnson-starring Doom and 1999’s airless Freddie Prinze Jr vehicle Wing Commander to Duncan Jones’s career-tarnishing Warcraft adaptation in 2016 and the entire filmography of schlock-peddler Uwe Boll. Most notoriously, the disasterpiece that was 1993’s Super Mario Bros: The Movie caused its star Bob Hoskins to lament in its wake: “I used to play King Lear!” Of course, anyone who’s paid attention to emerging cinematic trends in the 2020s is well aware that the commingling of video games and film is more successful than it’s ever been, as filmic and kid-friendly spins on Mario, Sonic the Hedgehog and Minecraft have printed enough money to buy a lifetime’s worth of extra lives. It’ll be a total shock if next year’s long-awaited Zelda film doesn’t achieve similar financial success, and A24’s upcoming Elden Ring film – with divisive auteur Alex Garland helming the adaptation of FromSoftware’s beloved dark fantasy role-playing game – is set to be one of the studio’s most expensive films, with a budget of $200m. Even the success of Grand Theft Auto VI, which has already been called the biggest entertainment launch in history, has led to a reiteration of Rockstar Games’ general cautiousness surrounding film adaptations. Continue reading...",
@@ -253,42 +289,6 @@
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-24tMTIzNTIzOTA2Ny8",
-      "title": "Neon’s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development",
-      "description": "Exclusive: The veteran executive had been at the company for nearly 10 years, starting as a founding member of its team.",
-      "url": "https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Jeff-D.jpg?w=650",
-      "publishedAt": "2026-12-28T22:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-55LTEyMzUyMzk3MjYv",
-      "title": "AI-Generated ‘Demon Slayer’ Fan Film Pulled from X in Copyright Claim",
-      "description": "Sony Music Entertainment Japan took down the fan-made film, which covered manga chapters set to be explored in upcoming theatrical films.",
-      "url": "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2025/06/Still-2-Copyright_-Koyoharu-Gotoge-_-SHUEISHA-Aniplex-ufotable.jpg?w=650",
-      "publishedAt": "2026-12-28T21:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
-      "id": "indiewire-2UtMTIzNTIzOTYzMS8",
-      "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026",
-      "description": "The Marvel mash-up needed just 10 days to pass up Christopher Nolan's epic in North America.",
-      "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Avengers-Odyssey-Split.jpg?w=650",
-      "publishedAt": "2026-12-28T20:29:11.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
       "category": "Movies"
     },
     {
