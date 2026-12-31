@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:40:30.209Z",
+  "generatedAt": "2026-12-31T06:37:02.706Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -16,12 +16,24 @@
   },
   "articles": [
     {
+      "id": "guardian-YWktc2FtLWFsdG1hbg",
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "description": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story. Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT. Terrified, Rich decided to warn the world about the mortal peril into which it’s now pitched. And he did so the best way he knew how: witty liberal commentary in erudite east coast periodicals and meta-textual podcasts. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fcc6b6606ae3f1a79f17523734ec58a4",
+      "publishedAt": "2026-12-31T05:00:44.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "Movies"
+    },
+    {
       "id": "indiewire-l0LTEyMzUyMzI5NzIv",
       "title": "By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for ‘Hoppers’",
       "description": "The director of Pixar's animated hit tells IndieWire about coming back to the studio where he worked on \"Inside Out\" and how a detour into TV directing for the Cartoon Network helped — and how it didn't.",
       "url": "https://www.indiewire.com/features/podcast/daniel-chong-on-hoppers-filmmaker-toolkit-1235232972/",
       "image": "https://www.indiewire.com/wp-content/uploads/2026/02/MCDHOPP_WD006.jpg?w=650",
-      "publishedAt": "2026-12-31T00:27:46.000Z",
+      "publishedAt": "2026-12-30T22:30:00.000Z",
       "sourceId": "indiewire",
       "source": "IndieWire",
       "sourceColour": "pink",
@@ -292,16 +304,16 @@
       "category": "Movies"
     },
     {
-      "id": "guardian-ZWVsZ29vZC1tb3ZpZQ",
-      "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
-      "description": "The latest in our series of writers picking their go-to comfort rewatches is a tribute to Hayao Miyazaki’s inspiring fantasy If you were a young witch tasked with figuring out what your power is, what would you choose? As an elementary-schooler watching Kiki’s Delivery Service for the first time on VHS in the basement of my parents’ house, the question thrilled and terrified me. The sumptuously animated 1989 Studio Ghibli film by Hayao Miyazaki follows the Kiki, the 13-year-old who embarks on a quest to figure out her speciality as she moves to the coastal town of Koriko. In the witch tradition, this is a necessary training period. I, too, dreamed of flying far away from where I grew up, and the film, which injects magic into an otherwise realistic coming-of-age story, acted as almost proof that one day I could be independent. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
-      "image": "https://i.guim.co.uk/img/media/44a19fa281e27476bbce9de58da30be542e0213b/450_0_2253_1803/master/2253.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=637c02d6bd464b1ac52a8bbba088f431",
-      "publishedAt": "2026-12-28T10:00:18.000Z",
+      "id": "guardian-LW5hdGlvbmFsaXN0cw",
+      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "description": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f718a37af9478ecf2e37d3d10c334b83",
+      "publishedAt": "2026-12-27T18:09:21.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "TV"
+      "category": "Movies"
     },
     {
       "id": "bbc-RfY2FtcGFpZ249cnNz",
@@ -398,18 +410,6 @@
       "source": "The Guardian",
       "sourceColour": "blue",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-i1kZWFkLWFnZWQtOTY",
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "description": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a life in pictures Share your tributes and memories of Clint Eastwood Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director, has died aged 96. His Hollywood career spanned more than eight decades. Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. Arons said the actor died “among the rolling hills and old growth oaks, madrones and pines” on his ranch in Carmel, California, the seaside town where he once served as mayor. She described Eastwood as “a towering, singular figure in the entertainment industry”. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e76237b96dec8fd091aa3b0683ae5efc",
-      "publishedAt": "2026-12-23T02:07:09.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "TV"
     },
     {
       "id": "guardian-cGF5LWF0dGVudGlvbg",
