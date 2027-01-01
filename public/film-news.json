@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:46:16.582Z",
+  "generatedAt": "2027-01-01T12:32:13.412Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+      "description": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg",
+      "publishedAt": "2027-01-01T09:22:34.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "publishedAt": "2027-01-01T01:08:55.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
     {
       "id": "indiewire-aS0xMjM1MjQwMzA4Lw",
       "title": "Filmmaker Mark Heyman Knows Plenty About Cults — That’s Why His Directorial Debut Is About One",
@@ -328,15 +352,15 @@
       "category": "Movies"
     },
     {
-      "id": "bbc-RfY2FtcGFpZ249cnNz",
-      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-      "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-24T03:00:39.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
+      "id": "guardian-ctZmFucy1ncmFudGVk",
+      "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+      "description": "While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning: contains details on Avengers: Doomsday’s post-credit sequence For nearly two decades, Marvel has encouraged audiences to remain seated in multiplexes all the way through to the end of the credits. We’ve been rewarded with tantalising glimpses of future supervillains, at other times with the sight of the Avengers quietly munching on shawarma. At the very least, we’ve usually been given something to talk about on the way home. Hence the disappointment over the past week, after many fans watched the newly released Avengers: Doomsday right to the very end of the credits, only to discover that the movie is over and the cleaners have turned up. Some screenings of the new superhero epic did feature a post-credits scene, in which Red Hulks ride dinosaurs, apparently on Battleworld – but these were only in screenings with Disney’s new Infinity Vision branding (more on which later). This means you have to fork out for a premium ticket to see it, assuming there is a qualifying cinema anywhere near you. Those who opted for standard screenings were left feeling distinctly short-changed, and the timing was particularly egregious: booking opened in July, but Disney only confirmed the restricted distribution of the post-credits scene the day before the film’s release in the UK. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+      "image": "https://i.guim.co.uk/img/media/a290368778d675b88867b7bf47a56faaedab73bd/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=57f09a30ab7979649614d3defa84ce0a",
+      "publishedAt": "2026-12-24T11:58:18.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
       "category": "Movies"
     },
     {
@@ -397,18 +421,6 @@
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-RfY2FtcGFpZ249cnNz",
-      "title": "In pictures: Clint Eastwood's life on screen and off",
-      "description": "See images from his most famous films and a life that took him from the Oscars to the White House.",
-      "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0e9e/live/d6a41d10-fe7e-11f1-bcda-35d98c13ee31.jpg",
-      "publishedAt": "2026-12-23T02:35:21.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
       "category": "Movies"
     },
     {
@@ -490,18 +502,6 @@
       "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
       "image": "https://i.guim.co.uk/img/media/4efe0d29af5a85b4164287d7d08e15b2c0ee28df/442_0_4509_3607/master/4509.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc6596cb53f1f7e09a4f5520ca96dca9",
       "publishedAt": "2026-12-17T06:50:16.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Movies"
-    },
-    {
-      "id": "guardian-XN0LWphbWVzLWJvbmQ",
-      "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond? | Stuart Heritage",
-      "description": "According to Christina Ricci, Pattinson is not sexist. Which is great, but could be a disaster for fans, since James Bond loves chauvinism almost as much as he loves guns Those of us with long enough memories will remember the outcry when Daniel Craig was first named as James Bond in 2005. The cause of the outcry was twofold; first, he had blond hair. Second, a week after his unveiling, Craig gave an interview that led to the Evening Standard running the headline “New Bond: I hate guns.” This was bad, of course, because James Bond absolutely bloody loves guns. He loves guns so much that he literally went to the trouble of obtaining a licence to murder people with them. In every James Bond film, how does James Bond say hello to the audience? That’s right, by shooting them in the face with a gun. But James Bond liking guns and the actor playing James Bond not liking guns caused some cognitive dissonance among fans, which stuck around until the release of Casino Royale. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
-      "image": "https://i.guim.co.uk/img/media/e28feec4662db7b2f8ddcdf366c91e860e839eaf/214_0_3571_2857/master/3571.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=6a90e8923730c9963faff861695d7261",
-      "publishedAt": "2026-12-14T13:01:01.000Z",
       "sourceId": "guardian",
       "source": "The Guardian",
       "sourceColour": "blue",
