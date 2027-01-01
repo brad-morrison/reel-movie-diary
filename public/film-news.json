@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:32:13.412Z",
+  "generatedAt": "2027-01-01T18:29:27.106Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 10
+      "articles": 9
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,30 @@
     }
   },
   "articles": [
+    {
+      "id": "indiewire-bi0xMjM1MjM4NTM3Lw",
+      "title": "Gen-Z Audiences, Laser-Targeted Marketing, and ‘Obsession’-Sized Breakouts: How 2026 Showed the Way Forward for a Film Industry in Turmoil",
+      "description": "Industry leaders behind \"Hunger Games,\" \"Coyote vs. Acme,\" \"Scary Movie,\" and \"Hadestown\" tell IndieWire why this year wasn't an \"aberration.\"",
+      "url": "https://www.indiewire.com/news/analysis/2026-showed-forward-consolidating-film-industry-obsession-1235238537/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/10/MCDOBSE_UC005_eee509.jpg?w=650",
+      "publishedAt": "2027-01-01T15:00:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "Movies"
+    },
+    {
+      "id": "indiewire-XQtMTIzNTIzOTkwMS8",
+      "title": "Hollywood Is Changing, IndieWire Is Evolving with It",
+      "description": "Why IndieWire is introducing digital covers and new series on AI, while doubling down on investigative reporting and analysis.",
+      "url": "https://www.indiewire.com/news/general-news/hollywood-changing-indiewire-evolving-with-it-1235239901/",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A6011.jpg?w=650",
+      "publishedAt": "2027-01-01T14:15:00.000Z",
+      "sourceId": "indiewire",
+      "source": "IndieWire",
+      "sourceColour": "pink",
+      "category": "TV"
+    },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
@@ -208,18 +232,6 @@
       "category": "Reviews"
     },
     {
-      "id": "indiewire-WQtMTIzNTI0MDA3Ni8",
-      "title": "How Robert Eggers Transformed Aaron Taylor-Johnson Into the ‘Werwulf’",
-      "description": "The filmmaker tells IndieWire why they created a prosthetic version of Taylor-Johnson’s writhing, naked body for another actor (who actually played the beast) to break through.",
-      "url": "https://www.indiewire.com/features/craft/werwulf-aaron-taylor-johnson-transformed-animal-explained-1235240076/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC007.jpg?w=650",
-      "publishedAt": "2026-12-30T19:00:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
       "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
       "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
@@ -244,18 +256,6 @@
       "category": "TV"
     },
     {
-      "id": "indiewire-lhLTEyMzUyMzk5ODEv",
-      "title": "Magnolia Acquires ‘Patti Smith: Year of Horses,’ Plans February Theatrical Release",
-      "description": "Exclusive: Steven Sebring's concert doc captures the punk rock icon's full performance of the album \"Horses\" at Los Angeles’ Wiltern Theater.",
-      "url": "https://www.indiewire.com/news/breaking-news/patti-smith-year-of-horses-doc-sells-to-magnolia-1235239981/",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-5.08.02-PM.png?w=650",
-      "publishedAt": "2026-12-30T14:15:00.000Z",
-      "sourceId": "indiewire",
-      "source": "IndieWire",
-      "sourceColour": "pink",
-      "category": "Movies"
-    },
-    {
       "id": "guardian-UtYm9vbS1yZXZlbnVl",
       "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
       "description": "Industry lauds boom in revenue but is worried by fall in admissions as habits change and cost of living crisis bites The latest instalments in the Avengers and Dune franchises are poised to round out a barnstorming year that will se the UK box office topping £1bn for the first time in seven years. But as annual ticket sales still languish at about 25m below pre-pandemic levels, has cinema really bounced back? When the final box office figures are tallied, British cinema goers are expected to have forked out £1.2bn to watch Hollywood blockbusters such as The Odyssey and the latest Spider-Man outing, Wuthering Heights, the Michael Jackson biopic and Toy Story 5. Continue reading...",
@@ -274,18 +274,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg",
       "publishedAt": "2026-12-30T12:51:21.000Z",
-      "sourceId": "bbc",
-      "source": "BBC Culture",
-      "sourceColour": "red",
-      "category": "Movies"
-    },
-    {
-      "id": "bbc-X2NhbXBhaWduPXJzcw",
-      "title": "Emma Watson completes Oxford Uni master's degree",
-      "description": "The actress, who grew up in Oxford, has been studying at the university since 2023.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9884z04z56o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9bec/live/65b48800-0433-11f2-867a-3f6d23f2a099.jpg",
-      "publishedAt": "2026-12-30T11:57:34.000Z",
       "sourceId": "bbc",
       "source": "BBC Culture",
       "sourceColour": "red",
