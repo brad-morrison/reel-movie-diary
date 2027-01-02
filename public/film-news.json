@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:29:27.106Z",
+  "generatedAt": "2027-01-02T06:34:13.298Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "guardian-YXJyeS1sYW1iLWluaw",
+      "title": "Jack O’Connell on class, career choices and channelling a legendary tabloid editor: ‘The intoxication of money and power is very addictive’",
+      "description": "From Oscar-winning Sinners to 28 Years Later, the East Midlands actor has played more than his share of villains and sociopaths. He talks about his new dad era, why it’s tough for working-class actors and how he got in the head of the Sun’s Larry Lamb The music is pumping in&nbsp;the east London photo studio and Jack O’Connell is making the most of it. In fact, there’s a touch of rock star swagger about the 36-year‑old actor as he saunters around the place, bantering with the&nbsp;photographer. “I’m trying to teach my daughter this one,” he says in his broad Derbyshire accent, slipping an arm under his jumper to make it look as if an alien is exploding out of his stomach. Yet for all his fooling around, you can’t help but sense O’Connell’s bristling intensity, too – something he always brings to his best roles, whether as a red-eyed, banjo-playing vampire in Ryan Coogler’s Sinners or a&nbsp;pent-up youth offender in the cult film Starred Up . Continue reading...",
+      "url": "https://www.theguardian.com/film/2027/jan/02/jack-oconnell-on-class-career-choices-larry-lamb-ink",
+      "image": "https://i.guim.co.uk/img/media/036e3126b76b53bbb649a157d63c93f5fb0c1577/0_360_3648_2918/master/3648.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=32c48b8a4f25b756e90c27152fa5c500",
+      "publishedAt": "2027-01-02T06:00:40.000Z",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceColour": "blue",
+      "category": "TV"
+    },
     {
       "id": "indiewire-bi0xMjM1MjM4NTM3Lw",
       "title": "Gen-Z Audiences, Laser-Targeted Marketing, and ‘Obsession’-Sized Breakouts: How 2026 Showed the Way Forward for a Film Industry in Turmoil",
@@ -302,18 +314,6 @@
       "source": "BBC Culture",
       "sourceColour": "red",
       "category": "Movies"
-    },
-    {
-      "id": "guardian-Jlay1qYXJtYW4taGl2",
-      "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
-      "description": "A fine lead performance and good intentions can’t undo the disingenuousness of this account of their fallout. Happily, another film on the horizon takes a different approach • See the 30 films to look forward to in 2027 • More from the 2027 culture preview To believe or not to believe? That is the question facing viewers of a factually rickety new drama about Ian Charleson, the Chariots of Fire star who played Hamlet while dying of Aids. Or to put it another way: you can’t spell Elsinore without l-i-e-s. Charleson, played here by Andrew Scott, was HIV-positive when he threw himself into the demanding lead role in Richard Eyre’s 1989 production at the National Theatre in London. He died on 6 January 1990, seven weeks after his final performance. That much is beyond dispute. Also true is that the actor wiped from his CV any mention of his 1978 film debut in Derek Jarman’s queer punk fantasy Jubilee. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
-      "image": "https://i.guim.co.uk/img/media/b0da5736813f34e28c5bd723f41920546bae10b1/988_0_1503_1204/master/1503.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=488b6dc2ea2160bb39dfb92d36533c19",
-      "publishedAt": "2026-12-29T06:00:40.000Z",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceColour": "blue",
-      "category": "Reviews"
     },
     {
       "id": "bbc-X2NhbXBhaWduPXJzcw",
