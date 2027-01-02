@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:34:13.298Z",
+  "generatedAt": "2027-01-02T18:28:54.239Z",
   "sources": {
     "guardian": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "ok": true,
-      "articles": 9
+      "articles": 10
     },
     "indiewire": {
       "ok": true,
@@ -15,6 +15,18 @@
     }
   },
   "articles": [
+    {
+      "id": "bbc-X2NhbXBhaWduPXJzcw",
+      "title": "Gracie Abrams announces engagement to actor Paul Mescal",
+      "description": "The American singer-songwriter shares a picture of her kissing the Gladiator II star with a ring on her finger.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyygk5gmglo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1a5c/live/f03333e0-06c8-11f2-9899-379412d3589b.jpg",
+      "publishedAt": "2027-01-02T16:44:47.000Z",
+      "sourceId": "bbc",
+      "source": "BBC Culture",
+      "sourceColour": "red",
+      "category": "Movies"
+    },
     {
       "id": "guardian-YXJyeS1sYW1iLWluaw",
       "title": "Jack O’Connell on class, career choices and channelling a legendary tabloid editor: ‘The intoxication of money and power is very addictive’",
